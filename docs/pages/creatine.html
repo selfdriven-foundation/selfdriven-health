@@ -1,0 +1,1077 @@
+---
+layout: null
+title: Creatine - selfdriven Health
+permalink: /creatine
+---
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Creatine - selfdriven Health</title>
+<meta name="description" content="What creatine does in muscle, brain and heart, how much food and the body supply, what the fish-eating ancestry argument does and doesn’t show, which creatine claims the evidence supports, who should check first, and how it was taken in trials.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090f'/%3E%3Ccircle cx='14' cy='32' r='6' fill='%23f5c842'/%3E%3Ccircle cx='26.5' cy='32' r='6' fill='%23ff5f7e'/%3E%3Ccircle cx='39' cy='32' r='6' fill='%2300e5a0'/%3E%3Ccircle cx='51.5' cy='32' r='6' fill='%237b6cff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#09090f;--surface:#111118;--surface2:#18181f;
+  --border:rgba(255,255,255,.08);--border2:rgba(255,255,255,.14);
+  --text:#f0eeff;--muted:#8f8bad;--muted2:#3d3a55;
+  --soft:rgba(240,238,255,.8);
+  --curious:#f5c842;--caring:#ff5f7e;--constructive:#00e5a0;--chill:#7b6cff;--chill-bright:#9b8fff;
+  --curious-dim:rgba(245,200,66,.13);--caring-dim:rgba(255,95,126,.13);--constructive-dim:rgba(0,229,160,.13);--chill-dim:rgba(123,108,255,.13);
+  --pill:999px;
+  --sd-accent:var(--constructive);
+  --display:'Bricolage Grotesque',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --sans:'DM Sans',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --neutral-dim:rgba(240,238,255,.07);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+button{font:inherit;color:inherit;background:none;border:0}
+:focus-visible{outline:2px solid var(--chill-bright);outline-offset:2px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:148px 0 80px}
+.gblob{position:absolute;border-radius:50%;filter:blur(95px);opacity:.17;z-index:0}
+.gb1{width:520px;height:520px;background:var(--curious);top:-150px;left:-160px;animation:gb 15s ease-in-out infinite}
+.gb2{width:440px;height:440px;background:var(--constructive);top:40px;right:-130px;animation:gb 19s ease-in-out infinite reverse}
+.gb3{width:360px;height:360px;background:var(--caring);bottom:-60px;left:18%;animation:gb 23s ease-in-out infinite 3s}
+.gb4{width:320px;height:320px;background:var(--chill);bottom:20px;right:12%;animation:gb 17s ease-in-out infinite 8s}
+@keyframes gb{0%,100%{transform:translate(0,0) scale(1)}40%{transform:translate(34px,-26px) scale(1.08)}70%{transform:translate(-22px,30px) scale(.93)}}
+.hero::after{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 88% 74% at 50% 50%,rgba(9,9,15,.86),rgba(9,9,15,.55) 46%,rgba(9,9,15,.18) 78%,transparent)}
+.hero .wrap{position:relative;z-index:2;text-align:center}
+.hero-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(9,9,15,.55);border:1px solid rgba(255,255,255,.22);border-radius:var(--pill);padding:8px 18px;font-size:12px;font-weight:500;color:rgba(240,238,255,.7);letter-spacing:.08em;text-transform:uppercase;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.hero-pill .dot{width:7px;height:7px;border-radius:50%;background:var(--constructive);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+.hero h1{text-wrap:balance;font-family:var(--display);font-weight:800;font-size:clamp(40px,7.4vw,86px);line-height:.98;letter-spacing:-.045em;margin:24px auto 20px;max-width:980px}
+.grad{background:linear-gradient(90deg,var(--curious),var(--constructive));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{max-width:700px;margin:0 auto;font-size:clamp(17px,2.1vw,20px);line-height:1.55;color:rgba(240,238,255,.9)}
+.safety{display:inline-block;text-align:center;margin-top:26px;padding:10px 18px;border-radius:16px;background:rgba(9,9,15,.6);border:1px solid rgba(255,95,126,.3);font-size:14px;color:rgba(240,238,255,.86)}
+.safety a{color:var(--text);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,95,126,.5)}
+.hero .fine{margin-top:16px;font-size:13px;color:rgba(240,238,255,.62)}
+.jump-row{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:28px}
+.hstats{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:860px;margin:34px auto 0;text-align:left}
+.hstat{background:rgba(17,17,24,.72);border:1px solid var(--border2);border-radius:18px;padding:14px 16px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.hstat b{display:block;font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:-.03em;line-height:1.1}
+.hstat span{display:block;font-size:13px;color:var(--soft);margin-top:3px;line-height:1.4}
+.hstat i{display:block;width:22px;height:3px;border-radius:2px;margin-bottom:10px}
+
+/* mode pills + chips */
+.mode-pill{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:var(--pill);font-family:var(--display);font-size:14px;font-weight:600;text-decoration:none;border:1.5px solid transparent;transition:transform .2s,box-shadow .2s}
+.mode-pill:hover{transform:translateY(-4px) rotate(-1.5deg);box-shadow:0 14px 36px rgba(0,0,0,.5)}
+.mode-pill svg{width:16px;height:16px}
+.mode-pill small{font-family:var(--sans);font-weight:500;font-size:13px;opacity:.85}
+.mp-c{background:var(--curious-dim);color:var(--curious);border-color:rgba(245,200,66,.28)}
+.mp-k{background:var(--caring-dim);color:var(--caring);border-color:rgba(255,95,126,.28)}
+.mp-b{background:var(--constructive-dim);color:var(--constructive);border-color:rgba(0,229,160,.28)}
+.mp-l{background:var(--chill-dim);color:var(--chill-bright);border-color:rgba(123,108,255,.28)}
+.chip{display:inline-flex;align-items:center;padding:2px 10px;border-radius:var(--pill);font-family:var(--display);font-size:12.5px;font-weight:600;border:1px solid transparent;line-height:1.5;white-space:nowrap}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:var(--pill);border:1px solid var(--border2);background:var(--surface);color:var(--text);font-family:var(--sans);font-size:13px;font-weight:600;transition:border-color .2s,background .2s,transform .2s;white-space:nowrap}
+.btn:hover{border-color:rgba(255,255,255,.3);transform:translateY(-1px)}
+.btn svg{width:15px;height:15px}
+.btn.ghost{background:transparent;color:var(--muted)}
+.btn.ghost:hover{color:var(--text)}
+
+/* sections */
+section.block{padding:84px 0 0}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.eyebrow b{font-weight:500;color:var(--text)}
+h2{text-wrap:balance;font-family:var(--display);font-weight:800;font-size:clamp(31px,4.8vw,52px);line-height:1.02;letter-spacing:-.04em;margin:10px 0 14px;max-width:880px}
+.lede{max-width:700px;font-size:17px;color:var(--soft)}
+.lede b{color:var(--text);font-weight:600}
+h3{font-family:var(--display);font-weight:700;letter-spacing:-.03em;line-height:1.15}
+.sub-h{font-family:var(--display);font-weight:800;font-size:clamp(24px,3.2vw,32px);letter-spacing:-.035em;line-height:1.1;margin:56px 0 10px;text-wrap:balance}
+.note{margin-top:14px;font-size:14px;color:var(--muted);max-width:800px}
+.note b{color:var(--text);font-weight:600}
+.k-label{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.c-curious{background:var(--curious-dim);color:var(--curious);border-color:rgba(245,200,66,.28)}
+.c-caring{background:var(--caring-dim);color:var(--caring);border-color:rgba(255,95,126,.28)}
+.c-constructive{background:var(--constructive-dim);color:var(--constructive);border-color:rgba(0,229,160,.28)}
+.c-chill{background:var(--chill-dim);color:var(--chill-bright);border-color:rgba(123,108,255,.28)}
+.c-neutral{background:var(--neutral-dim);color:var(--soft);border-color:var(--border2)}
+.ref{font-family:var(--mono);font-size:.72em;font-weight:500;color:var(--muted);text-decoration:none;vertical-align:.32em;margin-left:1px;white-space:nowrap}
+.ref:hover{color:var(--constructive)}
+.punch{margin-top:16px;padding:18px 22px;border-radius:18px;background:linear-gradient(120deg,rgba(245,200,66,.12),rgba(0,229,160,.06));border:1px solid rgba(245,200,66,.32);font-size:15.5px;color:var(--soft)}
+.punch b{color:var(--text);font-weight:600}
+.punch .k-label{display:block;color:var(--curious);margin-bottom:6px}
+.seg{display:inline-flex;padding:4px;border-radius:var(--pill);background:var(--surface2);border:1px solid var(--border2);gap:4px;max-width:100%}
+.seg button{padding:8px 16px;border-radius:var(--pill);font-family:var(--display);font-weight:700;font-size:14px;color:var(--muted);transition:background .2s,color .2s;white-space:nowrap}
+.seg button[aria-pressed="true"]{background:var(--constructive-dim);color:var(--text);box-shadow:inset 0 0 0 1px var(--constructive)}
+/* 03 notes */
+.finds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.find{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden;min-width:0}
+.find::before{content:'';position:absolute;left:0;top:0;right:0;height:3px;background:var(--accent)}
+.find .num{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:8px}
+.find .num svg{width:15px;height:15px}
+.find h3{font-size:22px;letter-spacing:-.03em}
+.find p{font-size:14.5px;color:var(--soft);line-height:1.5}
+.find p b{color:var(--text);font-weight:600}
+.find .said{padding:14px 16px;border-radius:16px;background:var(--surface2);border:1px solid var(--border);font-family:var(--display);font-weight:600;font-size:16px;letter-spacing:-.015em;line-height:1.32;color:var(--text)}
+.find .said small{display:block;font-family:var(--mono);font-weight:500;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.verdicts{list-style:none;display:grid;gap:10px;padding:14px 16px;border-radius:16px;background:var(--surface2);border:1px solid var(--border)}
+.verdicts li{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start;font-size:14px;color:var(--soft);line-height:1.45}
+.verdicts li b{color:var(--text);font-weight:600}
+.verdicts .vi{width:22px;height:22px;border-radius:50%;display:grid;place-items:center}
+.verdicts .vi svg{width:13px;height:13px}
+.vi.y{background:var(--constructive-dim);color:var(--constructive)}
+.vi.n{background:var(--caring-dim);color:var(--caring)}
+.vi.m{background:var(--neutral-dim);color:var(--soft)}
+.find .take{margin-top:auto;padding-top:12px;border-top:1px solid var(--border);font-size:14px;color:var(--text);display:flex;align-items:baseline;gap:10px}
+.find .take .chip{flex:none}
+.src-link{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:14.5px;color:var(--soft);text-decoration:none;border:1px solid var(--border2);border-radius:var(--pill);padding:10px 16px;transition:border-color .2s,color .2s}
+.src-link:hover{color:var(--text);border-color:rgba(255,255,255,.3)}
+.src-link svg{width:15px;height:15px}
+/* 04 evidence */
+.base{margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:0;background:var(--surface);border:1px solid var(--border2);border-radius:24px;overflow:hidden}
+.base-l{padding:22px 24px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.base-l h3{font-size:21px}
+.base-l p{font-size:15px;color:var(--soft)}
+.base-l p b{color:var(--text);font-weight:600}
+.base-r{padding:22px 24px;border-left:1px solid var(--border);display:grid;gap:18px;align-content:start;background:rgba(9,9,15,.3);min-width:0}
+.squares{display:grid;grid-template-columns:repeat(17,minmax(0,1fr));gap:5px}
+.squares i{aspect-ratio:1;border-radius:5px;background:var(--neutral-dim);border:1px solid var(--border2);display:block}
+.squares i.q4{background:var(--constructive);border-color:var(--constructive)}
+.squares i.q3{background:var(--chill-bright);border-color:var(--chill-bright)}
+.squares i.q2{background:rgba(245,200,66,.38);border-color:rgba(245,200,66,.6)}
+.people{height:22px;border-radius:8px;overflow:hidden;display:flex;background:var(--surface2)}
+.people i{display:block;height:100%}
+.base-r .cap{font-size:13px;color:var(--soft);line-height:1.45;margin-top:8px}
+.base-r .cap b{font-family:var(--mono);font-weight:500;color:var(--text)}
+.base-key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted);margin-top:10px}
+.base-key span{display:inline-flex;align-items:center;gap:7px}
+.base-key i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.base-key b{font-family:var(--mono);font-weight:500;color:var(--text)}
+
+.tally{margin-top:22px}
+.tally-bar{display:flex;height:14px;border-radius:99px;overflow:hidden;gap:2px;background:var(--surface2)}
+.tally-bar i{display:block;height:100%}
+.tally-key{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:12.5px;color:var(--muted)}
+.tally-key span{display:inline-flex;align-items:center;gap:7px}
+.tally-key i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.tally-key b{font-family:var(--mono);font-weight:500;color:var(--text)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.filters button{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:var(--pill);border:1px solid var(--border2);background:var(--surface);font-family:var(--display);font-weight:700;font-size:13.5px;color:var(--muted);transition:border-color .2s,background .2s,color .2s}
+.filters button svg{width:15px;height:15px}
+.filters button span{font-family:var(--mono);font-weight:500;font-size:11px;color:var(--muted)}
+.filters button:hover{color:var(--text)}
+.filters button[aria-pressed="true"]{background:var(--constructive-dim);border-color:var(--constructive);color:var(--text)}
+.ladder{margin-top:14px;display:grid;gap:8px}
+.rung{display:grid;grid-template-columns:128px minmax(0,1fr) minmax(0,1.25fr);gap:16px;align-items:start;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:15px 20px}
+.rung .g{padding-top:2px}
+.rung .cl{font-family:var(--display);font-weight:700;font-size:16.5px;letter-spacing:-.02em;line-height:1.3}
+.rung .in{display:inline-flex;align-items:center;gap:6px;margin-top:6px;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.rung .in svg{width:13px;height:13px}
+.rung .in.hl{color:var(--constructive)}
+.rung .ev{font-size:14px;color:var(--soft);line-height:1.5}
+.rung .ev b{color:var(--text);font-weight:600;font-variant-numeric:tabular-nums}
+.rung.no{border-color:rgba(255,95,126,.2)}
+.rung.risk{border-color:rgba(245,200,66,.28)}
+.rung.bf{border-color:rgba(255,95,126,.4)}
+.rung.bf .cl{text-decoration:line-through;text-decoration-color:rgba(255,95,126,.7);text-decoration-thickness:2px}
+.ladder .grp{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:14px 0 2px 4px;display:flex;align-items:center;gap:8px}
+.ladder .grp:first-child{margin-top:4px}
+.ladder .grp svg{width:14px;height:14px}
+/* 05 check first */
+.checks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.ck{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.ck .ico{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--accent-dim);color:var(--accent);flex-shrink:0}
+.ck .ico svg{width:20px;height:20px}
+.ck h3{font-size:18px}
+.ck p{font-size:14px;color:var(--soft);line-height:1.5}
+.ck p b{color:var(--text);font-weight:600}
+.ck.stop{border-color:rgba(255,95,126,.45);background:linear-gradient(180deg,rgba(255,95,126,.08),var(--surface) 55%)}
+.tel{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:var(--pill);background:var(--caring-dim);border:1px solid rgba(255,95,126,.55);color:var(--text);text-decoration:none;font-size:13px;font-weight:600;align-self:flex-start;margin-top:auto}
+.tel b{font-family:var(--mono);font-weight:500;color:var(--caring)}
+.tel.soft{background:var(--chill-dim);border-color:rgba(155,143,255,.5)}
+.tel.soft b{color:var(--chill-bright)}
+/* 06 ask your GP */
+.rt{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px;margin-top:28px;align-items:start}
+.rt-card{background:var(--surface);border:1px solid var(--border2);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:16px;min-width:0}
+.rt-card>h3{font-size:15px;font-family:var(--mono);font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.rt-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.rt-head h3{font-size:15px;font-family:var(--mono);font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.rt-head .cnt{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.qs{display:grid;gap:8px}
+.q{display:grid;grid-template-columns:24px 1fr;gap:12px;align-items:start;text-align:left;width:100%;padding:13px 14px;border-radius:14px;border:1px solid var(--border2);background:var(--surface2);font-family:var(--sans);font-size:15px;line-height:1.45;color:var(--soft);transition:border-color .2s,background .2s,color .2s}
+.q:hover{border-color:rgba(255,255,255,.3)}
+.q .bx{width:22px;height:22px;border-radius:7px;border:1.5px solid var(--border2);display:grid;place-items:center;margin-top:1px;transition:background .2s,border-color .2s}
+.q .bx svg{width:13px;height:13px;opacity:0}
+.q[aria-checked="true"]{border-color:var(--constructive);background:var(--constructive-dim);color:var(--text)}
+.q[aria-checked="true"] .bx{background:var(--constructive);border-color:var(--constructive);color:#09090f}
+.q[aria-checked="true"] .bx svg{opacity:1}
+.acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.msg{font-family:var(--mono);font-size:12px;color:var(--constructive);min-height:1.2em}
+.copy-fallback{display:block;width:100%;min-height:160px;background:var(--bg);color:var(--text);border:1px solid var(--border2);border-radius:12px;padding:10px 12px;font-family:var(--mono);font-size:12px}
+.fineprint{font-size:12.5px;color:var(--muted)}
+.tl{list-style:none;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:104px 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--border);font-size:14.5px;color:var(--soft);line-height:1.5}
+.tl li:first-child{border-top:0;padding-top:0}
+.tl li:last-child{padding-bottom:0}
+.tl .when{font-family:var(--display);font-weight:800;font-size:17px;letter-spacing:-.03em;color:var(--text);line-height:1.25}
+.tl li b{color:var(--text);font-weight:600}
+.caution{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:14px;background:var(--caring-dim);border:1px solid rgba(255,95,126,.4);font-size:13.5px;color:var(--text);line-height:1.5}
+.caution svg{width:17px;height:17px;flex:none;margin-top:2px;color:var(--caring)}
+.caution a{color:var(--text);font-weight:600;text-decoration-color:var(--caring);text-underline-offset:3px}
+/* sources */
+.sources{margin-top:28px;background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:0 22px}
+.sources summary{list-style:none;display:flex;align-items:center;gap:10px;padding:18px 0;font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:-.02em;cursor:pointer}
+.sources summary::-webkit-details-marker{display:none}
+.sources summary svg{width:16px;height:16px;color:var(--muted);transition:transform .2s}
+.sources[open] summary svg{transform:rotate(90deg)}
+.sources summary span{font-family:var(--mono);font-weight:500;font-size:11.5px;color:var(--muted);margin-left:auto}
+.sources ol{padding:0 0 20px 24px;display:grid;gap:8px;font-size:13.5px;color:var(--soft)}
+.sources ol li{overflow-wrap:anywhere}
+.sources ol li::marker{color:var(--muted);font-family:var(--mono);font-size:11px}
+.sources a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--border2)}
+.sources a:hover{border-color:var(--chill-bright)}
+
+/* closing */
+.closing{padding:96px 0 12px;text-align:center;overflow:hidden}
+.closing h2{margin:10px auto 14px}
+.closing .lede{margin:0 auto}
+.closing .links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:26px}
+.companion{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;color:var(--soft);text-decoration:none;border:1px solid var(--border2);border-radius:var(--pill);padding:10px 16px;transition:border-color .2s,color .2s}
+.companion:hover{color:var(--text);border-color:rgba(255,255,255,.3)}
+.companion svg{width:15px;height:15px}
+
+@media (prefers-reduced-motion:reduce){
+  .gblob,.hero-pill .dot{animation:none}
+  html{scroll-behavior:auto}
+}
+/* responsive (shared components) */
+@media (max-width:980px){.finds{grid-template-columns:1fr}.checks{grid-template-columns:1fr 1fr}.rt{grid-template-columns:1fr}.base{grid-template-columns:1fr}.base-r{border-left:0;border-top:1px solid var(--border)}}
+@media (max-width:860px){.hstats{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.rung{grid-template-columns:1fr;gap:8px}}
+@media (max-width:640px){.wrap{padding:0 16px}.hero{padding:124px 0 60px}section.block{padding-top:64px}.gblob{opacity:.15}.mode-pill{padding:10px 16px}.checks{grid-template-columns:1fr}.base-l,.base-r{padding:18px 16px}.find,.rt-card{padding:18px}.tl li{grid-template-columns:88px 1fr;gap:12px}}
+@media (max-width:420px){.hstats{gap:8px}.hstat{padding:12px}.hstat b{font-size:19px}}
+/* ---------- creatine page ---------- */
+.chip.g-strong{background:var(--constructive-dim);color:var(--constructive);border-color:rgba(0,229,160,.35)}
+.chip.g-prom{background:var(--chill-dim);color:var(--chill-bright);border-color:rgba(123,108,255,.35)}
+.chip.g-mixed{background:var(--curious-dim);color:var(--curious);border-color:rgba(245,200,66,.35)}
+.chip.g-none{background:var(--neutral-dim);color:var(--soft);border-color:var(--border2)}
+.chip.g-myth{background:var(--caring-dim);color:var(--caring);border-color:rgba(255,95,126,.4)}
+
+/* 01 energy buffer */
+.bat{margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--surface);border:1px solid var(--border2);border-radius:24px;overflow:hidden}
+.bat-fig{padding:24px;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;min-width:0}
+.bat-fig svg{width:100%;max-width:440px;height:auto;display:block}
+.bat-fig .nd rect{fill:var(--surface2);stroke:var(--border2);stroke-width:1.5}
+.bat-fig .nd.hot rect{fill:rgba(0,229,160,.1);stroke:rgba(0,229,160,.55)}
+.bat-fig .nt{font-family:var(--display);font-weight:800;font-size:17px;letter-spacing:-.02em;fill:var(--text);text-anchor:middle}
+.bat-fig .ns{font-family:var(--mono);font-size:9.5px;fill:var(--muted);text-anchor:middle}
+.bat-fig .lab{font-family:var(--display);font-weight:700;font-size:13px;fill:var(--constructive);text-anchor:middle}
+.bat-fig .lab2{font-family:var(--sans);font-size:12px;fill:var(--soft);text-anchor:middle}
+.bat-fig .k{stroke:var(--constructive);stroke-width:2.5;fill:none;stroke-linecap:round}
+.bat-fig .r{stroke:var(--chill-bright);stroke-width:2.5;fill:none;stroke-linecap:round}
+.bat-fig .w{stroke:var(--curious);stroke-width:2.5;fill:none;stroke-linecap:round}
+.bat-fig .hk{fill:var(--constructive)}.bat-fig .hr{fill:var(--chill-bright)}.bat-fig .hw{fill:var(--curious)}
+.bat-key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted);justify-content:center}
+.bat-key span{display:inline-flex;align-items:center;gap:7px}
+.bat-key i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.tis{padding:22px 24px;border-left:1px solid var(--border);background:rgba(9,9,15,.3);display:grid;gap:4px;align-content:start;min-width:0}
+.tis ul{list-style:none;display:grid}
+.tis li{display:grid;grid-template-columns:38px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--border)}
+.tis li:first-child{border-top:0;padding-top:6px}
+.tis .ico{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--accent-dim);color:var(--accent)}
+.tis .ico svg{width:20px;height:20px}
+.tis b{display:block;font-family:var(--display);font-weight:700;font-size:16.5px;letter-spacing:-.02em;line-height:1.3}
+.tis b small{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:0;color:var(--accent);margin-left:6px}
+.tis p{font-size:14px;color:var(--soft);line-height:1.5;margin-top:3px}
+.rise{grid-column:1/-1;border-top:1px solid var(--border);padding:22px 24px;display:grid;gap:14px}
+.rise-row,.rise-axis{display:grid;grid-template-columns:170px minmax(0,1fr) 118px;gap:14px;align-items:center}
+.rise .nm{font-size:14px;font-weight:600;line-height:1.35}
+.rise .nm small{display:block;font-weight:400;color:var(--muted);font-size:12.5px}
+.track{position:relative;height:14px;border-radius:99px;background:var(--surface2)}
+.track .band{position:absolute;top:0;bottom:0;border-radius:99px;background:var(--c)}
+.track .pt{position:absolute;top:-4px;width:4px;height:22px;border-radius:2px;background:var(--text);transform:translateX(-50%)}
+.rise .val{font-family:var(--mono);font-size:12px;color:var(--c);text-align:right;white-space:nowrap}
+.ax{position:relative;height:14px;font-family:var(--mono);font-size:10.5px;color:var(--muted)}
+.ax span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}
+.ax span:first-child{transform:none}
+.ax span:last-child{transform:translateX(-100%)}
+
+/* 02 ancestry */
+.nut{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;align-items:center}
+.nut .k-label{margin-right:4px}
+
+/* 03 food */
+.plate{margin-top:28px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);background:var(--surface);border:1px solid var(--border2);border-radius:24px;overflow:hidden}
+.pl-list{padding:12px 24px 18px;min-width:0}
+.pl-head,.pl-row{display:grid;grid-template-columns:minmax(0,1fr) 78px 132px 66px;gap:12px;align-items:center}
+.pl-head{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:8px 0}
+.pl-head span:nth-child(2),.pl-head span:nth-child(4){text-align:right}
+.pl-row{padding:8px 0;border-top:1px solid var(--border)}
+.pl-row .fn{font-family:var(--display);font-weight:700;font-size:16px;letter-spacing:-.02em;line-height:1.25}
+.pl-row .fn small{display:block;font-family:var(--sans);font-weight:500;font-size:12px;color:var(--muted);letter-spacing:0}
+.pl-row .gk{font-family:var(--mono);font-size:12.5px;color:var(--soft);text-align:right;white-space:nowrap}
+.pl-row .gk i{display:none;font-style:normal;color:var(--muted)}
+.pl-row .cg{font-family:var(--mono);font-size:13px;text-align:right;color:var(--muted);white-space:nowrap}
+.pl-row.on .cg{color:var(--constructive)}
+.step{display:grid;grid-template-columns:40px minmax(0,1fr) 40px;align-items:center;border:1px solid var(--border2);border-radius:var(--pill);background:var(--surface2);height:44px}
+.step button{height:42px;display:grid;place-items:center;color:var(--muted);border-radius:var(--pill);transition:color .2s}
+.step button svg{width:16px;height:16px}
+.step button:hover{color:var(--text)}
+.step button:disabled{opacity:.3;cursor:default}
+.step output{font-family:var(--mono);font-size:12.5px;text-align:center;white-space:nowrap}
+.pl-row.on .step{border-color:rgba(0,229,160,.5)}
+.pl-sum{padding:22px 24px;border-left:1px solid var(--border);background:rgba(9,9,15,.3);display:flex;flex-direction:column;gap:14px;min-width:0}
+.pl-total{font-family:var(--display);font-weight:800;font-size:clamp(42px,6vw,58px);letter-spacing:-.045em;line-height:1;font-variant-numeric:tabular-nums}
+.pl-total small{font-family:var(--sans);font-size:15px;font-weight:500;letter-spacing:0;color:var(--muted);margin-left:6px}
+.pl-sum p{font-size:14px;color:var(--soft);line-height:1.5}
+.pl-sum p b{color:var(--text);font-weight:600}
+.gwrap{padding-top:22px;position:relative}
+.gwrap .top{position:absolute;top:0;transform:translateX(-50%);font-family:var(--mono);font-size:10.5px;color:var(--chill-bright);white-space:nowrap}
+.gauge{position:relative;height:16px;border-radius:99px;background:var(--surface2);overflow:hidden}
+.gauge .dose{position:absolute;top:0;bottom:0;background:var(--chill-dim);border-left:1.5px dashed var(--chill-bright);border-right:1.5px dashed var(--chill-bright)}
+.gauge .fill{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:var(--constructive);transition:width .35s cubic-bezier(.2,.8,.2,1)}
+.gauge .hi{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:rgba(0,229,160,.35);transition:width .35s cubic-bezier(.2,.8,.2,1)}
+.gauge .one{position:absolute;top:0;bottom:0;width:2px;background:var(--text);opacity:.7}
+.gbot{position:relative;height:18px;margin-top:6px;font-family:var(--mono);font-size:10.5px;color:var(--muted)}
+.gbot span{position:absolute;top:0;white-space:nowrap}
+.presets{display:flex;flex-wrap:wrap;gap:8px}
+.pl-foot{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.5}
+
+/* 04 evidence: effect sizes */
+.fx{display:grid;gap:8px}
+.fx .lb{font-size:13.5px;color:var(--soft);line-height:1.4}
+.fx .lb b{color:var(--text);font-weight:600}
+.fx .lb span{font-family:var(--mono);font-size:12px;color:var(--c)}
+.fx-track{position:relative;height:26px;border-radius:8px;background:var(--surface2)}
+.fx-track .tk{position:absolute;top:0;bottom:0;width:1px;background:var(--border2)}
+.fx-track .ci{position:absolute;top:11px;height:4px;border-radius:2px;background:var(--c);opacity:.8}
+.fx-track .pt{position:absolute;top:6px;width:14px;height:14px;border-radius:50%;background:var(--c);transform:translateX(-50%);box-shadow:0 0 0 3px var(--surface2)}
+.fx-gap{height:6px}
+
+/* 05 mismatch */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:28px}
+.side{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.side h3{font-size:20px}
+.side .k-label{color:var(--accent)}
+.side .verdicts{background:none;border:0;padding:0;gap:12px}
+.side .verdicts li{font-size:14.5px}
+
+@media (max-width:980px){
+  .bat,.plate{grid-template-columns:1fr}
+  .tis,.pl-sum{border-left:0;border-top:1px solid var(--border)}
+  .two{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .bat-fig,.tis,.rise,.pl-list,.pl-sum{padding-left:16px;padding-right:16px}
+  .rise-row{grid-template-columns:minmax(0,1fr) auto;gap:8px 12px}
+  .rise-row .track{grid-column:1/-1;order:3}
+  .rise-axis{grid-template-columns:1fr}
+  .rise-axis>span{display:none}
+  .pl-head{display:none}
+  .pl-row{grid-template-columns:minmax(0,1fr) 128px;grid-template-areas:"fn step" "gk cg";gap:4px 12px;padding:10px 0}
+  .pl-row .gk i{display:inline}.pl-row .fn{grid-area:fn}.pl-row .step{grid-area:step}.pl-row .gk{grid-area:gk;text-align:left}.pl-row .cg{grid-area:cg}
+}
+
+/* ---------- selfdriven.health chrome: nav, footer ---------- */
+.sd-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:100;background:rgba(9,9,15,.74);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--border)}
+.sd-nav.sd-fixed{position:fixed;top:0;left:0;right:0;padding-top:env(safe-area-inset-top,0px)}
+.sd-nav-in{max-width:1100px;margin:0 auto;padding-inline:24px;min-height:63px;display:flex;align-items:center;gap:14px}
+.sd-logo{font-family:var(--display);font-size:19px;font-weight:800;letter-spacing:-.04em;color:var(--text);text-decoration:none;display:inline-flex;align-items:center;gap:10px;white-space:nowrap}
+.sd-logo em{font-style:normal;color:var(--caring)}
+.sd-nav .markdots,.sd-foot .markdots{display:inline-flex;gap:3px;flex-shrink:0}
+.sd-nav .markdots i,.sd-foot .markdots i{width:7px;height:7px;border-radius:50%;display:block}
+.sd-nav .markdots i:nth-child(1),.sd-foot .markdots i:nth-child(1){background:var(--curious)}
+.sd-nav .markdots i:nth-child(2),.sd-foot .markdots i:nth-child(2){background:var(--caring)}
+.sd-nav .markdots i:nth-child(3),.sd-foot .markdots i:nth-child(3){background:var(--constructive)}
+.sd-nav .markdots i:nth-child(4),.sd-foot .markdots i:nth-child(4){background:var(--chill)}
+@keyframes sdWave{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-5px)}}
+.markdots.wave i{animation:sdWave .7s ease}
+.markdots.wave i:nth-child(2){animation-delay:.12s}.markdots.wave i:nth-child(3){animation-delay:.24s}.markdots.wave i:nth-child(4){animation-delay:.36s}
+.sd-crumb{font-family:var(--display);font-size:14.5px;font-weight:600;letter-spacing:-.01em;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.sd-sp{flex:1}
+.sd-links{display:flex;gap:22px}
+.sd-links a{font-family:var(--sans);font-size:13.5px;font-weight:500;color:var(--muted);text-decoration:none;white-space:nowrap;transition:color .2s}
+.sd-links a:hover{color:var(--text)}
+.sd-cta{display:inline-flex;align-items:center;gap:8px;border:0;background:var(--sd-accent);color:#09090f;font-family:var(--display);font-size:13.5px;font-weight:700;line-height:1.2;padding:10px 18px;border-radius:999px;text-decoration:none;white-space:nowrap;transition:transform .2s,box-shadow .2s}
+.sd-cta:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.45)}
+@media (max-width:1040px){.sd-links{display:none}}
+@media (max-width:560px){.sd-crumb{display:none}.sd-cta{padding:9px 14px;font-size:13px}}
+@media (max-width:640px){.sd-nav-in{padding-inline:16px}}
+@media (max-width:420px){.sd-nav-in{gap:10px}.sd-nav .sd-logo{font-size:17px;gap:8px}}
+body>main,.sd-foot{position:relative;z-index:1}
+
+button,summary,[role="checkbox"],input[type=range]{cursor:pointer}
+
+.sd-foot{margin-top:104px;padding:56px 16px 44px;border-top:1px solid var(--border);display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;background:var(--bg);color:var(--muted)}
+.sd-foot .sd-logo{font-size:20px;margin-bottom:4px}
+.sd-tag{font-family:var(--sans);font-size:12px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.sd-more{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:16px 0 8px;max-width:760px}
+.sd-more a{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;border:1.5px solid var(--border2);color:var(--text);font-family:var(--display);font-size:13px;font-weight:700;text-decoration:none;transition:transform .2s,border-color .2s}
+.sd-more a:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.3)}
+.sd-more a i{width:8px;height:8px;border-radius:50%;display:inline-block;flex:none}
+.sd-divider{width:32px;height:1px;background:var(--border2);margin:10px auto 4px}
+.sd-init{font-family:var(--sans);font-size:12.5px;color:var(--muted)}
+.sd-init a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--border2);padding-bottom:1px;transition:color .2s,border-color .2s}
+.sd-init a:hover{color:var(--curious);border-color:var(--curious)}
+.sd-note{font-family:var(--sans);font-size:12.5px;color:var(--muted);max-width:640px;line-height:1.6;margin:10px 0 0}
+.sd-note b{color:var(--text);font-weight:600}
+@media (prefers-reduced-motion:reduce){.markdots.wave i{animation:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ic-telescope" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="13" r="3"/><path d="M3 7l5.5 2.5"/><path d="M3 7l2-4 14.5 6.5-2 4"/><path d="M8.5 9.5L6 20h5l1.5-4"/><path d="M17 16v4"/></symbol>
+  <symbol id="ic-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></symbol>
+  <symbol id="ic-hammer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-8.5 8.5c-.83.83-2.17.83-3 0a2.12 2.12 0 0 1 0-3L12 9"/><path d="M17.64 15 22 10.64"/><path d="m20.91 11.7-1.25-1.25c-.6-.6-.93-1.4-.93-2.25v-.86L16.01 4.6a5.56 5.56 0 0 0-3.94-1.64H9l.92.82A6.18 6.18 0 0 1 12 8.4v1.56l2 2h2.47l2.26 1.91"/></symbol>
+  <symbol id="ic-waves" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></symbol>
+  <symbol id="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></symbol>
+  <symbol id="ic-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="ic-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></symbol>
+  <symbol id="ic-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+  <symbol id="ic-reset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+  <symbol id="ic-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+  <symbol id="ic-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="ic-brain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24A2.5 2.5 0 0 1 9.5 2Z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24A2.5 2.5 0 0 0 14.5 2Z"/></symbol>
+  <symbol id="ic-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3"/></symbol>
+  <symbol id="ic-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/></symbol>
+  <symbol id="ic-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></symbol>
+  <symbol id="ic-activity" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+  <symbol id="ic-wind" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2"/><path d="M9.6 4.6A2 2 0 1 1 11 8H2"/><path d="M12.6 19.4A2 2 0 1 0 14 16H2"/></symbol>
+  <symbol id="ic-gauge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14l4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol>
+  <symbol id="ic-droplet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+  <symbol id="ic-dumbbell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.4 14.4 9.6 9.6"/><path d="M18.657 21.485a2 2 0 1 1-2.829-2.828l-1.767 1.768a2 2 0 1 1-2.829-2.829l6.364-6.364a2 2 0 1 1 2.829 2.829l-1.768 1.767a2 2 0 1 1 2.828 2.829z"/><path d="m21.5 21.5-1.4-1.4"/><path d="M3.9 3.9 2.5 2.5"/><path d="M6.404 12.768a2 2 0 1 1-2.829-2.829l1.768-1.767a2 2 0 1 1-2.828-2.829l2.828-2.828a2 2 0 1 1 2.829 2.828l1.767-1.768a2 2 0 1 1 2.829 2.829z"/></symbol>
+  <symbol id="ic-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+  <symbol id="ic-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h.01"/><path d="M3 18h.01"/><path d="M3 6h.01"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M8 6h13"/></symbol>
+  <symbol id="ic-octagon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 9-6 6"/><path d="M2.586 16.726A2 2 0 0 1 2 15.312V8.688a2 2 0 0 1 .586-1.414l4.688-4.688A2 2 0 0 1 8.688 2h6.624a2 2 0 0 1 1.414.586l4.688 4.688A2 2 0 0 1 22 8.688v6.624a2 2 0 0 1-.586 1.414l-4.688 4.688a2 2 0 0 1-1.414.586H8.688a2 2 0 0 1-1.414-.586z"/><path d="m9 9 6 6"/></symbol>
+  <symbol id="ic-pill" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></symbol>
+  <symbol id="ic-flask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></symbol>
+  <symbol id="ic-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="ic-syringe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 2 4 4"/><path d="m17 7 3-3"/><path d="M19 9 8.7 19.3c-1 1-2.5 1-3.4 0l-.6-.6c-1-1-1-2.5 0-3.4L15 5"/><path d="m9 11 4 4"/><path d="m5 19-3 3"/><path d="m14 4 6 6"/></symbol>
+  <symbol id="ic-baby" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12h.01"/><path d="M15 12h.01"/><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/></symbol>
+  <symbol id="ic-utensils" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></symbol>
+  <symbol id="ic-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+  <symbol id="ic-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+  <symbol id="ic-battery" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="10" x="2" y="7" rx="2" ry="2"/><line x1="22" x2="22" y1="11" y2="13"/><line x1="6" x2="6" y1="11" y2="13"/><line x1="10" x2="10" y1="11" y2="13"/></symbol>
+  <symbol id="ic-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+  <symbol id="ic-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+</svg>
+
+<header class="sd-nav sd-fixed" id="sdNav">
+  <div class="sd-nav-in">
+    <a class="sd-logo" href="https://www.selfdriven.health/" aria-label="selfdriven.health home"><span class="markdots" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><em>health</em></span></a>
+    <span class="sd-crumb">/ Creatine</span>
+    <span class="sd-sp"></span>
+    <nav class="sd-links" aria-label="Sections"><a href="#buffer">Energy buffer</a><a href="#ancestry">Ancestry</a><a href="#food">Food</a><a href="#evidence">Evidence</a><a href="#check">Check first</a><a href="#take">How to take it</a></nav>
+    <a class="sd-cta" href="#food">Count your plate</a>
+  </div>
+</header>
+
+<header class="hero" id="top">
+  <div class="gblob gb1"></div><div class="gblob gb2"></div><div class="gblob gb3"></div><div class="gblob gb4"></div>
+  <div class="wrap">
+    <span class="hero-pill"><span class="dot"></span>Move · Creatine</span>
+    <h1>Creatine is your cells’ quick-charge reserve.<br><span class="grad">Muscle is where the evidence is strongest.</span></h1>
+    <p class="sub">Your body makes about a gram of creatine a day, and meat and fish supply roughly another gram. Inside cells it stores energy that can rebuild ATP, the body’s energy currency, within seconds. This guide explains how that works, how much food provides, what the evolutionary story does and doesn’t show, and which claims the evidence supports.</p>
+    <div class="safety">Kidney disease, bipolar disorder or a blood test coming up? <a href="#check">Read this before you start.</a></div>
+    <div class="hstats" aria-label="Creatine in four numbers">
+      <div class="hstat"><i style="background:var(--curious)"></i><b>1 g + 1 g</b><span>Made by your body each day, plus about the same from an omnivore diet</span></div>
+      <div class="hstat"><i style="background:var(--constructive)"></i><b>95%</b><span>Of the body’s creatine is stored in skeletal muscle</span></div>
+      <div class="hstat"><i style="background:var(--chill-bright)"></i><b>3–5 g</b><span>Daily supplement dose with the most research behind it</span></div>
+      <div class="hstat"><i style="background:var(--caring)"></i><b>Not shown</b><span>That creatine prevents dementia, so far</span></div>
+    </div>
+    <div class="jump-row">
+      <a class="mode-pill mp-c" href="#buffer"><svg><use href="#ic-telescope"/></svg>Curious <small>the energy buffer</small></a>
+      <a class="mode-pill mp-l" href="#evidence"><svg><use href="#ic-waves"/></svg>Chill <small>what holds up</small></a>
+      <a class="mode-pill mp-k" href="#check"><svg><use href="#ic-heart"/></svg>Caring <small>check first</small></a>
+      <a class="mode-pill mp-b" href="#take"><svg><use href="#ic-hammer"/></svg>Constructive <small>how to take it</small></a>
+    </div>
+    <p class="fine">Plain language, evidence-checked, and not medical advice.</p>
+  </div>
+</header>
+
+<main>
+
+<!-- 01 -->
+<section class="block" id="buffer">
+  <div class="wrap">
+    <div class="eyebrow"><b>01</b> · The energy buffer</div>
+    <h2>A rechargeable battery for ATP.</h2>
+    <p class="lede">Cells run on ATP. When demand jumps faster than mitochondria can keep up, <b>phosphocreatine hands its phosphate to ADP</b> and rebuilds ATP almost at once. The enzyme that does this is creatine kinase. When things calm down, mitochondria recharge the creatine.<a class="ref" href="#src-1">[1]</a><a class="ref" href="#src-2">[2]</a> Your liver, kidneys and pancreas make creatine from three amino acids: arginine, glycine and methionine.<a class="ref" href="#src-3">[3]</a></p>
+
+    <div class="bat">
+      <div class="bat-fig">
+        <svg viewBox="0 0 340 290" role="img" aria-label="Phosphocreatine passes its phosphate to ADP, rebuilding ATP within seconds through creatine kinase. Work spends ATP back to ADP. At rest, mitochondria recharge creatine into phosphocreatine.">
+          <path class="r" d="M28 202 C 4 202, 4 62, 24 62"/>
+          <polygon class="hr" points="20,56 30,62 20,68"/>
+          <path class="w" d="M312 62 C 336 62, 336 202, 316 202"/>
+          <polygon class="hw" points="320,196 310,202 320,208"/>
+          <line class="k" x1="80" y1="90" x2="80" y2="166"/>
+          <polygon class="hk" points="73,164 87,164 80,175"/>
+          <line class="k" x1="260" y1="174" x2="260" y2="98"/>
+          <polygon class="hk" points="253,100 267,100 260,89"/>
+          <line class="k" x1="92" y1="132" x2="240" y2="132" stroke-dasharray="5 6"/>
+          <polygon class="hk" points="238,125 250,132 238,139"/>
+          <text class="lab" x="166" y="120">creatine kinase</text>
+          <text class="lab2" x="166" y="153">within seconds</text>
+          <g class="nd hot"><rect x="30" y="38" width="100" height="50" rx="14"/><text class="nt" x="80" y="62">PCr</text><text class="ns" x="80" y="78">phosphocreatine</text></g>
+          <g class="nd"><rect x="30" y="178" width="100" height="50" rx="14"/><text class="nt" x="80" y="202">Cr</text><text class="ns" x="80" y="218">creatine</text></g>
+          <g class="nd hot"><rect x="210" y="38" width="100" height="50" rx="14"/><text class="nt" x="260" y="62">ATP</text><text class="ns" x="260" y="78">ready energy</text></g>
+          <g class="nd"><rect x="210" y="178" width="100" height="50" rx="14"/><text class="nt" x="260" y="202">ADP</text><text class="ns" x="260" y="218">spent ATP</text></g>
+          <text class="lab2" x="80" y="256">At rest, mitochondria</text>
+          <text class="lab2" x="80" y="272">recharge Cr into PCr</text>
+          <text class="lab2" x="260" y="256">Work spends ATP:</text>
+          <text class="lab2" x="260" y="272">muscle, nerves, heart</text>
+        </svg>
+        <div class="bat-key"><span><i style="background:var(--constructive)"></i>The quick exchange</span><span><i style="background:var(--chill-bright)"></i>Recharging at rest</span><span><i style="background:var(--curious)"></i>Spending ATP</span></div>
+      </div>
+      <div class="tis">
+        <span class="k-label">Where it works hardest</span>
+        <ul>
+          <li style="--accent:var(--constructive);--accent-dim:var(--constructive-dim)"><span class="ico"><svg><use href="#ic-dumbbell"/></svg></span><div><b>Skeletal muscle <small>~95%</small></b><p>Holds almost all the body’s creatine, about two thirds of it as phosphocreatine, ready for sprints and lifts.<a class="ref" href="#src-2">[2]</a></p></div></li>
+          <li style="--accent:var(--chill-bright);--accent-dim:var(--chill-dim)"><span class="ico"><svg><use href="#ic-brain"/></svg></span><div><b>Brain</b><p>High, constant energy use. Creatine kinase helps keep ATP steady in brain cells.<a class="ref" href="#src-1">[1]</a></p></div></li>
+          <li style="--accent:var(--caring);--accent-dim:var(--caring-dim)"><span class="ico"><svg><use href="#ic-heart"/></svg></span><div><b>Heart</b><p>Beats without a break, and relies on the same creatine kinase system to match supply to demand.<a class="ref" href="#src-1">[1]</a></p></div></li>
+          <li style="--accent:var(--curious);--accent-dim:var(--curious-dim)"><span class="ico"><svg><use href="#ic-zap"/></svg></span><div><b>Nervous system</b><p>Nerve signalling brings sudden spikes in energy demand, the job a fast buffer suits.<a class="ref" href="#src-1">[1]</a></p></div></li>
+        </ul>
+      </div>
+      <div class="rise">
+        <span class="k-label">How much supplements raise stores</span>
+        <div class="rise-row" style="--c:var(--constructive)">
+          <span class="nm">Muscle<small>standard dosing</small></span>
+          <div class="track" role="img" aria-label="Muscle creatine rises 20 to 40 percent"><span class="band" style="left:50%;width:50%"></span></div>
+          <span class="val">+20 to 40%</span>
+        </div>
+        <div class="rise-row" style="--c:var(--chill-bright)">
+          <span class="nm">Brain<small>20 g a day for 4 weeks</small></span>
+          <div class="track" role="img" aria-label="Brain creatine rose 8.7 percent on average, range 3.5 to 13.3 percent"><span class="band" style="left:8.75%;width:24.5%;opacity:.55"></span><span class="pt" style="left:21.75%"></span></div>
+          <span class="val">+8.7% average</span>
+        </div>
+        <div class="rise-axis"><span></span><div class="ax"><span>0%</span><span style="left:25%">10%</span><span style="left:50%">20%</span><span style="left:75%">30%</span><span style="left:100%">40%</span></div><span></span></div>
+        <p class="note" style="margin-top:0">Muscle fills up by 20 to 40% on standard doses.<a class="ref" href="#src-2">[2]</a> The brain takes up much less from the blood: four weeks at four times the usual dose raised it by 8.7% on average, ranging from 3.5 to 13.3% between people.<a class="ref" href="#src-4">[4]</a><a class="ref" href="#src-5">[5]</a> That’s one reason brain findings are smaller and less consistent than muscle findings.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 -->
+<section class="block" id="ancestry">
+  <div class="wrap">
+    <div class="eyebrow"><b>02</b> · Ancestry</div>
+    <h2>Our ancestors were butchering fish 1.95 million years ago.</h2>
+    <p class="lede">At a site called FwJj20, near Lake Turkana in northern Kenya, researchers found stone tools beside butchered bones of land animals and of <b>turtles, crocodiles and fish</b>.<a class="ref" href="#src-6">[6]</a> It is the earliest firm evidence of aquatic animals in the hominin diet, from around the time brains began to grow larger.<a class="ref" href="#src-7">[7]</a></p>
+    <div class="finds">
+      <article class="find" style="--accent:var(--constructive)">
+        <span class="num"><svg><use href="#ic-check"/></svg>What the dig shows</span>
+        <h3>A broad menu, early.</h3>
+        <ul class="verdicts">
+          <li><span class="vi y"><svg><use href="#ic-check"/></svg></span><span>Cut-marked bones of land and water animals, dated to about <b>1.95 million years ago</b>.<a class="ref" href="#src-6">[6]</a></span></li>
+          <li><span class="vi y"><svg><use href="#ic-check"/></svg></span><span>The eaters <b>predate Homo erectus</b>.<a class="ref" href="#src-6">[6]</a></span></li>
+          <li><span class="vi y"><svg><use href="#ic-check"/></svg></span><span>The water animals were mostly <b>catfish and turtles</b>, butchered in a well-watered habitat.<a class="ref" href="#src-8">[8]</a><a class="ref" href="#src-6">[6]</a></span></li>
+        </ul>
+      </article>
+      <article class="find" style="--accent:var(--chill-bright)">
+        <span class="num"><svg><use href="#ic-brain"/></svg>What the authors argued</span>
+        <h3>Brain food, mostly fats.</h3>
+        <p>Fish and reptiles are rich in nutrients needed for brain growth, and the team pointed above all to <b>long-chain fatty acids such as DHA</b>.<a class="ref" href="#src-6">[6]</a><a class="ref" href="#src-9">[9]</a></p>
+        <p>Creatine came in the same animal foods, but it wasn’t the nutrient they focused on.</p>
+        <div class="take"><span class="chip c-chill">Context</span><span>The creatine link is an inference, not a finding.</span></div>
+      </article>
+      <article class="find" style="--accent:var(--caring)">
+        <span class="num"><svg><use href="#ic-x"/></svg>What it can’t tell us</span>
+        <h3>How much, or how often.</h3>
+        <ul class="verdicts">
+          <li><span class="vi n"><svg><use href="#ic-x"/></svg></span><span>One butchery site can’t measure <b>how much fish anyone ate</b>.</span></li>
+          <li><span class="vi n"><svg><use href="#ic-x"/></svg></span><span>Diets varied with <b>place and season</b>, so there’s no single ancestral intake.</span></li>
+          <li><span class="vi m"><svg><use href="#ic-minus"/></svg></span><span>Our bodies have always <b>made creatine too</b>, so food was never the only source.</span></li>
+        </ul>
+      </article>
+    </div>
+    <div class="nut"><span class="k-label">Fish also brings</span><span class="chip c-constructive">Creatine</span><span class="chip c-chill">DHA (omega-3)</span><span class="chip c-curious">Iodine</span><span class="chip c-caring">Vitamin B12</span><span class="chip c-neutral">Selenium</span></div>
+  </div>
+</section>
+
+<!-- 03 -->
+<section class="block" id="food">
+  <div class="wrap">
+    <div class="eyebrow"><b>03</b> · Food</div>
+    <h2>Food gives about a gram a day. Supplements give three to five.</h2>
+    <p class="lede">Creatine is found almost only in animal foods, mostly meat and fish. Plants have next to none.<a class="ref" href="#src-10">[10]</a> Set portions below to see what a day’s eating provides. Figures are for <b>raw</b> weight: cooking turns some creatine into creatinine, so a cooked meal gives less.<a class="ref" href="#src-11">[11]</a></p>
+
+    <div class="plate">
+      <div class="pl-list">
+        <div class="pl-head" aria-hidden="true"><span>Food</span><span>g per kg</span><span>Portion</span><span>Creatine</span></div>
+        <div id="plRows"></div>
+        <p class="pl-foot">Herring, pork, beef, salmon, tuna, cod and milk from Balsom and colleagues.<a class="ref" href="#src-10">[10]</a> Chicken from Harris and colleagues: about 30 mmol per kg, roughly 3.9 g.<a class="ref" href="#src-11">[11]</a> Values vary by species, cut and handling.</p>
+      </div>
+      <div class="pl-sum">
+        <span class="k-label">Your plate, raw weight</span>
+        <div class="pl-total" id="plTotal" aria-live="polite">0 g</div>
+        <div>
+          <div class="gwrap">
+            <span class="top" style="left:66.7%">3–5 g studied dose</span>
+            <div class="gauge" role="img" aria-label="Creatine from your plate compared with 1 gram from a typical diet and the 3 to 5 gram supplement dose" id="plGauge"><span class="dose" style="left:50%;width:33.3%"></span><span class="hi" id="plHi"></span><span class="fill" id="plFill"></span><span class="one" style="left:16.7%"></span></div>
+          </div>
+          <div class="gbot"><span style="left:calc(16.7% - 1px)">↑ 1 g typical diet</span></div>
+        </div>
+        <p id="plMsg">Pick a preset or set portions to start.</p>
+        <div class="presets" role="group" aria-label="Presets">
+          <button type="button" class="btn" data-p="steak">Steak night</button>
+          <button type="button" class="btn" data-p="fish">Fish day</button>
+          <button type="button" class="btn" data-p="mixed">Mixed day</button>
+          <button type="button" class="btn ghost" data-p="clear"><svg><use href="#ic-reset"/></svg>Clear</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="punch"><span class="k-label">Two corrections to common tables</span><b>Chicken isn’t 2 g per kg.</b> Raw chicken measured about 30 mmol per kg, roughly 3.9 g, close to beef in the same study.<a class="ref" href="#src-11">[11]</a> The 2 g figure in many tables is for plaice, a flatfish.<a class="ref" href="#src-10">[10]</a> And <b>herring ranges from 6.5 to 10 g per kg</b>, so a single “8 g” is a midpoint.<a class="ref" href="#src-10">[10]</a></div>
+  </div>
+</section>
+
+<!-- 04 -->
+<section class="block" id="evidence">
+  <div class="wrap">
+    <div class="eyebrow"><b>04</b> · The evidence</div>
+    <h2>Strong for muscle. Promising for memory. Unproven for dementia.</h2>
+    <p class="lede">The grades below are for creatine monohydrate, the form used in almost all the research.<a class="ref" href="#src-12">[12]</a> For muscle, the benefit shows up when creatine is <b>paired with resistance training</b>.</p>
+
+    <div class="base">
+      <div class="base-l">
+        <span class="k-label" style="color:var(--constructive)">Muscle: the clearest result</span>
+        <h3>1.37 kg more lean tissue than training alone.</h3>
+        <p>Across <b>22 trials and 721 adults</b> with an average age of 57 to 70, people lifting 2 to 3 times a week gained more lean tissue and more chest and leg press strength with creatine than with placebo.<a class="ref" href="#src-13">[13]</a></p>
+        <span class="k-label" style="color:var(--chill-bright);margin-top:6px">Brain: smaller and less certain</span>
+        <p>Across <b>16 trials</b>, memory improved by a small amount, with moderate certainty. Other thinking skills were low certainty.<a class="ref" href="#src-14">[14]</a> A corrected earlier review found the memory gain only in adults aged 66 to 76.<a class="ref" href="#src-15">[15]</a></p>
+      </div>
+      <div class="base-r">
+        <div class="fx" style="--c:var(--constructive)">
+          <span class="lb"><b>Lean tissue, older adults lifting weights</b> · extra kg vs placebo <span>1.37 (0.97 to 1.76)</span></span>
+          <div class="fx-track" role="img" aria-label="Extra lean tissue 1.37 kilograms, 95 percent confidence interval 0.97 to 1.76"><span class="tk" style="left:50%"></span><span class="ci" style="left:48.5%;width:39.5%"></span><span class="pt" style="left:68.5%"></span></div>
+          <div class="ax"><span>0 kg</span><span style="left:50%">1 kg</span><span style="left:100%">2 kg</span></div>
+        </div>
+        <div class="fx-gap"></div>
+        <div class="fx" style="--c:var(--chill-bright)">
+          <span class="lb"><b>Memory, 16 trials</b> · moderate certainty <span>0.31 (0.18 to 0.44)</span></span>
+          <div class="fx-track" role="img" aria-label="Memory effect size 0.31, confidence interval 0.18 to 0.44"><span class="tk" style="left:25%"></span><span class="tk" style="left:62.5%"></span><span class="ci" style="left:22.5%;width:32.5%"></span><span class="pt" style="left:38.75%"></span></div>
+        </div>
+        <div class="fx" style="--c:var(--curious)">
+          <span class="lb"><b>Depression symptoms, 11 trials</b> · very low certainty <span>0.34 (0.00 to 0.68)</span></span>
+          <div class="fx-track" role="img" aria-label="Depression symptom effect size 0.34, confidence interval 0 to 0.68"><span class="tk" style="left:25%"></span><span class="tk" style="left:62.5%"></span><span class="ci" style="left:0;width:85%"></span><span class="pt" style="left:42.5%"></span></div>
+          <div class="ax"><span>0</span><span style="left:25%">0.2 small</span><span style="left:62.5%">0.5 moderate</span><span style="left:100%">0.8</span></div>
+        </div>
+        <p class="cap">Dots are the pooled result, bars the 95% range.<a class="ref" href="#src-13">[13]</a><a class="ref" href="#src-14">[14]</a><a class="ref" href="#src-16">[16]</a> The depression result equals about 2.2 points on the Hamilton scale, below the 3 points considered meaningful.<a class="ref" href="#src-16">[16]</a></p>
+      </div>
+    </div>
+
+    <h3 class="sub-h">Every claim, graded.</h3>
+    <p class="lede">From well established to myth. Each row says who it was tested in.</p>
+    <div class="tally" aria-label="How the claims grade">
+      <div class="tally-bar" id="tallyBar"></div>
+      <div class="tally-key" id="tallyKey"></div>
+    </div>
+    <div class="filters" role="group" aria-label="Filter claims by area" id="filters"></div>
+    <div class="ladder" id="ladder" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- 05 -->
+<section class="block" id="mismatch">
+  <div class="wrap">
+    <div class="eyebrow"><b>05</b> · The mismatch idea</div>
+    <h2>Do modern diets leave us short? Plausible, not proven.</h2>
+    <p class="lede">The idea: we evolved eating varying amounts of fish and meat, some modern diets supply less, and supplements top us back up. Parts of it hold up. Parts can’t be tested.</p>
+    <div class="two">
+      <div class="side" style="--accent:var(--constructive)">
+        <span class="k-label">Points for it</span>
+        <h3>Stores sit below their ceiling.</h3>
+        <ul class="verdicts">
+          <li><span class="vi y"><svg><use href="#ic-check"/></svg></span><span>On a normal diet of 1 to 2 g a day, muscle stores are about <b>60 to 80% full</b>.<a class="ref" href="#src-2">[2]</a></span></li>
+          <li><span class="vi y"><svg><use href="#ic-check"/></svg></span><span>Vegetarians start lower, at <b>90 to 110 mmol/kg</b> of dry muscle against an average of about 120, and gain more from supplements.<a class="ref" href="#src-2">[2]</a></span></li>
+          <li><span class="vi y"><svg><use href="#ic-check"/></svg></span><span>In two small trials, vegetarians’ memory or reasoning improved on creatine.<a class="ref" href="#src-17">[17]</a><a class="ref" href="#src-18">[18]</a></span></li>
+        </ul>
+      </div>
+      <div class="side" style="--accent:var(--caring)">
+        <span class="k-label">Points against, or unknown</span>
+        <h3>No one knows the “natural” intake.</h3>
+        <ul class="verdicts">
+          <li><span class="vi n"><svg><use href="#ic-x"/></svg></span><span>Ancestral diets <b>varied widely</b>, and the fossil record can’t give a daily amount.</span></li>
+          <li><span class="vi m"><svg><use href="#ic-minus"/></svg></span><span>Creatine isn’t an essential nutrient: the body makes its own, so there’s <b>no official daily target</b>.<a class="ref" href="#src-12">[12]</a></span></li>
+          <li><span class="vi m"><svg><use href="#ic-minus"/></svg></span><span>Stores that <b>rise with supplements</b> don’t prove that normal stores cause harm.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="punch"><span class="k-label">How to read it</span>Treat the mismatch idea as a question worth testing. <b>The case for supplementing rests on the trial results above</b>, not on the evolutionary story.</div>
+  </div>
+</section>
+
+<!-- 06 -->
+<section class="block" id="check">
+  <div class="wrap">
+    <div class="eyebrow"><b>06</b> · Check first</div>
+    <h2>Check these before you start.</h2>
+    <p class="lede">At studied doses creatine has a good safety record in healthy people.<a class="ref" href="#src-2">[2]</a> These are the situations where it needs a conversation first.</p>
+    <div class="checks">
+      <div class="ck" style="--accent:var(--caring);--accent-dim:var(--caring-dim)">
+        <span class="ico"><svg><use href="#ic-droplet"/></svg></span>
+        <h3>Kidney disease</h3>
+        <p>The safety data come mostly from people with healthy kidneys.<a class="ref" href="#src-2">[2]</a> If you have kidney disease, or a past test showed reduced kidney function, <b>ask your GP or kidney specialist first</b>.</p>
+      </div>
+      <div class="ck" style="--accent:var(--curious);--accent-dim:var(--curious-dim)">
+        <span class="ico"><svg><use href="#ic-flask"/></svg></span>
+        <h3>A blood test coming up</h3>
+        <p>Creatine can raise blood creatinine, the marker used to estimate kidney function, so results can <b>look worse than they are</b>.<a class="ref" href="#src-19">[19]</a> Tell your GP you take it.</p>
+      </div>
+      <div class="ck" style="--accent:var(--caring);--accent-dim:var(--caring-dim)">
+        <span class="ico"><svg><use href="#ic-waves"/></svg></span>
+        <h3>Bipolar disorder</h3>
+        <p>In a small open study, both participants with bipolar depression developed <b>hypomania or mania</b> on creatine.<a class="ref" href="#src-20">[20]</a> Two people did in a later placebo-controlled trial.<a class="ref" href="#src-21">[21]</a> Talk to your psychiatrist or GP first.</p>
+      </div>
+      <div class="ck" style="--accent:var(--chill-bright);--accent-dim:var(--chill-dim)">
+        <span class="ico"><svg><use href="#ic-baby"/></svg></span>
+        <h3>Pregnant, breastfeeding or under 18</h3>
+        <p>Most trials are in adults who aren’t pregnant. <b>Get individual advice</b> before starting.</p>
+      </div>
+      <div class="ck" style="--accent:var(--constructive);--accent-dim:var(--constructive-dim)">
+        <span class="ico"><svg><use href="#ic-shield"/></svg></span>
+        <h3>Competing in sport</h3>
+        <p>Supplements can be contaminated with banned substances. The Australian Institute of Sport advises athletes to use <b>only batch-tested products</b>.<a class="ref" href="#src-22">[22]</a></p>
+      </div>
+      <div class="ck" style="--accent:var(--chill-bright);--accent-dim:var(--chill-dim)">
+        <span class="ico"><svg><use href="#ic-utensils"/></svg></span>
+        <h3>Gut upset</h3>
+        <p>Mild, short-lived stomach upset can happen, mostly with large doses. <b>Split larger amounts</b> into servings of 10 g or less.<a class="ref" href="#src-22">[22]</a><a class="ref" href="#src-19">[19]</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 -->
+<section class="block" id="take">
+  <div class="wrap">
+    <div class="eyebrow"><b>07</b> · How to take it</div>
+    <h2>The routine the research used.</h2>
+    <p class="lede">If none of the checks apply and you want to try it, this is what the trials did. Tick the questions you’d like to raise with your GP or pharmacist, then copy the list.</p>
+
+    <div class="rt">
+      <div class="rt-card">
+        <h3>The studied routine</h3>
+        <ol class="tl">
+          <li><span class="when">Form</span><span><b>Creatine monohydrate</b> powder. About 99% of the safety and efficacy data are on this form.<a class="ref" href="#src-12">[12]</a></span></li>
+          <li><span class="when">Dose</span><span><b>3–5 g a day</b>, or about 0.1 g per kg of body weight.<a class="ref" href="#src-19">[19]</a></span></li>
+          <li><span class="when">Fill-up</span><span>At 3 g a day, muscle stores fill in about <b>4 weeks</b>. Loading at 20 g a day, split into four doses, gets there in about a week.<a class="ref" href="#src-23">[23]</a><a class="ref" href="#src-2">[2]</a></span></li>
+          <li><span class="when">Mix</span><span>Take it <b>straight after mixing</b>: in liquid it breaks down to creatinine. A meal or a carbohydrate drink helps uptake.<a class="ref" href="#src-12">[12]</a><a class="ref" href="#src-22">[22]</a></span></li>
+          <li><span class="when">Timing</span><span>Research hasn’t settled a best time of day. <b>Taking it daily</b> is what fills the stores.<a class="ref" href="#src-19">[19]</a></span></li>
+          <li><span class="when">Expect</span><span>A kilogram or two of extra weight early on, <b>mostly water</b>.<a class="ref" href="#src-19">[19]</a></span></li>
+        </ol>
+      </div>
+
+      <div class="rt-card">
+        <div class="rt-head"><h3>Questions to take</h3><span class="cnt" id="qCnt">0 selected</span></div>
+        <div class="qs" id="qs"></div>
+        <div class="acts">
+          <button type="button" class="btn" id="copyQ"><svg><use href="#ic-copy"/></svg><span>Copy list</span></button>
+          <button type="button" class="btn ghost" id="allQ"><svg><use href="#ic-check"/></svg><span>Select all</span></button>
+          <span class="msg" id="qMsg" aria-live="polite"></span>
+        </div>
+        <p class="fineprint">Your ticks are saved in this browser only.</p>
+      </div>
+    </div>
+
+    <details class="sources">
+      <summary><svg><use href="#ic-chev"/></svg>Sources<span>28</span></summary>
+      <ol>
+        <li id="src-1">Wyss M, Kaddurah-Daouk R. <a href="https://doi.org/10.1152/physrev.2000.80.3.1107" target="_blank" rel="noopener">Creatine and creatinine metabolism</a>. Physiol Rev, 2000.</li>
+        <li id="src-2">Kreider RB, Kalman DS, Antonio J, et al. <a href="https://doi.org/10.1186/s12970-017-0173-z" target="_blank" rel="noopener">International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine</a>. J Int Soc Sports Nutr, 2017.</li>
+        <li id="src-3">Cooper R, Naclerio F, Allgrove J, Jimenez A. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3407788" target="_blank" rel="noopener">Creatine supplementation with specific view to exercise/sports performance: an update</a>. J Int Soc Sports Nutr, 2012.</li>
+        <li id="src-4">Dechent P, Pouwels PJW, Wilken B, Hanefeld F, Frahm J. <a href="https://doi.org/10.1152/ajpregu.1999.277.3.R698" target="_blank" rel="noopener">Increase of total creatine in human brain after oral supplementation of creatine-monohydrate</a>. Am J Physiol, 1999.</li>
+        <li id="src-5">Gordji-Nejad A, Matusch A, Kleedörfer S, et al. <a href="https://doi.org/10.1038/s41598-024-54249-9" target="_blank" rel="noopener">Single dose creatine improves cognitive performance and induces changes in cerebral high energy phosphates during sleep deprivation</a>. Sci Rep, 2024.</li>
+        <li id="src-6">Braun DR, Harris JWK, Levin NE, et al. <a href="https://doi.org/10.1073/pnas.1002181107" target="_blank" rel="noopener">Early hominin diet included diverse terrestrial and aquatic animals 1.95 Ma in East Turkana, Kenya</a>. PNAS, 2010.</li>
+        <li id="src-7">UNSW Newsroom. <a href="https://www.unsw.edu.au/newsroom/news/2010/06/crocs-and-fish-key-to-human-evolution" target="_blank" rel="noopener">Crocs and fish key to human evolution</a>. June 2010.</li>
+        <li id="src-8"><a href="https://repository.si.edu/items/fbb163f4-d245-42d3-8bb8-760b541dd1ff" target="_blank" rel="noopener">Early Pleistocene aquatic resource use in the Turkana Basin</a>. Elsevier; record at Smithsonian Research Online.</li>
+        <li id="src-9">Steele TE. <a href="https://doi.org/10.1073/pnas.1005992107" target="_blank" rel="noopener">A unique hominin menu dated to 1.95 million years ago</a>. PNAS, 2010.</li>
+        <li id="src-10">Balsom PD, Söderlund K, Ekblom B. <a href="https://doi.org/10.2165/00007256-199418040-00005" target="_blank" rel="noopener">Creatine in humans with special reference to creatine supplementation</a>. Sports Med, 1994.</li>
+        <li id="src-11">Harris RC, Lowe JA, Warnes K, Orme CE. <a href="https://doi.org/10.1016/s0034-5288(97)90181-8" target="_blank" rel="noopener">The concentration of creatine in meat, offal and commercial dog food</a>. Res Vet Sci, 1997. Grams from mmol: 30 mmol × 131.1 g/mol ≈ 3.9 g.</li>
+        <li id="src-12">Australian Institute of Sport. <a href="https://www.ais.gov.au/__data/assets/pdf_file/0007/1000501/Sport-supplement-fact-sheets-Creatine-v4.pdf" target="_blank" rel="noopener">Creatine monohydrate: AIS Sports Supplement Framework fact sheet</a>, and <a href="https://www.ausport.gov.au/ais/nutrition/supplements/group_a/performance-supplements2/creatine" target="_blank" rel="noopener">Group A: creatine</a>.</li>
+        <li id="src-13">Chilibeck PD, Kaviani M, Candow DG, Zello GA. <a href="https://doi.org/10.2147/OAJSM.S123529" target="_blank" rel="noopener">Effect of creatine supplementation during resistance training on lean tissue mass and muscular strength in older adults: a meta-analysis</a>. Open Access J Sports Med, 2017.</li>
+        <li id="src-14">Xu C, Bi S, Zhang W, Luo L. <a href="https://doi.org/10.3389/fnut.2024.1424972" target="_blank" rel="noopener">The effects of creatine supplementation on cognitive function in adults: a systematic review and meta-analysis</a>. Front Nutr, 2024.</li>
+        <li id="src-15">Prokopidis K, et al. <a href="https://doi.org/10.1093/nutrit/nuac064" target="_blank" rel="noopener">Effects of creatine supplementation on memory in healthy individuals: a systematic review and meta-analysis of randomized controlled trials</a>. Nutr Rev, 2023, with the authors’ <a href="https://doi.org/10.1093/nutrit/nuac111" target="_blank" rel="noopener">corrected analysis</a>.</li>
+        <li id="src-16">Eckert I, Lima J, et al. <a href="https://www.cambridge.org/core/journals/british-journal-of-nutrition/article/abs/creatine-supplementation-for-treating-symptoms-of-depression-a-systematic-review-and-metaanalysis/32402D649A44771955050ED518B6E564" target="_blank" rel="noopener">Creatine supplementation for treating symptoms of depression: a systematic review and meta-analysis</a>. Br J Nutr, 2025.</li>
+        <li id="src-17">Benton D, Donohoe R. <a href="https://doi.org/10.1017/S0007114510004733" target="_blank" rel="noopener">The influence of creatine supplementation on the cognitive functioning of vegetarians and omnivores</a>. Br J Nutr, 2011.</li>
+        <li id="src-18">Rae C, Digney AL, McEwan SR, Bates TC. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1691485" target="_blank" rel="noopener">Oral creatine monohydrate supplementation improves brain performance: a double-blind, placebo-controlled, cross-over trial</a>. Proc Biol Sci, 2003.</li>
+        <li id="src-19">Antonio J, Candow DG, Forbes SC, et al. <a href="https://doi.org/10.1186/s12970-021-00412-w" target="_blank" rel="noopener">Common questions and misconceptions about creatine supplementation: what does the scientific evidence really show?</a> J Int Soc Sports Nutr, 2021.</li>
+        <li id="src-20">Roitman S, Green T, Osher Y, Karni N, Levine J. <a href="https://doi.org/10.1111/j.1399-5618.2007.00532.x" target="_blank" rel="noopener">Creatine monohydrate in resistant depression: a preliminary study</a>. Bipolar Disord, 2007.</li>
+        <li id="src-21">Jeryous Fares B, Zhou C, Fabiano N, et al. <a href="https://doi.org/10.1177/07067437251408171" target="_blank" rel="noopener">The effect of creatine monohydrate on mental disorders: a systematic review of randomized controlled trials</a>. Can J Psychiatry, 2026.</li>
+        <li id="src-22">Australian Institute of Sport. <a href="https://www.ais.gov.au/__data/assets/pdf_file/0013/1001380/Creatine-InfographicFINAL.pdf" target="_blank" rel="noopener">Creatine infographic</a>. AIS Sports Supplement Framework.</li>
+        <li id="src-23">Hultman E, Söderlund K, Timmons JA, Cederblad G, Greenhaff PL. <a href="https://doi.org/10.1152/jappl.1996.81.1.232" target="_blank" rel="noopener">Muscle creatine loading in men</a>. J Appl Physiol, 1996.</li>
+        <li id="src-24">Devries MC, Phillips SM. <a href="https://doi.org/10.1249/MSS.0000000000000220" target="_blank" rel="noopener">Creatine supplementation during resistance training in older adults: a meta-analysis</a>. Med Sci Sports Exerc, 2014.</li>
+        <li id="src-25">Forbes SC, Candow DG, Ostojic SM, Roberts MD, Chilibeck PD. <a href="https://doi.org/10.3390/nu13061912" target="_blank" rel="noopener">Meta-analysis examining the importance of creatine ingestion strategies on lean tissue mass and strength in older adults</a>. Nutrients, 2021.</li>
+        <li id="src-26">Forbes SC, Chilibeck PD, Candow DG. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5928444" target="_blank" rel="noopener">Creatine supplementation during resistance training does not lead to greater bone mineral density in older humans: a brief meta-analysis</a>. 2018.</li>
+        <li id="src-27">Gordji-Nejad A, Matusch A, Hengstler L, et al. <a href="https://doi.org/10.3390/nu18081192" target="_blank" rel="noopener">Single-dose creatine reduces sleep deprivation-induced deterioration in cognitive performance</a>. Nutrients, 2026.</li>
+        <li id="src-28">Smith AN, et al. <a href="https://doi.org/10.1002/trc2.70101" target="_blank" rel="noopener">Creatine monohydrate pilot in Alzheimer’s: feasibility, brain creatine, and cognition</a>. Alzheimers Dement (N Y), 2025.</li>
+      </ol>
+    </details>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <div class="eyebrow">The short version</div>
+    <h2>An energy buffer first, a gym supplement second.</h2>
+    <p class="lede">Creatine keeps ATP topped up when demand jumps. Supplementing has strong evidence for muscle, especially alongside resistance training, and a promising but unsettled record for the brain. The evolutionary story is a good question, not yet an answer.</p>
+    <div class="links">
+      <a class="companion" href="https://www.selfdriven.health/walking">Walking <svg><use href="#ic-arrow"/></svg></a>
+      <a class="companion" href="https://www.selfdriven.health/ketosis">Ketosis <svg><use href="#ic-arrow"/></svg></a>
+      <a class="companion" href="https://www.selfdriven.health/self-tests">Self-tests <svg><use href="#ic-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="sd-foot">
+  <a class="sd-logo" href="https://www.selfdriven.health/" aria-label="selfdriven.health home"><span class="markdots" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><em>health</em></span></a>
+  <div class="sd-tag">Feel · Grow · Move</div>
+  <nav class="sd-more" aria-label="More guides"><a href="https://www.selfdriven.health/ketosis"><i style="background:var(--constructive)"></i>Ketosis</a><a href="https://www.selfdriven.health/walking"><i style="background:var(--constructive)"></i>Walking</a><a href="https://www.selfdriven.health/anti-inflammatory"><i style="background:var(--constructive)"></i>Anti-inflammatory</a><a href="https://www.selfdriven.health/self-tests"><i style="background:var(--constructive)"></i>Self-tests</a><a href="https://www.selfdriven.health/depression"><i style="background:var(--chill-bright)"></i>Depression</a><a href="https://www.selfdriven.health/#guides"><i style="background:var(--caring)"></i>All guides</a></nav>
+  <div class="sd-divider"></div>
+  <div class="sd-init">Companion to <a href="https://selfdriven.you" target="_blank" rel="noopener">selfdriven.you</a></div>
+  <div class="sd-init">An initiative of the <a href="https://selfdriven.foundation" target="_blank" rel="noopener">selfdriven Foundation</a></div>
+  <p class="sd-note"><b>Plain language, evidence-checked, and not medical advice.</b> If you have kidney disease or bipolar disorder, or you’re pregnant or under 18, talk to your doctor before taking creatine.</p>
+</footer>
+
+<script>
+/* ================= 03 · plate counter ================= */
+(function(){
+  var host = document.getElementById('plRows'); if (!host) return;
+  var FOODS = [
+    { id:'herring', name:'Herring', lo:6.5, hi:10 },
+    { id:'pork', name:'Pork', lo:5.0, hi:5.0 },
+    { id:'beef', name:'Beef', lo:4.5, hi:4.5 },
+    { id:'salmon', name:'Salmon', lo:4.5, hi:4.5 },
+    { id:'tuna', name:'Tuna', lo:4.0, hi:4.0 },
+    { id:'chicken', name:'Chicken', lo:3.9, hi:3.9, note:'often misquoted as 2' },
+    { id:'cod', name:'Cod', lo:3.0, hi:3.0 },
+    { id:'milk', name:'Milk', lo:0.1, hi:0.1, unit:'ml', note:'per litre' },
+    { id:'plants', name:'Vegetables, fruit, grains', lo:0, hi:0, note:'trace amounts' }
+  ];
+  var STEP = 50, MAX = 1000;
+  var PRESETS = {
+    steak: { beef:250 },
+    fish: { salmon:150, tuna:100 },
+    mixed: { chicken:150, pork:100, milk:250 },
+    clear: {}
+  };
+  var KEY = 'sdh-creatine-plate';
+  var portions = {};
+  try { portions = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e){ portions = {}; }
+  if (typeof portions !== 'object' || Array.isArray(portions)) portions = {};
+
+  function fmt(n){ return n < 0.05 && n > 0 ? '<0.1' : (Math.round(n*10)/10).toFixed(1); }
+  function gk(f){ return f.lo === f.hi ? (f.lo === 0 ? '~0' : f.lo.toFixed(1)) : f.lo + '–' + f.hi; }
+
+  host.innerHTML = FOODS.map(function(f){
+    return '<div class="pl-row" id="row-' + f.id + '">' +
+      '<span class="fn">' + f.name + (f.note ? '<small>' + f.note + '</small>' : '') + '</span>' +
+      '<span class="gk">' + gk(f) + '<i> g/kg</i></span>' +
+      '<span class="step"><button type="button" data-d="-1" data-id="' + f.id + '" aria-label="Less ' + f.name + '"><svg><use href="#ic-minus"/></svg></button>' +
+      '<output id="out-' + f.id + '" aria-live="polite">0 ' + (f.unit || 'g') + '</output>' +
+      '<button type="button" data-d="1" data-id="' + f.id + '" aria-label="More ' + f.name + '"><svg><use href="#ic-plus"/></svg></button></span>' +
+      '<span class="cg" id="cg-' + f.id + '">0.0 g</span></div>';
+  }).join('');
+
+  var totalEl = document.getElementById('plTotal'), fill = document.getElementById('plFill'),
+      hiEl = document.getElementById('plHi'), msg = document.getElementById('plMsg');
+
+  function render(){
+    var lo = 0, hi = 0, any = false;
+    FOODS.forEach(function(f){
+      var g = +portions[f.id] || 0; if (g < 0) g = 0; if (g > MAX) g = MAX; portions[f.id] = g;
+      var cl = g / 1000 * f.lo, ch = g / 1000 * f.hi;
+      lo += cl; hi += ch; if (g > 0) any = true;
+      document.getElementById('out-' + f.id).textContent = g + ' ' + (f.unit || 'g');
+      document.getElementById('cg-' + f.id).textContent = (cl === ch ? fmt(cl) : fmt(cl) + '–' + fmt(ch)) + ' g';
+      document.getElementById('row-' + f.id).classList.toggle('on', g > 0 && f.hi > 0);
+      var btns = document.querySelectorAll('#row-' + f.id + ' button');
+      btns[0].disabled = g <= 0; btns[1].disabled = g >= MAX;
+    });
+    var same = Math.abs(hi - lo) < 0.05;
+    totalEl.innerHTML = (same ? fmt(lo) : fmt(lo) + '–' + fmt(hi)) + '<small>g creatine</small>';
+    fill.style.width = Math.min(lo / 6 * 100, 100) + '%';
+    hiEl.style.width = Math.min(hi / 6 * 100, 100) + '%';
+    var beefForFive = Math.round(5 / 4.5 * 10) / 10;
+    if (!any) msg.innerHTML = 'Pick a preset or set portions to start. For scale, <b>5 g takes about ' + beefForFive + ' kg of raw beef</b>.';
+    else if (hi < 1) msg.innerHTML = 'Below the <b>roughly 1 g</b> a typical omnivore diet supplies.';
+    else if (hi < 3) msg.innerHTML = 'Around a typical diet’s intake. Reaching the <b>3–5 g</b> studied dose from food alone takes large amounts of meat or fish.';
+    else msg.innerHTML = 'Within or above the studied dose, from a <b>lot of food</b>. Raw weights: cooking lowers the real figure.';
+    try { localStorage.setItem(KEY, JSON.stringify(portions)); } catch(e){}
+  }
+
+  host.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-id]'); if (!b) return;
+    var id = b.getAttribute('data-id');
+    portions[id] = Math.max(0, Math.min(MAX, (+portions[id] || 0) + (+b.getAttribute('data-d')) * STEP));
+    render();
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.presets button'), function(b){
+    b.addEventListener('click', function(){
+      var p = PRESETS[b.getAttribute('data-p')] || {};
+      portions = {}; Object.keys(p).forEach(function(k){ portions[k] = p[k]; });
+      render();
+    });
+  });
+  render();
+})();
+
+/* ================= 04 · claims ladder ================= */
+(function(){
+  var host = document.getElementById('ladder'); if (!host) return;
+  var GRADES = {
+    strong: { label:'Strong', cls:'g-strong', col:'var(--constructive)' },
+    prom: { label:'Promising', cls:'g-prom', col:'var(--chill-bright)' },
+    mixed: { label:'Mixed', cls:'g-mixed', col:'var(--curious)' },
+    none: { label:'Not shown', cls:'g-none', col:'rgba(240,238,255,.35)' },
+    myth: { label:'Myth', cls:'g-myth', col:'var(--caring)' }
+  };
+  var ORDER = ['strong','prom','mixed','none','myth'];
+  var AREAS = { all:'All', mus:'Muscle & performance', brain:'Brain & mood', safe:'Safety & myths' };
+  var AREA_IC = { mus:'ic-dumbbell', brain:'ic-brain', safe:'ic-shield' };
+  var CLAIMS = [
+    { a:'mus', g:'strong', cl:'Adds strength and lean mass when paired with resistance training, including in older adults.', in:'Older adults, with training',
+      ev:'22 trials, 721 adults with an average age of 57 to 70: <b>1.37 kg</b> more lean tissue than training alone, plus bigger chest and leg press gains.<a class="ref" href="#src-13">[13]</a> An earlier meta-analysis pointed the same way.<a class="ref" href="#src-24">[24]</a>' },
+    { a:'mus', g:'strong', cl:'Improves short, repeated bursts of high-intensity exercise.', in:'Athletes',
+      ev:'Rated <b>Group A</b>, strong evidence for specific uses, in the Australian Institute of Sport supplement framework.<a class="ref" href="#src-12">[12]</a>' },
+    { a:'mus', g:'none', cl:'Builds muscle without training.', in:'Not the question the main trials asked',
+      ev:'The muscle trials pair creatine with resistance training.<a class="ref" href="#src-13">[13]</a><a class="ref" href="#src-25">[25]</a> They don’t show what it does on its own.' },
+    { a:'mus', g:'none', cl:'Strengthens bones in older adults.', in:'Older adults, with training',
+      ev:'A meta-analysis of trials with resistance training found <b>no difference</b> in hip or spine bone density.<a class="ref" href="#src-26">[26]</a>' },
+    { a:'mus', g:'myth', cl:'You need a loading phase first.', in:'Healthy men',
+      ev:'3 g a day for 28 days reached the <b>same muscle levels</b> as 20 g a day for 6 days. Loading only gets there sooner.<a class="ref" href="#src-23">[23]</a><a class="ref" href="#src-19">[19]</a>' },
+    { a:'brain', g:'mixed', cl:'Improves memory.', in:'Healthy adults and patient groups',
+      ev:'16 trials, 492 adults: a <b>small memory gain</b>, moderate certainty, and no change in overall thinking or executive function.<a class="ref" href="#src-14">[14]</a> A corrected earlier review found the gain only in adults aged 66 to 76.<a class="ref" href="#src-15">[15]</a>' },
+    { a:'brain', g:'prom', cl:'Helps people who eat little or no meat more.', in:'Young vegetarians',
+      ev:'Memory improved in vegetarians but not meat-eaters in a trial of 121 young women.<a class="ref" href="#src-17">[17]</a> A trial in 45 young vegetarians found better working memory and reasoning.<a class="ref" href="#src-18">[18]</a> <b>Both small and short.</b>' },
+    { a:'brain', g:'prom', cl:'Softens the mental hit of a night without sleep.', in:'Healthy adults, in a lab',
+      ev:'A single large dose of 0.35 g per kg reduced the drop in test scores over 21 hours awake.<a class="ref" href="#src-5">[5]</a> A 2026 follow-up at 0.2 g per kg found a <b>smaller effect</b>.<a class="ref" href="#src-27">[27]</a>' },
+    { a:'brain', g:'none', cl:'Prevents dementia.', in:'People who already had Alzheimer’s disease',
+      ev:'The only trial had <b>20 people, no placebo group</b> and ran 8 weeks at 20 g a day. Brain creatine and test scores rose.<a class="ref" href="#src-28">[28]</a> It tested feasibility in people who already had the disease, so it can’t show prevention.' },
+    { a:'brain', g:'mixed', cl:'Eases depression.', in:'Mostly women, alongside treatment',
+      ev:'Pooled across 11 trials, the effect equalled about <b>2.2 points</b> on the Hamilton scale, below the 3 points considered meaningful, at very low certainty.<a class="ref" href="#src-16">[16]</a> In a later review, 2 of 5 placebo-controlled trials found a benefit when creatine was added to treatment.<a class="ref" href="#src-21">[21]</a>' },
+    { a:'safe', g:'myth', cl:'Damages healthy kidneys.', in:'Healthy adults',
+      ev:'Reviews find no kidney harm at recommended doses in healthy people, with up to 30 g a day for 5 years studied.<a class="ref" href="#src-2">[2]</a><a class="ref" href="#src-19">[19]</a> It can <b>raise blood creatinine</b>, which affects kidney test results.' },
+    { a:'safe', g:'mixed', lbl:'Partly true', cl:'Any weight gained is just water.', in:'Adults, with and without training',
+      ev:'The 1 to 3 kg gained during loading is <b>mostly water</b>. Creatine doesn’t add fat, and with training some later gain is lean tissue.<a class="ref" href="#src-19">[19]</a>' },
+    { a:'safe', g:'myth', cl:'Causes cramps and dehydration.', in:'Athletes and patients',
+      ev:'Controlled studies don’t show it. In college football players, creatine users had <b>less cramping</b>.<a class="ref" href="#src-19">[19]</a>' },
+    { a:'safe', g:'none', cl:'Causes hair loss.', in:'Young men',
+      ev:'One small study saw a rise in DHT, a hormone linked to balding, and it hasn’t been repeated. <b>No study has reported hair loss.</b><a class="ref" href="#src-19">[19]</a>' },
+    { a:'safe', g:'myth', cl:'Newer forms work better than monohydrate.', in:'Product claims',
+      ev:'About 99% of the safety and efficacy data are on monohydrate, and the AIS sees <b>no scientific reason</b> to choose another form.<a class="ref" href="#src-12">[12]</a>' }
+  ];
+  var area = 'all';
+
+  var counts = {}; ORDER.forEach(function(g){ counts[g] = 0; });
+  CLAIMS.forEach(function(c){ counts[c.g]++; });
+  document.getElementById('tallyBar').innerHTML = ORDER.filter(function(g){ return counts[g]; }).map(function(g){
+    return '<i style="width:' + (counts[g] / CLAIMS.length * 100) + '%;background:' + GRADES[g].col + '"></i>';
+  }).join('');
+  document.getElementById('tallyKey').innerHTML = ORDER.filter(function(g){ return counts[g]; }).map(function(g){
+    return '<span><i style="background:' + GRADES[g].col + '"></i>' + GRADES[g].label + ' <b>' + counts[g] + '</b></span>';
+  }).join('');
+
+  var fl = document.getElementById('filters');
+  fl.innerHTML = Object.keys(AREAS).map(function(k){
+    var n = k === 'all' ? CLAIMS.length : CLAIMS.filter(function(c){ return c.a === k; }).length;
+    return '<button type="button" data-a="' + k + '" aria-pressed="' + (k === area) + '">' + (AREA_IC[k] ? '<svg><use href="#' + AREA_IC[k] + '"/></svg>' : '') + AREAS[k] + ' <span>' + n + '</span></button>';
+  }).join('');
+  fl.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-a]'); if (!b) return;
+    area = b.getAttribute('data-a');
+    Array.prototype.forEach.call(fl.querySelectorAll('button'), function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    render();
+  });
+
+  function render(){
+    var html = '';
+    ['mus','brain','safe'].forEach(function(k){
+      if (area !== 'all' && area !== k) return;
+      html += '<div class="grp"><svg><use href="#' + AREA_IC[k] + '"/></svg>' + AREAS[k] + '</div>';
+      CLAIMS.filter(function(c){ return c.a === k; }).forEach(function(c){
+        var G = GRADES[c.g];
+        html += '<div class="rung' + (c.g === 'myth' ? ' bf' : c.g === 'none' ? ' no' : '') + '">' +
+          '<span class="g"><span class="chip ' + G.cls + '">' + (c.lbl || G.label) + '</span></span>' +
+          '<div><div class="cl">' + c.cl + '</div><span class="in"><svg><use href="#ic-users"/></svg>' + c.in + '</span></div>' +
+          '<div class="ev">' + c.ev + '</div></div>';
+      });
+    });
+    host.innerHTML = html;
+  }
+  render();
+})();
+
+/* ================= 07 · questions ================= */
+(function(){
+  var host = document.getElementById('qs'); if (!host) return;
+  var QS = [
+    'Is my kidney function normal, and should we check it before I start?',
+    'Will creatine change how my blood test results are read?',
+    'Do any of my conditions or medicines make creatine a poor choice?',
+    'Given how I eat, is a supplement likely to add anything?',
+    'Would a resistance training plan help me more than a supplement?',
+    'Is creatine safe with my mood disorder or its treatment?'
+  ];
+  var KEY = 'sdh-creatine-qs', sel = [];
+  try { sel = JSON.parse(localStorage.getItem(KEY) || '[]') || []; } catch(e){ sel = []; }
+  if (!Array.isArray(sel)) sel = [];
+  var cnt = document.getElementById('qCnt'), msg = document.getElementById('qMsg');
+
+  function render(){
+    host.innerHTML = QS.map(function(q, i){
+      var on = sel.indexOf(i) > -1;
+      return '<button type="button" class="q" role="checkbox" aria-checked="' + on + '" data-i="' + i + '"><span class="bx"><svg><use href="#ic-check"/></svg></span><span>' + q + '</span></button>';
+    }).join('');
+    cnt.textContent = sel.length + ' selected';
+    try { localStorage.setItem(KEY, JSON.stringify(sel)); } catch(e){}
+  }
+  host.addEventListener('click', function(e){
+    var b = e.target.closest('.q'); if (!b) return;
+    var i = +b.getAttribute('data-i'), k = sel.indexOf(i);
+    if (k > -1) sel.splice(k, 1); else sel.push(i);
+    sel.sort(function(a, b){ return a - b; });
+    msg.textContent = ''; render();
+  });
+  document.getElementById('allQ').addEventListener('click', function(){
+    sel = QS.map(function(_, i){ return i; }); msg.textContent = ''; render();
+  });
+  document.getElementById('copyQ').addEventListener('click', function(){
+    var list = (sel.length ? sel : QS.map(function(_, i){ return i; })).map(function(i){ return '- ' + QS[i]; });
+    var s = 'Creatine: questions for my GP or pharmacist\n' + list.join('\n') + '\n\nFrom selfdriven.health/creatine';
+    var ok = function(){ msg.textContent = 'Copied.'; };
+    var fallback = function(){
+      var old = document.querySelector('.copy-fallback'); if (old) old.remove();
+      var ta = document.createElement('textarea'); ta.className = 'copy-fallback'; ta.readOnly = true; ta.value = s;
+      msg.parentNode.parentNode.appendChild(ta); ta.focus(); ta.select();
+      msg.textContent = 'Selected below. Copy it with your keyboard or long-press.';
+    };
+    try { navigator.clipboard.writeText(s).then(ok, fallback); } catch(e){ fallback(); }
+  });
+  render();
+})();
+</script>
+
+<script>
+/* selfdriven.health chrome: logo dot wave */
+(function(){
+  var dotsList = document.querySelectorAll('.sd-nav .markdots, .sd-foot .markdots');
+  Array.prototype.forEach.call(dotsList, function(dots){
+    function wave(){ dots.classList.remove('wave'); void dots.offsetWidth; dots.classList.add('wave'); }
+    if (dots.closest('.sd-nav')) { if (document.readyState === 'complete') wave(); else window.addEventListener('load', wave); }
+    (dots.parentNode || dots).addEventListener('mouseenter', wave);
+  });
+})();
+</script>
+
+</body>
+</html>
