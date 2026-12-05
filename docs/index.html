@@ -269,8 +269,8 @@ section[id]{scroll-margin-top:84px}
 .pt-soon{background:rgba(255,255,255,.06);color:var(--muted)}
 .pcard.soon{background:transparent;border:1.5px dashed var(--border2)}
 .pcard.soon:hover{transform:none;box-shadow:none}
-/* Coming next fills the last cell while live guides = 3n+2; use grid-column:1/-1 when live guides = 3n (15 now) */
-@media (min-width:921px){.pcards .pcard.soon{grid-column:1/-1}}
+/* Coming next closes the last row: 1 cell when live guides = 3n+2, span 2 when 3n+1 (16 now), grid-column:1/-1 when 3n */
+@media (min-width:921px){.pcards .pcard.soon{grid-column:span 2}}
 .soon-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:10px}
 .soon-list li{display:inline-flex;align-items:center;gap:8px;border:1.5px dashed var(--border2);border-radius:var(--pill);padding:6px 13px;font-size:13px;color:var(--soft)}
 .soon-list i{width:7px;height:7px;border-radius:50%;display:inline-block}
@@ -519,6 +519,7 @@ footer{padding:52px 24px 40px;border-top:1px solid var(--border);display:flex;fl
             <li><a href="/good-gut-smoothies">Good gut smoothies</a><span class="st on">Live</span></li>
             <li><a href="/probiotics">Probiotics</a><span class="st on">Live</span></li>
             <li><a href="/ketosis">Ketosis</a><span class="st on">Live</span></li>
+            <li><a href="/creatine">Creatine</a><span class="st on">Live</span></li>
             <li><a href="/fascia">Fascia and movement</a><span class="st on">Live</span></li>
             <li><a href="/eye-movement">Eye movement routine</a><span class="st on">Live</span></li>
             <li><a href="/vagus-nerve">Vagus nerve</a><span class="st on">Live</span></li>
@@ -718,6 +719,12 @@ footer{padding:52px 24px 40px;border-top:1px solid var(--border);display:flex;fl
           <h3>Ketosis</h3>
           <p>How your body switches from glucose to ketones, what blood ketone numbers mean, and why ketosis isn’t ketoacidosis. Twenty keto claims graded, who should check first, and questions for your GP.</p>
           <div class="pmeta"><span class="mono">Ketone reader · 20 claims</span><span class="go">Open guide <svg class="i" width="15" height="15"><use href="#ic-arrow-right"/></svg></span></div>
+        </a>
+        <a class="pcard rev" href="/creatine">
+          <div class="ptags"><span class="ptag pt-move">Physical</span></div>
+          <h3>Creatine</h3>
+          <p>How creatine recharges ATP in muscle, brain and heart, how much a day’s food gives you, and what the fish-eating ancestry story does and doesn’t show. Fifteen claims graded, who should check first, and the routine trials used.</p>
+          <div class="pmeta"><span class="mono">Plate counter · 15 claims</span><span class="go">Open guide <svg class="i" width="15" height="15"><use href="#ic-arrow-right"/></svg></span></div>
         </a>
         <div class="pcard soon rev">
           <div class="ptags"><span class="ptag pt-soon">Planned</span></div>
