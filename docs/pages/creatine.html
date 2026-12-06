@@ -11,6 +11,14 @@ permalink: /creatine
 <title>Creatine - selfdriven Health</title>
 <meta name="description" content="What creatine does in muscle, brain and heart, how much food and the body supply, what the fish-eating ancestry argument does and doesn’t show, which creatine claims the evidence supports, who should check first, and how it was taken in trials.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090f'/%3E%3Ccircle cx='14' cy='32' r='6' fill='%23f5c842'/%3E%3Ccircle cx='26.5' cy='32' r='6' fill='%23ff5f7e'/%3E%3Ccircle cx='39' cy='32' r='6' fill='%2300e5a0'/%3E%3Ccircle cx='51.5' cy='32' r='6' fill='%237b6cff'/%3E%3C/svg%3E">
+<meta property="og:site_name" content="selfdriven.health">
+<meta property="og:title" content="Creatine: what it does, what food gives you, and what the evidence supports">
+<meta property="og:url" content="https://www.selfdriven.health/creatine">
+<meta property="og:audio" content="https://www.selfdriven.health/assets/audio/Creatine_Fuels_Brains_Not_Just_Muscles.m4a">
+<meta property="og:audio:type" content="audio/mp4">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AudioObject","name":"Creatine fuels brains, not just muscles","description":"Audio episode on creatine, energy and the brain, from the selfdriven.health creatine guide.","contentUrl":"https://www.selfdriven.health/assets/audio/Creatine_Fuels_Brains_Not_Just_Muscles.m4a","encodingFormat":"audio/mp4","duration":"PT18M43S","inLanguage":"en-AU","isPartOf":{"@type":"WebPage","name":"Creatine - selfdriven Health","url":"https://www.selfdriven.health/creatine"},"publisher":{"@type":"Organization","name":"selfdriven Foundation","url":"https://selfdriven.foundation"}}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
@@ -376,6 +384,74 @@ h3{font-family:var(--display);font-weight:700;letter-spacing:-.03em;line-height:
   .pl-row .gk i{display:inline}.pl-row .fn{grid-area:fn}.pl-row .step{grid-area:step}.pl-row .gk{grid-area:gk;text-align:left}.pl-row .cg{grid-area:cg}
 }
 
+/* listen: podcast player */
+:root{--ink:#09090f;--constructive-line:rgba(0,229,160,.3)}
+.listen{padding-block:4px 0}
+.player{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 22px;align-items:center;padding:24px 26px 20px;border-radius:24px;background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--border2);position:relative;overflow:hidden}
+.player::before{content:'';position:absolute;inset:auto -20% -60% 30%;height:180px;background:radial-gradient(ellipse at center,var(--constructive-dim),transparent 70%);pointer-events:none}
+.pp{position:relative;width:68px;height:68px;border-radius:50%;display:grid;place-items:center;background:var(--constructive);color:var(--ink);transition:transform .2s,box-shadow .2s}
+.pp:hover{transform:scale(1.05);box-shadow:0 12px 30px rgba(0,0,0,.45)}
+.pp svg{width:26px;height:26px}
+.pp .i-pause{display:none}
+.player.playing .pp .i-play{display:none}
+.player.playing .pp .i-pause{display:block}
+.pp::after{content:'';position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--constructive);opacity:0;pointer-events:none}
+.player.playing .pp::after{animation:ppRing 2.4s ease-out infinite}
+.player.buffering .pp::after{opacity:.9;border-color:var(--constructive) transparent var(--constructive) transparent;animation:ppSpin 1s linear infinite}
+@keyframes ppRing{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(1.35)}}
+@keyframes ppSpin{to{transform:rotate(360deg)}}
+.au-meta{min-width:0;position:relative}
+.player h2.au-title{font-size:clamp(22px,2.9vw,31px);line-height:1.08;letter-spacing:-.035em;margin:6px 0 4px;max-width:none}
+.au-sub{font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 12px}
+.au-sub b{color:var(--soft);font-weight:500;font-variant-numeric:tabular-nums}
+.au-bar{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:16px;position:relative}
+.skip{display:inline-flex;align-items:center;gap:5px;height:36px;padding:0 12px;border-radius:var(--pill);border:1px solid var(--border2);background:var(--surface);color:var(--soft);font-family:var(--mono);font-size:12px;transition:color .2s,border-color .2s}
+.skip:hover{color:var(--text);border-color:rgba(255,255,255,.3)}
+.skip svg{width:15px;height:15px}
+.spd{min-width:58px;justify-content:center;color:var(--constructive);border-color:var(--constructive-line)}
+.tm{font-family:var(--mono);font-size:12.5px;color:var(--soft);font-variant-numeric:tabular-nums;min-width:48px}
+.tm.rem{text-align:right;color:var(--muted)}
+.seek{flex:1 1 200px;min-width:0;-webkit-appearance:none;appearance:none;height:8px;border-radius:4px;cursor:pointer;background:linear-gradient(90deg,var(--chill-bright),var(--constructive)) 0 0/var(--p,0%) 100% no-repeat,var(--neutral-dim)}
+.seek:focus-visible{outline:2px solid var(--chill-bright);outline-offset:6px}
+.seek::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:18px;height:18px;border-radius:50%;background:var(--text);border:3px solid var(--bg);box-shadow:0 0 0 1px var(--border2)}
+.seek::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:var(--text);border:3px solid var(--bg)}
+.seek::-moz-range-track{background:transparent}
+.player.failed .pp,.player.failed .au-bar{opacity:.4;pointer-events:none}
+.au-msg{grid-column:1/-1;margin-top:12px;font-size:13.5px;color:var(--soft);position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.au-msg a{color:var(--constructive)}
+.au-msg button{font-size:13px;color:var(--constructive);text-decoration:underline;text-underline-offset:3px}
+.au-note{grid-column:1/-1;margin-top:10px;font-size:12.5px;color:var(--muted);position:relative}
+.au-note a{color:var(--soft);text-underline-offset:3px}
+@media (max-width:640px){
+  .player{padding:18px;gap:4px 16px}
+  .pp{width:56px;height:56px}
+  .pp svg{width:22px;height:22px}
+  .seek{order:-1;flex-basis:100%}
+  .tm.rem{margin-left:auto}
+  .au-bar{gap:10px}
+}
+@media (prefers-reduced-motion:reduce){.player.playing .pp::after{animation:none}}
+
+/* 07 tips */
+.tips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+.tip{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.tip .tg{display:flex;align-items:center;gap:10px}
+.tip .k-label{color:var(--accent)}
+.tip .ico{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--accent-dim);color:var(--accent);flex-shrink:0}
+.tip .ico svg{width:19px;height:19px}
+.tip h3{font-size:17.5px;line-height:1.25}
+.tip p{font-size:14px;color:var(--soft);line-height:1.55}
+.tip p b{color:var(--text);font-weight:600}
+.sheet-link{margin-top:14px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px 18px;align-items:center;padding:18px 22px;border-radius:20px;background:linear-gradient(90deg,var(--constructive-dim),var(--surface) 60%);border:1px solid var(--constructive-line)}
+.sheet-link .ico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--constructive-dim);color:var(--constructive)}
+.sheet-link .ico svg{width:20px;height:20px}
+.sheet-link p{font-size:14.5px;color:var(--soft);line-height:1.5}
+.sheet-link p b{color:var(--text);font-weight:600}
+a.btn{text-decoration:none;min-height:44px}
+.sheet-link .btn{border-color:var(--constructive-line);color:var(--constructive)}
+@media (max-width:1100px){.tips{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.tips{grid-template-columns:1fr}.sheet-link{grid-template-columns:auto minmax(0,1fr);padding:16px}.sheet-link .btn{grid-column:1/-1;justify-self:start}}
+
 /* ---------- selfdriven.health chrome: nav, footer ---------- */
 .sd-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:100;background:rgba(9,9,15,.74);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--border)}
 .sd-nav.sd-fixed{position:fixed;top:0;left:0;right:0;padding-top:env(safe-area-inset-top,0px)}
@@ -458,6 +534,11 @@ button,summary,[role="checkbox"],input[type=range]{cursor:pointer}
   <symbol id="ic-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
   <symbol id="ic-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
   <symbol id="ic-battery" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="10" x="2" y="7" rx="2" ry="2"/><line x1="22" x2="22" y1="11" y2="13"/><line x1="6" x2="6" y1="11" y2="13"/><line x1="10" x2="10" y1="11" y2="13"/></symbol>
+  <symbol id="ic-pl-play" viewBox="0 0 24 24"><path d="M8 5.2v13.6a1 1 0 0 0 1.52.85l10.9-6.8a1 1 0 0 0 0-1.7L9.52 4.35A1 1 0 0 0 8 5.2Z" fill="currentColor"/></symbol>
+  <symbol id="ic-pl-pause" viewBox="0 0 24 24"><rect x="6" y="4.5" width="4" height="15" rx="1.2" fill="currentColor"/><rect x="14" y="4.5" width="4" height="15" rx="1.2" fill="currentColor"/></symbol>
+  <symbol id="ic-coffee" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></symbol>
+  <symbol id="ic-back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+  <symbol id="ic-fwd" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></symbol>
   <symbol id="ic-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
   <symbol id="ic-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
 </svg>
@@ -467,7 +548,7 @@ button,summary,[role="checkbox"],input[type=range]{cursor:pointer}
     <a class="sd-logo" href="https://www.selfdriven.health/" aria-label="selfdriven.health home"><span class="markdots" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><em>health</em></span></a>
     <span class="sd-crumb">/ Creatine</span>
     <span class="sd-sp"></span>
-    <nav class="sd-links" aria-label="Sections"><a href="#buffer">Energy buffer</a><a href="#ancestry">Ancestry</a><a href="#food">Food</a><a href="#evidence">Evidence</a><a href="#check">Check first</a><a href="#take">How to take it</a></nav>
+    <nav class="sd-links" aria-label="Sections"><a href="#listen">Listen</a><a href="#buffer">Energy buffer</a><a href="#ancestry">Ancestry</a><a href="#food">Food</a><a href="#evidence">Evidence</a><a href="#check">Check first</a><a href="#take">When &amp; how</a></nav>
     <a class="sd-cta" href="#food">Count your plate</a>
   </div>
 </header>
@@ -489,13 +570,37 @@ button,summary,[role="checkbox"],input[type=range]{cursor:pointer}
       <a class="mode-pill mp-c" href="#buffer"><svg><use href="#ic-telescope"/></svg>Curious <small>the energy buffer</small></a>
       <a class="mode-pill mp-l" href="#evidence"><svg><use href="#ic-waves"/></svg>Chill <small>what holds up</small></a>
       <a class="mode-pill mp-k" href="#check"><svg><use href="#ic-heart"/></svg>Caring <small>check first</small></a>
-      <a class="mode-pill mp-b" href="#take"><svg><use href="#ic-hammer"/></svg>Constructive <small>how to take it</small></a>
+      <a class="mode-pill mp-b" href="#take"><svg><use href="#ic-hammer"/></svg>Constructive <small>when &amp; how</small></a>
     </div>
     <p class="fine">Plain language, evidence-checked, and not medical advice.</p>
   </div>
 </header>
 
 <main>
+
+<section class="listen" id="listen" aria-label="Listen to the episode">
+  <div class="wrap">
+    <div class="player" id="player">
+      <audio id="ep" preload="metadata" src="/assets/audio/Creatine_Fuels_Brains_Not_Just_Muscles.m4a"></audio>
+      <button class="pp" id="ppBtn" type="button" aria-label="Play the episode"><svg class="i-play" aria-hidden="true"><use href="#ic-pl-play"/></svg><svg class="i-pause" aria-hidden="true"><use href="#ic-pl-pause"/></svg></button>
+      <div class="au-meta">
+        <div class="eyebrow"><b>Listen</b> · audio episode</div>
+        <h2 class="au-title">Creatine fuels brains, not just muscles</h2>
+        <p class="au-sub"><span id="auDur">Length loading</span><span>selfdriven.health</span></p>
+      </div>
+      <div class="au-bar">
+        <button class="skip" type="button" id="backBtn" aria-label="Back 15 seconds"><svg aria-hidden="true"><use href="#ic-back"/></svg>15</button>
+        <span class="tm" id="tCur">0:00</span>
+        <input class="seek" type="range" id="seek" min="0" max="1000" step="1" value="0" aria-label="Position in episode">
+        <span class="tm rem" id="tRem">−0:00</span>
+        <button class="skip" type="button" id="fwdBtn" aria-label="Forward 30 seconds">30<svg aria-hidden="true"><use href="#ic-fwd"/></svg></button>
+        <button class="skip spd" type="button" id="spdBtn" aria-label="Playback speed 1 times">1×</button>
+      </div>
+      <p class="au-msg" id="auMsg" role="status" hidden></p>
+      <p class="au-note">Audio companion to this guide. Where it and the written guide differ, the written guide has been checked against the sources listed below. On dementia in particular, <a href="#evidence">see the grades</a>.</p>
+    </div>
+  </div>
+</section>
 
 <!-- 01 -->
 <section class="block" id="buffer">
@@ -752,9 +857,60 @@ button,summary,[role="checkbox"],input[type=range]{cursor:pointer}
 <!-- 07 -->
 <section class="block" id="take">
   <div class="wrap">
-    <div class="eyebrow"><b>07</b> · How to take it</div>
-    <h2>The routine the research used.</h2>
-    <p class="lede">If none of the checks apply and you want to try it, this is what the trials did. Tick the questions you’d like to raise with your GP or pharmacist, then copy the list.</p>
+    <div class="eyebrow"><b>07</b> · When and how</div>
+    <h2>When and how to take it.</h2>
+    <p class="lede">If none of the checks apply and you want to try it, the short version is <b>3–5 g of creatine monohydrate, every day, at a time you’ll remember</b>. These tips come from the trials.</p>
+
+    <div class="tips">
+      <article class="tip" style="--accent:var(--curious);--accent-dim:var(--curious-dim)">
+        <div class="tg"><span class="ico"><svg><use href="#ic-clock"/></svg></span><span class="k-label">When</span></div>
+        <h3>Pick a time you’ll remember</h3>
+        <p>Before or after training gives similar results, and a review of the timing studies found no basis for a set time.<a class="ref" href="#src-23">[23]</a> <b>Tie it to something you already do</b>, like breakfast.</p>
+      </article>
+      <article class="tip" style="--accent:var(--curious);--accent-dim:var(--curious-dim)">
+        <div class="tg"><span class="ico"><svg><use href="#ic-battery"/></svg></span><span class="k-label">When</span></div>
+        <h3>Every day, rest days too</h3>
+        <p>Stores build over weeks and drain slowly, so the daily habit is what keeps them full. In one trial, 2 g a day <b>held stores up</b> after loading.<a class="ref" href="#src-24">[24]</a></p>
+      </article>
+      <article class="tip" style="--accent:var(--constructive);--accent-dim:var(--constructive-dim)">
+        <div class="tg"><span class="ico"><svg><use href="#ic-utensils"/></svg></span><span class="k-label">How</span></div>
+        <h3>With a meal</h3>
+        <p>Taken with plenty of carbohydrate, or carbohydrate plus protein, the body kept <b>about 25 to 60% more</b>.<a class="ref" href="#src-25">[25]</a><a class="ref" href="#src-26">[26]</a> Whether that improves results is still open,<a class="ref" href="#src-23">[23]</a> but a meal is an easy default.</p>
+      </article>
+      <article class="tip" style="--accent:var(--constructive);--accent-dim:var(--constructive-dim)">
+        <div class="tg"><span class="ico"><svg><use href="#ic-flask"/></svg></span><span class="k-label">How</span></div>
+        <h3>Mix it, then drink it</h3>
+        <p>Stir it into water, juice, milk, a smoothie or yoghurt and <b>have it straight away</b>. Left in liquid, it breaks down into inactive creatinine, so don’t make bottles up ahead.<a class="ref" href="#src-12">[12]</a></p>
+      </article>
+      <article class="tip" style="--accent:var(--constructive);--accent-dim:var(--constructive-dim)">
+        <div class="tg"><span class="ico"><svg><use href="#ic-pill"/></svg></span><span class="k-label">How</span></div>
+        <h3>Plain powder, measured</h3>
+        <p>Choose plain creatine monohydrate and measure with the scoop or kitchen scales, not a teaspoon. Lab tests found <b>5 of 12 creatine gummies</b> fell well short of their label.<a class="ref" href="#src-27">[27]</a></p>
+      </article>
+      <article class="tip" style="--accent:var(--chill-bright);--accent-dim:var(--chill-dim)">
+        <div class="tg"><span class="ico"><svg><use href="#ic-coffee"/></svg></span><span class="k-label">Mixed evidence</span></div>
+        <h3>Coffee is probably fine</h3>
+        <p>One 1996 study found caffeine cancelled creatine’s performance gain during loading.<a class="ref" href="#src-28">[28]</a> A later review called the evidence scarce and conflicting.<a class="ref" href="#src-29">[29]</a> If the two together upset your stomach, <b>take them a few hours apart</b>.</p>
+      </article>
+      <article class="tip" style="--accent:var(--constructive);--accent-dim:var(--constructive-dim)">
+        <div class="tg"><span class="ico"><svg><use href="#ic-droplet"/></svg></span><span class="k-label">How</span></div>
+        <h3>Normal water is enough</h3>
+        <p>Controlled studies don’t show creatine dehydrates you or causes cramps.<a class="ref" href="#src-19">[19]</a> <b>Drink to thirst</b> as usual, and more in heat or hard training.</p>
+      </article>
+      <article class="tip" style="--accent:var(--curious);--accent-dim:var(--curious-dim)">
+        <div class="tg"><span class="ico"><svg><use href="#ic-reset"/></svg></span><span class="k-label">When</span></div>
+        <h3>Stopping or taking a break</h3>
+        <p>No need to cycle or taper. After stopping, extra stores fall back to <b>where they started in about 30 days</b>, and the water weight goes with them.<a class="ref" href="#src-24">[24]</a></p>
+      </article>
+    </div>
+
+    <div class="sheet-link">
+      <span class="ico"><svg><use href="#ic-list"/></svg></span>
+      <p><b>Taking other supplements too?</b> The Supplements run sheet puts creatine with breakfast alongside vitamin D, omega-3 and the rest, lets you set your own dose, and tracks what you’ve taken each day.</p>
+      <a class="btn" href="https://www.selfdriven.health/supplements#c-cr">Supplements run sheet <svg><use href="#ic-arrow"/></svg></a>
+    </div>
+
+    <p class="lede" style="margin-top:44px">Here’s the routine the trials used. Tick the questions you’d like to raise with your GP or pharmacist, then copy the list.</p>
 
     <div class="rt">
       <div class="rt-card">
@@ -762,9 +918,8 @@ button,summary,[role="checkbox"],input[type=range]{cursor:pointer}
         <ol class="tl">
           <li><span class="when">Form</span><span><b>Creatine monohydrate</b> powder. About 99% of the safety and efficacy data are on this form.<a class="ref" href="#src-12">[12]</a></span></li>
           <li><span class="when">Dose</span><span><b>3–5 g a day</b>, or about 0.1 g per kg of body weight.<a class="ref" href="#src-19">[19]</a></span></li>
-          <li><span class="when">Fill-up</span><span>At 3 g a day, muscle stores fill in about <b>4 weeks</b>. Loading at 20 g a day, split into four doses, gets there in about a week.<a class="ref" href="#src-23">[23]</a><a class="ref" href="#src-2">[2]</a></span></li>
-          <li><span class="when">Mix</span><span>Take it <b>straight after mixing</b>: in liquid it breaks down to creatinine. A meal or a carbohydrate drink helps uptake.<a class="ref" href="#src-12">[12]</a><a class="ref" href="#src-22">[22]</a></span></li>
-          <li><span class="when">Timing</span><span>Research hasn’t settled a best time of day. <b>Taking it daily</b> is what fills the stores.<a class="ref" href="#src-19">[19]</a></span></li>
+          <li><span class="when">Fill-up</span><span>At 3 g a day, muscle stores fill in about <b>4 weeks</b>. Loading at 20 g a day, split into four doses, gets there in about a week.<a class="ref" href="#src-24">[24]</a><a class="ref" href="#src-2">[2]</a></span></li>
+          <li><span class="when">Split</span><span>Doses over 10 g, such as loading, are easier on the stomach <b>split through the day</b>.<a class="ref" href="#src-22">[22]</a></span></li>
           <li><span class="when">Expect</span><span>A kilogram or two of extra weight early on, <b>mostly water</b>.<a class="ref" href="#src-19">[19]</a></span></li>
         </ol>
       </div>
@@ -782,7 +937,7 @@ button,summary,[role="checkbox"],input[type=range]{cursor:pointer}
     </div>
 
     <details class="sources">
-      <summary><svg><use href="#ic-chev"/></svg>Sources<span>28</span></summary>
+      <summary><svg><use href="#ic-chev"/></svg>Sources<span>34</span></summary>
       <ol>
         <li id="src-1">Wyss M, Kaddurah-Daouk R. <a href="https://doi.org/10.1152/physrev.2000.80.3.1107" target="_blank" rel="noopener">Creatine and creatinine metabolism</a>. Physiol Rev, 2000.</li>
         <li id="src-2">Kreider RB, Kalman DS, Antonio J, et al. <a href="https://doi.org/10.1186/s12970-017-0173-z" target="_blank" rel="noopener">International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine</a>. J Int Soc Sports Nutr, 2017.</li>
@@ -806,12 +961,18 @@ button,summary,[role="checkbox"],input[type=range]{cursor:pointer}
         <li id="src-20">Roitman S, Green T, Osher Y, Karni N, Levine J. <a href="https://doi.org/10.1111/j.1399-5618.2007.00532.x" target="_blank" rel="noopener">Creatine monohydrate in resistant depression: a preliminary study</a>. Bipolar Disord, 2007.</li>
         <li id="src-21">Jeryous Fares B, Zhou C, Fabiano N, et al. <a href="https://doi.org/10.1177/07067437251408171" target="_blank" rel="noopener">The effect of creatine monohydrate on mental disorders: a systematic review of randomized controlled trials</a>. Can J Psychiatry, 2026.</li>
         <li id="src-22">Australian Institute of Sport. <a href="https://www.ais.gov.au/__data/assets/pdf_file/0013/1001380/Creatine-InfographicFINAL.pdf" target="_blank" rel="noopener">Creatine infographic</a>. AIS Sports Supplement Framework.</li>
-        <li id="src-23">Hultman E, Söderlund K, Timmons JA, Cederblad G, Greenhaff PL. <a href="https://doi.org/10.1152/jappl.1996.81.1.232" target="_blank" rel="noopener">Muscle creatine loading in men</a>. J Appl Physiol, 1996.</li>
-        <li id="src-24">Devries MC, Phillips SM. <a href="https://doi.org/10.1249/MSS.0000000000000220" target="_blank" rel="noopener">Creatine supplementation during resistance training in older adults: a meta-analysis</a>. Med Sci Sports Exerc, 2014.</li>
-        <li id="src-25">Forbes SC, Candow DG, Ostojic SM, Roberts MD, Chilibeck PD. <a href="https://doi.org/10.3390/nu13061912" target="_blank" rel="noopener">Meta-analysis examining the importance of creatine ingestion strategies on lean tissue mass and strength in older adults</a>. Nutrients, 2021.</li>
-        <li id="src-26">Forbes SC, Chilibeck PD, Candow DG. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5928444" target="_blank" rel="noopener">Creatine supplementation during resistance training does not lead to greater bone mineral density in older humans: a brief meta-analysis</a>. 2018.</li>
-        <li id="src-27">Gordji-Nejad A, Matusch A, Hengstler L, et al. <a href="https://doi.org/10.3390/nu18081192" target="_blank" rel="noopener">Single-dose creatine reduces sleep deprivation-induced deterioration in cognitive performance</a>. Nutrients, 2026.</li>
-        <li id="src-28">Smith AN, et al. <a href="https://doi.org/10.1002/trc2.70101" target="_blank" rel="noopener">Creatine monohydrate pilot in Alzheimer’s: feasibility, brain creatine, and cognition</a>. Alzheimers Dement (N Y), 2025.</li>
+        <li id="src-23">Candow DG, Forbes SC, Roberts MD, et al. <a href="https://doi.org/10.3389/fspor.2022.893714" target="_blank" rel="noopener">Creatine O’Clock: does timing of ingestion really influence muscle mass and performance?</a> Front Sports Act Living, 2022.</li>
+        <li id="src-24">Hultman E, Söderlund K, Timmons JA, Cederblad G, Greenhaff PL. <a href="https://doi.org/10.1152/jappl.1996.81.1.232" target="_blank" rel="noopener">Muscle creatine loading in men</a>. J Appl Physiol, 1996.</li>
+        <li id="src-25">Green AL, Hultman E, Macdonald IA, Sewell DA, Greenhaff PL. <a href="https://doi.org/10.1152/ajpendo.1996.271.5.E821" target="_blank" rel="noopener">Carbohydrate ingestion augments skeletal muscle creatine accumulation during creatine supplementation in humans</a>. Am J Physiol, 1996.</li>
+        <li id="src-26">Steenge GR, Simpson EJ, Greenhaff PL. <a href="https://doi.org/10.1152/jappl.2000.89.3.1165" target="_blank" rel="noopener">Protein- and carbohydrate-induced augmentation of whole body creatine retention in humans</a>. J Appl Physiol, 2000.</li>
+        <li id="src-27">SupplySide Supplement Journal. <a href="https://supplysidesj.com/supplement-regulations/now-tests-creatine-gummies-finding-almost-half-to-be-severely-understrength-" target="_blank" rel="noopener">NOW tests creatine gummies, finding almost half to be severely understrength</a>. March 2024. Testing by a supplement manufacturer of 12 products bought online.</li>
+        <li id="src-28">Vandenberghe K, Gillis N, Van Leemputte M, et al. <a href="https://doi.org/10.1152/jappl.1996.80.2.452" target="_blank" rel="noopener">Caffeine counteracts the ergogenic action of muscle creatine loading</a>. J Appl Physiol, 1996.</li>
+        <li id="src-29">Trexler ET, Smith-Ryan AE. <a href="https://doi.org/10.1123/ijsnem.2014-0193" target="_blank" rel="noopener">Creatine and caffeine: considerations for concurrent supplementation</a>. Int J Sport Nutr Exerc Metab, 2015.</li>
+        <li id="src-30">Devries MC, Phillips SM. <a href="https://doi.org/10.1249/MSS.0000000000000220" target="_blank" rel="noopener">Creatine supplementation during resistance training in older adults: a meta-analysis</a>. Med Sci Sports Exerc, 2014.</li>
+        <li id="src-31">Forbes SC, Candow DG, Ostojic SM, Roberts MD, Chilibeck PD. <a href="https://doi.org/10.3390/nu13061912" target="_blank" rel="noopener">Meta-analysis examining the importance of creatine ingestion strategies on lean tissue mass and strength in older adults</a>. Nutrients, 2021.</li>
+        <li id="src-32">Forbes SC, Chilibeck PD, Candow DG. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5928444" target="_blank" rel="noopener">Creatine supplementation during resistance training does not lead to greater bone mineral density in older humans: a brief meta-analysis</a>. 2018.</li>
+        <li id="src-33">Gordji-Nejad A, Matusch A, Hengstler L, et al. <a href="https://doi.org/10.3390/nu18081192" target="_blank" rel="noopener">Single-dose creatine reduces sleep deprivation-induced deterioration in cognitive performance</a>. Nutrients, 2026.</li>
+        <li id="src-34">Smith AN, et al. <a href="https://doi.org/10.1002/trc2.70101" target="_blank" rel="noopener">Creatine monohydrate pilot in Alzheimer’s: feasibility, brain creatine, and cognition</a>. Alzheimers Dement (N Y), 2025.</li>
       </ol>
     </details>
   </div>
@@ -825,6 +986,7 @@ button,summary,[role="checkbox"],input[type=range]{cursor:pointer}
     <div class="links">
       <a class="companion" href="https://www.selfdriven.health/walking">Walking <svg><use href="#ic-arrow"/></svg></a>
       <a class="companion" href="https://www.selfdriven.health/ketosis">Ketosis <svg><use href="#ic-arrow"/></svg></a>
+      <a class="companion" href="https://www.selfdriven.health/supplements">Supplements <svg><use href="#ic-arrow"/></svg></a>
       <a class="companion" href="https://www.selfdriven.health/self-tests">Self-tests <svg><use href="#ic-arrow"/></svg></a>
     </div>
   </div>
@@ -835,7 +997,7 @@ button,summary,[role="checkbox"],input[type=range]{cursor:pointer}
 <footer class="sd-foot">
   <a class="sd-logo" href="https://www.selfdriven.health/" aria-label="selfdriven.health home"><span class="markdots" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><em>health</em></span></a>
   <div class="sd-tag">Feel · Grow · Move</div>
-  <nav class="sd-more" aria-label="More guides"><a href="https://www.selfdriven.health/ketosis"><i style="background:var(--constructive)"></i>Ketosis</a><a href="https://www.selfdriven.health/walking"><i style="background:var(--constructive)"></i>Walking</a><a href="https://www.selfdriven.health/anti-inflammatory"><i style="background:var(--constructive)"></i>Anti-inflammatory</a><a href="https://www.selfdriven.health/self-tests"><i style="background:var(--constructive)"></i>Self-tests</a><a href="https://www.selfdriven.health/depression"><i style="background:var(--chill-bright)"></i>Depression</a><a href="https://www.selfdriven.health/#guides"><i style="background:var(--caring)"></i>All guides</a></nav>
+  <nav class="sd-more" aria-label="More guides"><a href="https://www.selfdriven.health/ketosis"><i style="background:var(--constructive)"></i>Ketosis</a><a href="https://www.selfdriven.health/supplements"><i style="background:var(--constructive)"></i>Supplements</a><a href="https://www.selfdriven.health/walking"><i style="background:var(--constructive)"></i>Walking</a><a href="https://www.selfdriven.health/anti-inflammatory"><i style="background:var(--constructive)"></i>Anti-inflammatory</a><a href="https://www.selfdriven.health/self-tests"><i style="background:var(--constructive)"></i>Self-tests</a><a href="https://www.selfdriven.health/depression"><i style="background:var(--chill-bright)"></i>Depression</a><a href="https://www.selfdriven.health/#guides"><i style="background:var(--caring)"></i>All guides</a></nav>
   <div class="sd-divider"></div>
   <div class="sd-init">Companion to <a href="https://selfdriven.you" target="_blank" rel="noopener">selfdriven.you</a></div>
   <div class="sd-init">An initiative of the <a href="https://selfdriven.foundation" target="_blank" rel="noopener">selfdriven Foundation</a></div>
@@ -940,23 +1102,23 @@ button,summary,[role="checkbox"],input[type=range]{cursor:pointer}
   var AREA_IC = { mus:'ic-dumbbell', brain:'ic-brain', safe:'ic-shield' };
   var CLAIMS = [
     { a:'mus', g:'strong', cl:'Adds strength and lean mass when paired with resistance training, including in older adults.', in:'Older adults, with training',
-      ev:'22 trials, 721 adults with an average age of 57 to 70: <b>1.37 kg</b> more lean tissue than training alone, plus bigger chest and leg press gains.<a class="ref" href="#src-13">[13]</a> An earlier meta-analysis pointed the same way.<a class="ref" href="#src-24">[24]</a>' },
+      ev:'22 trials, 721 adults with an average age of 57 to 70: <b>1.37 kg</b> more lean tissue than training alone, plus bigger chest and leg press gains.<a class="ref" href="#src-13">[13]</a> An earlier meta-analysis pointed the same way.<a class="ref" href="#src-30">[30]</a>' },
     { a:'mus', g:'strong', cl:'Improves short, repeated bursts of high-intensity exercise.', in:'Athletes',
       ev:'Rated <b>Group A</b>, strong evidence for specific uses, in the Australian Institute of Sport supplement framework.<a class="ref" href="#src-12">[12]</a>' },
     { a:'mus', g:'none', cl:'Builds muscle without training.', in:'Not the question the main trials asked',
-      ev:'The muscle trials pair creatine with resistance training.<a class="ref" href="#src-13">[13]</a><a class="ref" href="#src-25">[25]</a> They don’t show what it does on its own.' },
+      ev:'The muscle trials pair creatine with resistance training.<a class="ref" href="#src-13">[13]</a><a class="ref" href="#src-31">[31]</a> They don’t show what it does on its own.' },
     { a:'mus', g:'none', cl:'Strengthens bones in older adults.', in:'Older adults, with training',
-      ev:'A meta-analysis of trials with resistance training found <b>no difference</b> in hip or spine bone density.<a class="ref" href="#src-26">[26]</a>' },
+      ev:'A meta-analysis of trials with resistance training found <b>no difference</b> in hip or spine bone density.<a class="ref" href="#src-32">[32]</a>' },
     { a:'mus', g:'myth', cl:'You need a loading phase first.', in:'Healthy men',
-      ev:'3 g a day for 28 days reached the <b>same muscle levels</b> as 20 g a day for 6 days. Loading only gets there sooner.<a class="ref" href="#src-23">[23]</a><a class="ref" href="#src-19">[19]</a>' },
+      ev:'3 g a day for 28 days reached the <b>same muscle levels</b> as 20 g a day for 6 days. Loading only gets there sooner.<a class="ref" href="#src-24">[24]</a><a class="ref" href="#src-19">[19]</a>' },
     { a:'brain', g:'mixed', cl:'Improves memory.', in:'Healthy adults and patient groups',
       ev:'16 trials, 492 adults: a <b>small memory gain</b>, moderate certainty, and no change in overall thinking or executive function.<a class="ref" href="#src-14">[14]</a> A corrected earlier review found the gain only in adults aged 66 to 76.<a class="ref" href="#src-15">[15]</a>' },
     { a:'brain', g:'prom', cl:'Helps people who eat little or no meat more.', in:'Young vegetarians',
       ev:'Memory improved in vegetarians but not meat-eaters in a trial of 121 young women.<a class="ref" href="#src-17">[17]</a> A trial in 45 young vegetarians found better working memory and reasoning.<a class="ref" href="#src-18">[18]</a> <b>Both small and short.</b>' },
     { a:'brain', g:'prom', cl:'Softens the mental hit of a night without sleep.', in:'Healthy adults, in a lab',
-      ev:'A single large dose of 0.35 g per kg reduced the drop in test scores over 21 hours awake.<a class="ref" href="#src-5">[5]</a> A 2026 follow-up at 0.2 g per kg found a <b>smaller effect</b>.<a class="ref" href="#src-27">[27]</a>' },
+      ev:'A single large dose of 0.35 g per kg reduced the drop in test scores over 21 hours awake.<a class="ref" href="#src-5">[5]</a> A 2026 follow-up at 0.2 g per kg found a <b>smaller effect</b>.<a class="ref" href="#src-33">[33]</a>' },
     { a:'brain', g:'none', cl:'Prevents dementia.', in:'People who already had Alzheimer’s disease',
-      ev:'The only trial had <b>20 people, no placebo group</b> and ran 8 weeks at 20 g a day. Brain creatine and test scores rose.<a class="ref" href="#src-28">[28]</a> It tested feasibility in people who already had the disease, so it can’t show prevention.' },
+      ev:'The only trial had <b>20 people, no placebo group</b> and ran 8 weeks at 20 g a day. Brain creatine and test scores rose.<a class="ref" href="#src-34">[34]</a> It tested feasibility in people who already had the disease, so it can’t show prevention.' },
     { a:'brain', g:'mixed', cl:'Eases depression.', in:'Mostly women, alongside treatment',
       ev:'Pooled across 11 trials, the effect equalled about <b>2.2 points</b> on the Hamilton scale, below the 3 points considered meaningful, at very low certainty.<a class="ref" href="#src-16">[16]</a> In a later review, 2 of 5 placebo-controlled trials found a benefit when creatine was added to treatment.<a class="ref" href="#src-21">[21]</a>' },
     { a:'safe', g:'myth', cl:'Damages healthy kidneys.', in:'Healthy adults',
@@ -1058,6 +1220,90 @@ button,summary,[role="checkbox"],input[type=range]{cursor:pointer}
     try { navigator.clipboard.writeText(s).then(ok, fallback); } catch(e){ fallback(); }
   });
   render();
+})();
+
+/* ================= listen: podcast player ================= */
+(function(){
+  var a = document.getElementById('ep'); if (!a) return;
+  var player = document.getElementById('player'), pp = document.getElementById('ppBtn'), seek = document.getElementById('seek');
+  var tCur = document.getElementById('tCur'), tRem = document.getElementById('tRem'), auDur = document.getElementById('auDur');
+  var msg = document.getElementById('auMsg'), spd = document.getElementById('spdBtn');
+  var KEY = 'sdh-creatine-audio-v1', SPEEDS = [1, 1.25, 1.5, 2, 0.75], si = 0, seeking = false, lastSave = 0, failed = false;
+  var TITLE = 'Creatine fuels brains, not just muscles';
+  function fmt(t){ if (!isFinite(t) || t < 0) t = 0; t = Math.floor(t); var h = Math.floor(t / 3600), m = Math.floor(t % 3600 / 60), x = t % 60; return (h ? h + ':' + (m < 10 ? '0' : '') : '') + m + ':' + (x < 10 ? '0' : '') + x; }
+  function load(){ try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
+  function save(pos){ try { var o = load(); o.pos = pos; o.speed = SPEEDS[si]; localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {} }
+  function dur(){ return isFinite(a.duration) && a.duration > 0 ? a.duration : 0; }
+  function paint(){
+    var d = dur(), t = a.currentTime;
+    if (!seeking) seek.value = d ? Math.round(t / d * 1000) : 0;
+    seek.style.setProperty('--p', (seek.value / 10) + '%');
+    tCur.textContent = fmt(seeking && d ? seek.value / 1000 * d : t);
+    tRem.textContent = d ? '−' + fmt(d - (seeking ? seek.value / 1000 * d : t)) : '−0:00';
+    seek.setAttribute('aria-valuetext', fmt(t) + (d ? ' of ' + fmt(d) : ''));
+  }
+  function fail(){
+    if (failed) return; failed = true;
+    player.classList.remove('playing', 'buffering'); player.classList.add('failed');
+    var onSite = /(^|\.)selfdriven\.health$/.test(location.hostname);
+    msg.innerHTML = onSite ? 'The episode couldn’t load. Check your connection, then reload the page.'
+      : 'The episode plays on the live site, not in this preview. <a href="https://www.selfdriven.health/creatine#listen" target="_blank" rel="noopener">Listen on selfdriven.health</a>';
+    msg.hidden = false;
+    auDur.textContent = 'Audio unavailable here';
+  }
+  function setSpeed(i){ si = i; a.playbackRate = SPEEDS[si]; spd.textContent = SPEEDS[si] + '×'; spd.setAttribute('aria-label', 'Playback speed ' + SPEEDS[si] + ' times'); }
+  var st = load();
+  if (st.speed && SPEEDS.indexOf(st.speed) > -1) setSpeed(SPEEDS.indexOf(st.speed));
+  a.addEventListener('loadedmetadata', function(){
+    var d = dur();
+    if (d) {
+      var mins = Math.round(d / 60);
+      auDur.innerHTML = '<b>' + (mins < 1 ? 'Under 1' : mins) + ' min</b>';
+      var pos = load().pos;
+      if (pos > 10 && pos < d - 15) {
+        a.currentTime = pos;
+        msg.innerHTML = 'Picking up where you left off, at ' + fmt(pos) + '. <button type="button" id="restart">Start from the beginning</button>';
+        msg.hidden = false;
+        document.getElementById('restart').addEventListener('click', function(){ a.currentTime = 0; save(0); msg.hidden = true; paint(); });
+      }
+    }
+    a.playbackRate = SPEEDS[si];
+    paint();
+  });
+  a.addEventListener('timeupdate', function(){ paint(); var now = Date.now(); if (now - lastSave > 4000) { lastSave = now; save(a.currentTime); } });
+  a.addEventListener('play', function(){ player.classList.add('playing'); pp.setAttribute('aria-label', 'Pause the episode'); a.playbackRate = SPEEDS[si]; });
+  a.addEventListener('pause', function(){ player.classList.remove('playing', 'buffering'); pp.setAttribute('aria-label', 'Play the episode'); save(a.currentTime); });
+  a.addEventListener('ended', function(){ save(0); player.classList.remove('playing'); });
+  a.addEventListener('waiting', function(){ if (!a.paused) player.classList.add('buffering'); });
+  ['playing','canplay','seeked','pause'].forEach(function(ev){ a.addEventListener(ev, function(){ player.classList.remove('buffering'); }); });
+  a.addEventListener('error', fail);
+  pp.addEventListener('click', function(){
+    if (failed) return;
+    if (a.paused) { var pr = a.play(); if (pr && pr.catch) pr.catch(function(e){ if (!e || e.name !== 'AbortError') fail(); }); }
+    else a.pause();
+  });
+  seek.addEventListener('input', function(){ seeking = true; paint(); });
+  seek.addEventListener('change', function(){ var d = dur(); if (d) a.currentTime = seek.value / 1000 * d; seeking = false; paint(); save(a.currentTime); });
+  document.getElementById('backBtn').addEventListener('click', function(){ a.currentTime = Math.max(0, a.currentTime - 15); paint(); });
+  document.getElementById('fwdBtn').addEventListener('click', function(){ var d = dur(); a.currentTime = d ? Math.min(d - 0.5, a.currentTime + 30) : a.currentTime + 30; paint(); });
+  spd.addEventListener('click', function(){ setSpeed((si + 1) % SPEEDS.length); save(a.currentTime); });
+  if ('mediaSession' in navigator) {
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: TITLE, artist: 'selfdriven.health', album: 'Creatine guide',
+        artwork: [{src: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' fill='%2309090f'/%3E%3Ccircle cx='136' cy='256' r='40' fill='%23f5c842'/%3E%3Ccircle cx='216' cy='256' r='40' fill='%23ff5f7e'/%3E%3Ccircle cx='296' cy='256' r='40' fill='%2300e5a0'/%3E%3Ccircle cx='376' cy='256' r='40' fill='%237b6cff'/%3E%3C/svg%3E", sizes: '512x512', type: 'image/svg+xml'}]
+      });
+      var H = {
+        play: function(){ a.play(); }, pause: function(){ a.pause(); },
+        seekbackward: function(d){ a.currentTime = Math.max(0, a.currentTime - ((d && d.seekOffset) || 15)); },
+        seekforward: function(d){ a.currentTime = Math.min(dur() || Infinity, a.currentTime + ((d && d.seekOffset) || 30)); },
+        seekto: function(d){ if (d && isFinite(d.seekTime)) a.currentTime = d.seekTime; }
+      };
+      Object.keys(H).forEach(function(k){ try { navigator.mediaSession.setActionHandler(k, H[k]); } catch (e) {} });
+    } catch (e) {}
+  }
+  if (a.error) fail();
+  paint();
 })();
 </script>
 
