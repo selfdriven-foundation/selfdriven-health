@@ -1,0 +1,1262 @@
+---
+layout: null
+title: Fat burn - selfdriven Health
+permalink: /fat-burn
+---
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fat burn - selfdriven Health</title>
+<meta name="description" content="What “fat burning” means and what reduces body fat: cutting sugar, ketosis, walking, creatine and supplements, graded on the evidence, with what to measure, who should check first, and questions to take to your GP.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090f'/%3E%3Ccircle cx='14' cy='32' r='6' fill='%23f5c842'/%3E%3Ccircle cx='26.5' cy='32' r='6' fill='%23ff5f7e'/%3E%3Ccircle cx='39' cy='32' r='6' fill='%2300e5a0'/%3E%3Ccircle cx='51.5' cy='32' r='6' fill='%237b6cff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#09090f;--surface:#111118;--surface2:#18181f;
+  --border:rgba(255,255,255,.08);--border2:rgba(255,255,255,.14);
+  --text:#f0eeff;--muted:#8f8bad;--muted2:#3d3a55;
+  --soft:rgba(240,238,255,.8);
+  --curious:#f5c842;--caring:#ff5f7e;--constructive:#00e5a0;--chill:#7b6cff;--chill-bright:#9b8fff;
+  --curious-dim:rgba(245,200,66,.13);--caring-dim:rgba(255,95,126,.13);--constructive-dim:rgba(0,229,160,.13);--chill-dim:rgba(123,108,255,.13);
+  --pill:999px;
+  --sd-accent:var(--constructive);
+  --display:'Bricolage Grotesque',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --sans:'DM Sans',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --neutral-dim:rgba(240,238,255,.07);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+button{font:inherit;color:inherit;background:none;border:0}
+:focus-visible{outline:2px solid var(--chill-bright);outline-offset:2px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:148px 0 80px}
+.gblob{position:absolute;border-radius:50%;filter:blur(95px);opacity:.17;z-index:0}
+.gb1{width:520px;height:520px;background:var(--curious);top:-150px;left:-160px;animation:gb 15s ease-in-out infinite}
+.gb2{width:440px;height:440px;background:var(--constructive);top:40px;right:-130px;animation:gb 19s ease-in-out infinite reverse}
+.gb3{width:360px;height:360px;background:var(--caring);bottom:-60px;left:18%;animation:gb 23s ease-in-out infinite 3s}
+.gb4{width:320px;height:320px;background:var(--chill);bottom:20px;right:12%;animation:gb 17s ease-in-out infinite 8s}
+@keyframes gb{0%,100%{transform:translate(0,0) scale(1)}40%{transform:translate(34px,-26px) scale(1.08)}70%{transform:translate(-22px,30px) scale(.93)}}
+.hero::after{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 88% 74% at 50% 50%,rgba(9,9,15,.86),rgba(9,9,15,.55) 46%,rgba(9,9,15,.18) 78%,transparent)}
+.hero .wrap{position:relative;z-index:2;text-align:center}
+.hero-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(9,9,15,.55);border:1px solid rgba(255,255,255,.22);border-radius:var(--pill);padding:8px 18px;font-size:12px;font-weight:500;color:rgba(240,238,255,.7);letter-spacing:.08em;text-transform:uppercase;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.hero-pill .dot{width:7px;height:7px;border-radius:50%;background:var(--constructive);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+.hero h1{text-wrap:balance;font-family:var(--display);font-weight:800;font-size:clamp(40px,7.4vw,86px);line-height:.98;letter-spacing:-.045em;margin:24px auto 20px;max-width:980px}
+.grad{background:linear-gradient(90deg,var(--curious),var(--constructive));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{max-width:700px;margin:0 auto;font-size:clamp(17px,2.1vw,20px);line-height:1.55;color:rgba(240,238,255,.9)}
+.safety{display:inline-block;text-align:center;margin-top:26px;padding:10px 18px;border-radius:16px;background:rgba(9,9,15,.6);border:1px solid rgba(255,95,126,.3);font-size:14px;color:rgba(240,238,255,.86)}
+.safety a{color:var(--text);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,95,126,.5)}
+.hero .fine{margin-top:16px;font-size:13px;color:rgba(240,238,255,.62)}
+.jump-row{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:28px}
+.hstats{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:860px;margin:34px auto 0;text-align:left}
+.hstat{background:rgba(17,17,24,.72);border:1px solid var(--border2);border-radius:18px;padding:14px 16px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.hstat b{display:block;font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:-.03em;line-height:1.1}
+.hstat span{display:block;font-size:13px;color:var(--soft);margin-top:3px;line-height:1.4}
+.hstat i{display:block;width:22px;height:3px;border-radius:2px;margin-bottom:10px}
+
+/* mode pills + chips */
+.mode-pill{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:var(--pill);font-family:var(--display);font-size:14px;font-weight:600;text-decoration:none;border:1.5px solid transparent;transition:transform .2s,box-shadow .2s}
+.mode-pill:hover{transform:translateY(-4px) rotate(-1.5deg);box-shadow:0 14px 36px rgba(0,0,0,.5)}
+.mode-pill svg{width:16px;height:16px}
+.mode-pill small{font-family:var(--sans);font-weight:500;font-size:13px;opacity:.85}
+.mp-c{background:var(--curious-dim);color:var(--curious);border-color:rgba(245,200,66,.28)}
+.mp-k{background:var(--caring-dim);color:var(--caring);border-color:rgba(255,95,126,.28)}
+.mp-b{background:var(--constructive-dim);color:var(--constructive);border-color:rgba(0,229,160,.28)}
+.mp-l{background:var(--chill-dim);color:var(--chill-bright);border-color:rgba(123,108,255,.28)}
+.chip{display:inline-flex;align-items:center;padding:2px 10px;border-radius:var(--pill);font-family:var(--display);font-size:12.5px;font-weight:600;border:1px solid transparent;line-height:1.5;white-space:nowrap}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:var(--pill);border:1px solid var(--border2);background:var(--surface);color:var(--text);font-family:var(--sans);font-size:13px;font-weight:600;transition:border-color .2s,background .2s,transform .2s;white-space:nowrap}
+.btn:hover{border-color:rgba(255,255,255,.3);transform:translateY(-1px)}
+.btn svg{width:15px;height:15px}
+.btn.ghost{background:transparent;color:var(--muted)}
+.btn.ghost:hover{color:var(--text)}
+
+/* sections */
+section.block{padding:84px 0 0}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.eyebrow b{font-weight:500;color:var(--text)}
+h2{text-wrap:balance;font-family:var(--display);font-weight:800;font-size:clamp(31px,4.8vw,52px);line-height:1.02;letter-spacing:-.04em;margin:10px 0 14px;max-width:880px}
+.lede{max-width:700px;font-size:17px;color:var(--soft)}
+.lede b{color:var(--text);font-weight:600}
+h3{font-family:var(--display);font-weight:700;letter-spacing:-.03em;line-height:1.15}
+.sub-h{font-family:var(--display);font-weight:800;font-size:clamp(24px,3.2vw,32px);letter-spacing:-.035em;line-height:1.1;margin:56px 0 10px;text-wrap:balance}
+.note{margin-top:14px;font-size:14px;color:var(--muted);max-width:800px}
+.note b{color:var(--text);font-weight:600}
+.k-label{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.c-curious{background:var(--curious-dim);color:var(--curious);border-color:rgba(245,200,66,.28)}
+.c-caring{background:var(--caring-dim);color:var(--caring);border-color:rgba(255,95,126,.28)}
+.c-constructive{background:var(--constructive-dim);color:var(--constructive);border-color:rgba(0,229,160,.28)}
+.c-chill{background:var(--chill-dim);color:var(--chill-bright);border-color:rgba(123,108,255,.28)}
+.c-neutral{background:var(--neutral-dim);color:var(--soft);border-color:var(--border2)}
+.ref{font-family:var(--mono);font-size:.72em;font-weight:500;color:var(--muted);text-decoration:none;vertical-align:.32em;margin-left:1px;white-space:nowrap}
+.ref:hover{color:var(--constructive)}
+.punch{margin-top:16px;padding:18px 22px;border-radius:18px;background:linear-gradient(120deg,rgba(245,200,66,.12),rgba(0,229,160,.06));border:1px solid rgba(245,200,66,.32);font-size:15.5px;color:var(--soft)}
+.punch b{color:var(--text);font-weight:600}
+.punch .k-label{display:block;color:var(--curious);margin-bottom:6px}
+.seg{display:inline-flex;padding:4px;border-radius:var(--pill);background:var(--surface2);border:1px solid var(--border2);gap:4px;max-width:100%}
+.seg button{padding:8px 16px;border-radius:var(--pill);font-family:var(--display);font-weight:700;font-size:14px;color:var(--muted);transition:background .2s,color .2s;white-space:nowrap}
+.seg button[aria-pressed="true"]{background:var(--constructive-dim);color:var(--text);box-shadow:inset 0 0 0 1px var(--constructive)}
+
+/* 01 fuel switch + 02 ketone scale (shared slider card) */
+.fm{margin-top:28px;background:var(--surface);border:1px solid var(--border2);border-radius:24px;overflow:hidden}
+.fm-top{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;padding:22px 24px 0}
+.fm-top .now{font-family:var(--display);font-weight:800;font-size:34px;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums;min-width:120px}
+.fm-top .now small{font-family:var(--mono);font-weight:500;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px}
+.fm-top .now em{font-family:var(--sans);font-style:normal;font-weight:500;font-size:14px;letter-spacing:0;color:var(--muted);margin-left:4px}
+.fm-top .sp{flex:1}
+.fm-track{padding:16px 24px 4px}
+.strip{display:grid;grid-template-columns:minmax(40px,4fr) 8fr 24fr 36fr;gap:3px;margin-bottom:6px}
+.strip>span{height:30px;border-radius:7px;background:var(--surface2);border:1px solid var(--border);font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;transition:background .25s,color .25s,border-color .25s;min-width:0}
+.strip>span.on{background:var(--constructive-dim);border-color:var(--constructive);color:var(--text)}
+.strip.bands{display:flex}
+.strip.bands>span{flex:0 0 auto}
+.strip.bands>span.on.n{background:var(--neutral-dim);border-color:rgba(240,238,255,.4)}
+.strip.bands>span.on.w{background:var(--curious-dim);border-color:var(--curious)}
+.strip.bands>span.on.r{background:var(--caring-dim);border-color:rgba(255,95,126,.7)}
+.fm input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:30px;background:transparent;cursor:pointer}
+.fm input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:99px;background:linear-gradient(90deg,var(--chill-bright),var(--curious) 35%,var(--constructive))}
+.fm input[type=range]::-moz-range-track{height:6px;border-radius:99px;background:linear-gradient(90deg,var(--chill-bright),var(--curious) 35%,var(--constructive))}
+.fm.sc input[type=range]::-webkit-slider-runnable-track{background:linear-gradient(90deg,rgba(240,238,255,.45),var(--constructive) 12%,var(--constructive) 42%,var(--curious) 56%,var(--caring) 88%)}
+.fm.sc input[type=range]::-moz-range-track{background:linear-gradient(90deg,rgba(240,238,255,.45),var(--constructive) 12%,var(--constructive) 42%,var(--curious) 56%,var(--caring) 88%)}
+.fm input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:24px;height:24px;margin-top:-9px;border-radius:50%;background:var(--text);border:4px solid var(--bg);box-shadow:0 0 0 2px var(--constructive)}
+.fm input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--text);border:4px solid var(--bg);box-shadow:0 0 0 2px var(--constructive)}
+.fm-axis{position:relative;height:16px;font-family:var(--mono);font-size:10.5px;color:var(--muted)}
+.fm-axis span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}
+.fm-axis span:first-child{transform:none}
+.fm-axis span:last-child{transform:translateX(-100%)}
+.fm-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);border-top:1px solid var(--border);margin-top:14px}
+.fm-phase{padding:22px 24px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.fm-phase .k-label{color:var(--constructive)}
+.fm-phase h3{font-size:clamp(24px,2.8vw,30px);letter-spacing:-.035em}
+.fm-phase p{font-size:15px;color:var(--soft)}
+.fm-phase p b{color:var(--text);font-weight:600}
+.fm-phase .tip{margin-top:auto;padding:12px 14px;border-radius:14px;background:var(--constructive-dim);border:1px solid rgba(0,229,160,.3);font-size:14px;color:var(--text);display:flex;gap:10px;align-items:flex-start}
+.fm-phase .tip svg{width:17px;height:17px;flex:none;margin-top:2px;color:var(--constructive)}
+.fm-phase .tip.w{background:var(--curious-dim);border-color:rgba(245,200,66,.4)}
+.fm-phase .tip.w svg{color:var(--curious)}
+.fm-phase .tip.r{background:var(--caring-dim);border-color:rgba(255,95,126,.5)}
+.fm-phase .tip.r svg{color:var(--caring)}
+.fm-meters{padding:22px 24px;border-left:1px solid var(--border);display:grid;gap:14px;align-content:start;background:rgba(9,9,15,.3);min-width:0}
+.mtr{display:grid;grid-template-columns:22px 128px minmax(0,1fr) 96px;gap:10px;align-items:center}
+.mtr svg{width:18px;height:18px;color:var(--muted)}
+.mtr .nm{font-size:13.5px;font-weight:600}
+.mtr .bar{position:relative;height:10px;border-radius:99px;background:var(--surface2)}
+.mtr .bar i{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:var(--c);transition:width .45s cubic-bezier(.2,.8,.2,1)}
+.mtr .wd{font-family:var(--mono);font-size:11px;color:var(--c);text-align:right;white-space:nowrap}
+.lab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.labc{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:18px 20px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.labc .k-label{color:var(--accent)}
+.labc .fig{font-family:var(--display);font-weight:800;font-size:30px;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.labc .fig small{font-family:var(--sans);font-weight:500;font-size:14px;letter-spacing:0;color:var(--muted)}
+.labc p{font-size:14px;color:var(--soft);line-height:1.5}
+.labc p b{color:var(--text);font-weight:600}
+.labc .ico{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--accent-dim);color:var(--accent);flex-shrink:0}
+.labc .ico svg{width:20px;height:20px}
+.labc h3{font-size:18px}
+
+/* DKA definition panel */
+.dka{padding:22px 24px;border-left:1px solid var(--border);background:rgba(9,9,15,.3);display:flex;flex-direction:column;gap:12px;min-width:0}
+.dka h3{font-size:18px}
+.dka ol{list-style:none;display:grid;gap:8px;counter-reset:d}
+.dka li{counter-increment:d;display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:start;font-size:14px;color:var(--soft);line-height:1.45}
+.dka li::before{content:counter(d);width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--surface2);border:1px solid var(--border2);font-family:var(--mono);font-size:11px;color:var(--text)}
+.dka li b{color:var(--text);font-weight:600}
+.dka p{font-size:13.5px;color:var(--muted);line-height:1.5}
+
+/* 03 notes */
+.finds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.find{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden;min-width:0}
+.find::before{content:'';position:absolute;left:0;top:0;right:0;height:3px;background:var(--accent)}
+.find .num{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:8px}
+.find .num svg{width:15px;height:15px}
+.find h3{font-size:22px;letter-spacing:-.03em}
+.find p{font-size:14.5px;color:var(--soft);line-height:1.5}
+.find p b{color:var(--text);font-weight:600}
+.find .said{padding:14px 16px;border-radius:16px;background:var(--surface2);border:1px solid var(--border);font-family:var(--display);font-weight:600;font-size:16px;letter-spacing:-.015em;line-height:1.32;color:var(--text)}
+.find .said small{display:block;font-family:var(--mono);font-weight:500;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.verdicts{list-style:none;display:grid;gap:10px;padding:14px 16px;border-radius:16px;background:var(--surface2);border:1px solid var(--border)}
+.verdicts li{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start;font-size:14px;color:var(--soft);line-height:1.45}
+.verdicts li b{color:var(--text);font-weight:600}
+.verdicts .vi{width:22px;height:22px;border-radius:50%;display:grid;place-items:center}
+.verdicts .vi svg{width:13px;height:13px}
+.vi.y{background:var(--constructive-dim);color:var(--constructive)}
+.vi.n{background:var(--caring-dim);color:var(--caring)}
+.vi.m{background:var(--neutral-dim);color:var(--soft)}
+.find .take{margin-top:auto;padding-top:12px;border-top:1px solid var(--border);font-size:14px;color:var(--text);display:flex;align-items:baseline;gap:10px}
+.find .take .chip{flex:none}
+.src-link{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:14.5px;color:var(--soft);text-decoration:none;border:1px solid var(--border2);border-radius:var(--pill);padding:10px 16px;transition:border-color .2s,color .2s}
+.src-link:hover{color:var(--text);border-color:rgba(255,255,255,.3)}
+.src-link svg{width:15px;height:15px}
+
+/* 04 evidence */
+.base{margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:0;background:var(--surface);border:1px solid var(--border2);border-radius:24px;overflow:hidden}
+.base-l{padding:22px 24px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.base-l h3{font-size:21px}
+.base-l p{font-size:15px;color:var(--soft)}
+.base-l p b{color:var(--text);font-weight:600}
+.base-r{padding:22px 24px;border-left:1px solid var(--border);display:grid;gap:18px;align-content:start;background:rgba(9,9,15,.3);min-width:0}
+.squares{display:grid;grid-template-columns:repeat(17,minmax(0,1fr));gap:5px}
+.squares i{aspect-ratio:1;border-radius:5px;background:var(--neutral-dim);border:1px solid var(--border2);display:block}
+.squares i.q4{background:var(--constructive);border-color:var(--constructive)}
+.squares i.q3{background:var(--chill-bright);border-color:var(--chill-bright)}
+.squares i.q2{background:rgba(245,200,66,.38);border-color:rgba(245,200,66,.6)}
+.people{height:22px;border-radius:8px;overflow:hidden;display:flex;background:var(--surface2)}
+.people i{display:block;height:100%}
+.base-r .cap{font-size:13px;color:var(--soft);line-height:1.45;margin-top:8px}
+.base-r .cap b{font-family:var(--mono);font-weight:500;color:var(--text)}
+.base-key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted);margin-top:10px}
+.base-key span{display:inline-flex;align-items:center;gap:7px}
+.base-key i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.base-key b{font-family:var(--mono);font-weight:500;color:var(--text)}
+
+.tally{margin-top:22px}
+.tally-bar{display:flex;height:14px;border-radius:99px;overflow:hidden;gap:2px;background:var(--surface2)}
+.tally-bar i{display:block;height:100%}
+.tally-key{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:12.5px;color:var(--muted)}
+.tally-key span{display:inline-flex;align-items:center;gap:7px}
+.tally-key i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.tally-key b{font-family:var(--mono);font-weight:500;color:var(--text)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.filters button{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:var(--pill);border:1px solid var(--border2);background:var(--surface);font-family:var(--display);font-weight:700;font-size:13.5px;color:var(--muted);transition:border-color .2s,background .2s,color .2s}
+.filters button svg{width:15px;height:15px}
+.filters button span{font-family:var(--mono);font-weight:500;font-size:11px;color:var(--muted)}
+.filters button:hover{color:var(--text)}
+.filters button[aria-pressed="true"]{background:var(--constructive-dim);border-color:var(--constructive);color:var(--text)}
+.ladder{margin-top:14px;display:grid;gap:8px}
+.rung{display:grid;grid-template-columns:128px minmax(0,1fr) minmax(0,1.25fr);gap:16px;align-items:start;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:15px 20px}
+.rung .g{padding-top:2px}
+.rung .cl{font-family:var(--display);font-weight:700;font-size:16.5px;letter-spacing:-.02em;line-height:1.3}
+.rung .in{display:inline-flex;align-items:center;gap:6px;margin-top:6px;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.rung .in svg{width:13px;height:13px}
+.rung .in.hl{color:var(--constructive)}
+.rung .ev{font-size:14px;color:var(--soft);line-height:1.5}
+.rung .ev b{color:var(--text);font-weight:600;font-variant-numeric:tabular-nums}
+.rung.no{border-color:rgba(255,95,126,.2)}
+.rung.risk{border-color:rgba(245,200,66,.28)}
+.rung.bf{border-color:rgba(255,95,126,.4)}
+.rung.bf .cl{text-decoration:line-through;text-decoration-color:rgba(255,95,126,.7);text-decoration-thickness:2px}
+.ladder .grp{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:14px 0 2px 4px;display:flex;align-items:center;gap:8px}
+.ladder .grp:first-child{margin-top:4px}
+.ladder .grp svg{width:14px;height:14px}
+
+/* 05 check first */
+.checks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.ck{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.ck .ico{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--accent-dim);color:var(--accent);flex-shrink:0}
+.ck .ico svg{width:20px;height:20px}
+.ck h3{font-size:18px}
+.ck p{font-size:14px;color:var(--soft);line-height:1.5}
+.ck p b{color:var(--text);font-weight:600}
+.ck.stop{border-color:rgba(255,95,126,.45);background:linear-gradient(180deg,rgba(255,95,126,.08),var(--surface) 55%)}
+.tel{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:var(--pill);background:var(--caring-dim);border:1px solid rgba(255,95,126,.55);color:var(--text);text-decoration:none;font-size:13px;font-weight:600;align-self:flex-start;margin-top:auto}
+.tel b{font-family:var(--mono);font-weight:500;color:var(--caring)}
+.tel.soft{background:var(--chill-dim);border-color:rgba(155,143,255,.5)}
+.tel.soft b{color:var(--chill-bright)}
+
+/* 06 ask your GP */
+.rt{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px;margin-top:28px;align-items:start}
+.rt-card{background:var(--surface);border:1px solid var(--border2);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:16px;min-width:0}
+.rt-card>h3{font-size:15px;font-family:var(--mono);font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.rt-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.rt-head h3{font-size:15px;font-family:var(--mono);font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.rt-head .cnt{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.qs{display:grid;gap:8px}
+.q{display:grid;grid-template-columns:24px 1fr;gap:12px;align-items:start;text-align:left;width:100%;padding:13px 14px;border-radius:14px;border:1px solid var(--border2);background:var(--surface2);font-family:var(--sans);font-size:15px;line-height:1.45;color:var(--soft);transition:border-color .2s,background .2s,color .2s}
+.q:hover{border-color:rgba(255,255,255,.3)}
+.q .bx{width:22px;height:22px;border-radius:7px;border:1.5px solid var(--border2);display:grid;place-items:center;margin-top:1px;transition:background .2s,border-color .2s}
+.q .bx svg{width:13px;height:13px;opacity:0}
+.q[aria-checked="true"]{border-color:var(--constructive);background:var(--constructive-dim);color:var(--text)}
+.q[aria-checked="true"] .bx{background:var(--constructive);border-color:var(--constructive);color:#09090f}
+.q[aria-checked="true"] .bx svg{opacity:1}
+.acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.msg{font-family:var(--mono);font-size:12px;color:var(--constructive);min-height:1.2em}
+.copy-fallback{display:block;width:100%;min-height:160px;background:var(--bg);color:var(--text);border:1px solid var(--border2);border-radius:12px;padding:10px 12px;font-family:var(--mono);font-size:12px}
+.fineprint{font-size:12.5px;color:var(--muted)}
+.tl{list-style:none;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:104px 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--border);font-size:14.5px;color:var(--soft);line-height:1.5}
+.tl li:first-child{border-top:0;padding-top:0}
+.tl li:last-child{padding-bottom:0}
+.tl .when{font-family:var(--display);font-weight:800;font-size:17px;letter-spacing:-.03em;color:var(--text);line-height:1.25}
+.tl li b{color:var(--text);font-weight:600}
+.caution{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:14px;background:var(--caring-dim);border:1px solid rgba(255,95,126,.4);font-size:13.5px;color:var(--text);line-height:1.5}
+.caution svg{width:17px;height:17px;flex:none;margin-top:2px;color:var(--caring)}
+.caution a{color:var(--text);font-weight:600;text-decoration-color:var(--caring);text-underline-offset:3px}
+
+/* sources */
+.sources{margin-top:28px;background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:0 22px}
+.sources summary{list-style:none;display:flex;align-items:center;gap:10px;padding:18px 0;font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:-.02em;cursor:pointer}
+.sources summary::-webkit-details-marker{display:none}
+.sources summary svg{width:16px;height:16px;color:var(--muted);transition:transform .2s}
+.sources[open] summary svg{transform:rotate(90deg)}
+.sources summary span{font-family:var(--mono);font-weight:500;font-size:11.5px;color:var(--muted);margin-left:auto}
+.sources ol{padding:0 0 20px 24px;display:grid;gap:8px;font-size:13.5px;color:var(--soft)}
+.sources ol li{overflow-wrap:anywhere}
+.sources ol li::marker{color:var(--muted);font-family:var(--mono);font-size:11px}
+.sources a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--border2)}
+.sources a:hover{border-color:var(--chill-bright)}
+
+/* closing */
+.closing{padding:96px 0 12px;text-align:center;overflow:hidden}
+.closing h2{margin:10px auto 14px}
+.closing .lede{margin:0 auto}
+.closing .links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:26px}
+.companion{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;color:var(--soft);text-decoration:none;border:1px solid var(--border2);border-radius:var(--pill);padding:10px 16px;transition:border-color .2s,color .2s}
+.companion:hover{color:var(--text);border-color:rgba(255,255,255,.3)}
+.companion svg{width:15px;height:15px}
+
+@media (prefers-reduced-motion:reduce){
+  .gblob,.hero-pill .dot{animation:none}
+  html{scroll-behavior:auto}
+}
+
+/* responsive */
+@media (max-width:980px){
+  .finds{grid-template-columns:1fr}
+  .checks{grid-template-columns:1fr 1fr}
+  .rt{grid-template-columns:1fr}
+  .base{grid-template-columns:1fr}
+  .base-r{border-left:0;border-top:1px solid var(--border)}
+}
+@media (max-width:860px){
+  .fm-body{grid-template-columns:1fr}
+  .fm-meters,.dka{border-left:0;border-top:1px solid var(--border)}
+  .lab{grid-template-columns:1fr}
+  .hstats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){.rung{grid-template-columns:1fr;gap:8px}}
+@media (max-width:640px){
+  .wrap{padding:0 16px}
+  .hero{padding:124px 0 60px}
+  section.block{padding-top:64px}
+  .gblob{opacity:.15}
+  .mode-pill{padding:10px 16px}
+  .checks{grid-template-columns:1fr}
+  .fm-top{padding:18px 16px 0}
+  .fm-track{padding:14px 16px 4px}
+  .fm-phase,.fm-meters,.dka{padding:18px 16px}
+  .strip>span{font-size:9px;letter-spacing:.02em}
+  .strip:not(.bands){grid-template-columns:minmax(32px,4fr) minmax(60px,8fr) 22fr 34fr}
+  .strip .lg{display:none}
+  .seg button{padding:8px 12px;font-size:13px}
+  .mtr{grid-template-columns:20px 104px minmax(0,1fr) 84px;gap:8px}
+  .mtr .nm{font-size:12.5px}
+  .mtr .wd{font-size:10.5px}
+  .base-l,.base-r{padding:18px 16px}
+  .squares{gap:3px}
+  .squares i{border-radius:4px}
+  .find,.rt-card{padding:18px}
+  .tl li{grid-template-columns:88px 1fr;gap:12px}
+}
+@media (max-width:420px){.hstats{gap:8px}.hstat{padding:12px}.hstat b{font-size:19px}.fm-top .now{font-size:28px}}
+
+/* ---------- selfdriven.health chrome: nav, footer ---------- */
+.sd-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:100;background:rgba(9,9,15,.74);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--border)}
+.sd-nav.sd-fixed{position:fixed;top:0;left:0;right:0;padding-top:env(safe-area-inset-top,0px)}
+.sd-nav-in{max-width:1100px;margin:0 auto;padding-inline:24px;min-height:63px;display:flex;align-items:center;gap:14px}
+.sd-logo{font-family:var(--display);font-size:19px;font-weight:800;letter-spacing:-.04em;color:var(--text);text-decoration:none;display:inline-flex;align-items:center;gap:10px;white-space:nowrap}
+.sd-logo em{font-style:normal;color:var(--caring)}
+.sd-nav .markdots,.sd-foot .markdots{display:inline-flex;gap:3px;flex-shrink:0}
+.sd-nav .markdots i,.sd-foot .markdots i{width:7px;height:7px;border-radius:50%;display:block}
+.sd-nav .markdots i:nth-child(1),.sd-foot .markdots i:nth-child(1){background:var(--curious)}
+.sd-nav .markdots i:nth-child(2),.sd-foot .markdots i:nth-child(2){background:var(--caring)}
+.sd-nav .markdots i:nth-child(3),.sd-foot .markdots i:nth-child(3){background:var(--constructive)}
+.sd-nav .markdots i:nth-child(4),.sd-foot .markdots i:nth-child(4){background:var(--chill)}
+@keyframes sdWave{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-5px)}}
+.markdots.wave i{animation:sdWave .7s ease}
+.markdots.wave i:nth-child(2){animation-delay:.12s}.markdots.wave i:nth-child(3){animation-delay:.24s}.markdots.wave i:nth-child(4){animation-delay:.36s}
+.sd-crumb{font-family:var(--display);font-size:14.5px;font-weight:600;letter-spacing:-.01em;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.sd-sp{flex:1}
+.sd-links{display:flex;gap:22px}
+.sd-links a{font-family:var(--sans);font-size:13.5px;font-weight:500;color:var(--muted);text-decoration:none;white-space:nowrap;transition:color .2s}
+.sd-links a:hover{color:var(--text)}
+.sd-cta{display:inline-flex;align-items:center;gap:8px;border:0;background:var(--sd-accent);color:#09090f;font-family:var(--display);font-size:13.5px;font-weight:700;line-height:1.2;padding:10px 18px;border-radius:999px;text-decoration:none;white-space:nowrap;transition:transform .2s,box-shadow .2s}
+.sd-cta:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.45)}
+@media (max-width:1040px){.sd-links{display:none}}
+@media (max-width:560px){.sd-crumb{display:none}.sd-cta{padding:9px 14px;font-size:13px}}
+@media (max-width:640px){.sd-nav-in{padding-inline:16px}}
+@media (max-width:420px){.sd-nav-in{gap:10px}.sd-nav .sd-logo{font-size:17px;gap:8px}}
+body>main,.sd-foot{position:relative;z-index:1}
+
+button,summary,[role="checkbox"],input[type=range]{cursor:pointer}
+
+.sd-foot{margin-top:104px;padding:56px 16px 44px;border-top:1px solid var(--border);display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;background:var(--bg);color:var(--muted)}
+.sd-foot .sd-logo{font-size:20px;margin-bottom:4px}
+.sd-tag{font-family:var(--sans);font-size:12px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.sd-more{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:16px 0 8px;max-width:760px}
+.sd-more a{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;border:1.5px solid var(--border2);color:var(--text);font-family:var(--display);font-size:13px;font-weight:700;text-decoration:none;transition:transform .2s,border-color .2s}
+.sd-more a:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.3)}
+.sd-more a i{width:8px;height:8px;border-radius:50%;display:inline-block;flex:none}
+.sd-divider{width:32px;height:1px;background:var(--border2);margin:10px auto 4px}
+.sd-init{font-family:var(--sans);font-size:12.5px;color:var(--muted)}
+.sd-init a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--border2);padding-bottom:1px;transition:color .2s,border-color .2s}
+.sd-init a:hover{color:var(--curious);border-color:var(--curious)}
+.sd-note{font-family:var(--sans);font-size:12.5px;color:var(--muted);max-width:640px;line-height:1.6;margin:10px 0 0}
+.sd-note b{color:var(--text);font-weight:600}
+@media (prefers-reduced-motion:reduce){.markdots.wave i{animation:none!important}}
+
+/* ---------- fat-burn additions ---------- */
+.fm.sg input[type=range]::-webkit-slider-runnable-track{background:linear-gradient(90deg,var(--constructive) 0,var(--constructive) 16%,rgba(240,238,255,.5) 24%,rgba(240,238,255,.5) 36%,var(--curious) 44%,var(--curious) 100%)}
+.fm.sg input[type=range]::-moz-range-track{background:linear-gradient(90deg,var(--constructive) 0,var(--constructive) 16%,rgba(240,238,255,.5) 24%,rgba(240,238,255,.5) 36%,var(--curious) 44%,var(--curious) 100%)}
+.fm.ws{--a:56.7%;--b:70%}
+.fm.ws input[type=range]::-webkit-slider-runnable-track{background:linear-gradient(90deg,var(--constructive) 0,var(--constructive) calc(var(--a) - 4%),var(--curious) calc(var(--a) + 3%),var(--curious) calc(var(--b) - 3%),var(--caring) calc(var(--b) + 4%),var(--caring) 100%)}
+.fm.ws input[type=range]::-moz-range-track{background:linear-gradient(90deg,var(--constructive) 0,var(--constructive) calc(var(--a) - 4%),var(--curious) calc(var(--a) + 3%),var(--curious) calc(var(--b) - 3%),var(--caring) calc(var(--b) + 4%),var(--caring) 100%)}
+.fm-top .now em#sgG{white-space:nowrap}
+.fx{display:grid;gap:13px}
+.fx-row,.fx-axis{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.25fr) 98px;gap:12px;align-items:center}
+.fx-n{font-size:13.5px;font-weight:600;line-height:1.3}
+.fx-n em{display:block;font-style:normal;font-family:var(--mono);font-weight:500;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+.fx-bar{position:relative;height:12px;border-radius:99px;background:var(--surface2)}
+.fx-bar i{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:var(--constructive)}
+.fx-row.ns .fx-bar i{background:transparent;box-shadow:inset 0 0 0 2px var(--constructive)}
+.fx-v{font-family:var(--mono);font-size:12px;color:var(--text);text-align:right;white-space:nowrap}
+.fx-axis{margin-top:-6px}
+.fx-axis>div{display:flex;justify-content:space-between;font-family:var(--mono);font-size:10.5px;color:var(--muted);white-space:nowrap}
+.src-row{display:flex;flex-wrap:wrap;gap:0 10px}
+@media (max-width:640px){
+  .fx-row,.fx-axis{grid-template-columns:minmax(0,1fr) minmax(0,.8fr) 86px;gap:8px}
+  .fx-n{font-size:12.5px}
+  .fx-v{font-size:11px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ic-telescope" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="13" r="3"/><path d="M3 7l5.5 2.5"/><path d="M3 7l2-4 14.5 6.5-2 4"/><path d="M8.5 9.5L6 20h5l1.5-4"/><path d="M17 16v4"/></symbol>
+  <symbol id="ic-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></symbol>
+  <symbol id="ic-hammer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-8.5 8.5c-.83.83-2.17.83-3 0a2.12 2.12 0 0 1 0-3L12 9"/><path d="M17.64 15 22 10.64"/><path d="m20.91 11.7-1.25-1.25c-.6-.6-.93-1.4-.93-2.25v-.86L16.01 4.6a5.56 5.56 0 0 0-3.94-1.64H9l.92.82A6.18 6.18 0 0 1 12 8.4v1.56l2 2h2.47l2.26 1.91"/></symbol>
+  <symbol id="ic-waves" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></symbol>
+  <symbol id="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></symbol>
+  <symbol id="ic-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="ic-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></symbol>
+  <symbol id="ic-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+  <symbol id="ic-reset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+  <symbol id="ic-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+  <symbol id="ic-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="ic-brain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24A2.5 2.5 0 0 1 9.5 2Z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24A2.5 2.5 0 0 0 14.5 2Z"/></symbol>
+  <symbol id="ic-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3"/></symbol>
+  <symbol id="ic-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/></symbol>
+  <symbol id="ic-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></symbol>
+  <symbol id="ic-activity" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+  <symbol id="ic-wind" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2"/><path d="M9.6 4.6A2 2 0 1 1 11 8H2"/><path d="M12.6 19.4A2 2 0 1 0 14 16H2"/></symbol>
+  <symbol id="ic-gauge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14l4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol>
+  <symbol id="ic-droplet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+  <symbol id="ic-dumbbell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.4 14.4 9.6 9.6"/><path d="M18.657 21.485a2 2 0 1 1-2.829-2.828l-1.767 1.768a2 2 0 1 1-2.829-2.829l6.364-6.364a2 2 0 1 1 2.829 2.829l-1.768 1.767a2 2 0 1 1 2.828 2.829z"/><path d="m21.5 21.5-1.4-1.4"/><path d="M3.9 3.9 2.5 2.5"/><path d="M6.404 12.768a2 2 0 1 1-2.829-2.829l1.768-1.767a2 2 0 1 1-2.828-2.829l2.828-2.828a2 2 0 1 1 2.829 2.828l1.767-1.768a2 2 0 1 1 2.829 2.829z"/></symbol>
+  <symbol id="ic-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+  <symbol id="ic-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h.01"/><path d="M3 18h.01"/><path d="M3 6h.01"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M8 6h13"/></symbol>
+  <symbol id="ic-octagon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 9-6 6"/><path d="M2.586 16.726A2 2 0 0 1 2 15.312V8.688a2 2 0 0 1 .586-1.414l4.688-4.688A2 2 0 0 1 8.688 2h6.624a2 2 0 0 1 1.414.586l4.688 4.688A2 2 0 0 1 22 8.688v6.624a2 2 0 0 1-.586 1.414l-4.688 4.688a2 2 0 0 1-1.414.586H8.688a2 2 0 0 1-1.414-.586z"/><path d="m9 9 6 6"/></symbol>
+  <symbol id="ic-pill" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></symbol>
+  <symbol id="ic-flask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></symbol>
+  <symbol id="ic-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="ic-syringe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 2 4 4"/><path d="m17 7 3-3"/><path d="M19 9 8.7 19.3c-1 1-2.5 1-3.4 0l-.6-.6c-1-1-1-2.5 0-3.4L15 5"/><path d="m9 11 4 4"/><path d="m5 19-3 3"/><path d="m14 4 6 6"/></symbol>
+  <symbol id="ic-baby" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12h.01"/><path d="M15 12h.01"/><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/></symbol>
+  <symbol id="ic-utensils" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></symbol>
+  <symbol id="ic-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+  <symbol id="ic-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+  <symbol id="ic-battery" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="10" x="2" y="7" rx="2" ry="2"/><line x1="22" x2="22" y1="11" y2="13"/><line x1="6" x2="6" y1="11" y2="13"/><line x1="10" x2="10" y1="11" y2="13"/></symbol>
+  <symbol id="ic-cup" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 8 1.75 12.28a2 2 0 0 0 2 1.72h4.54a2 2 0 0 0 2-1.72L18 8"/><path d="M5 8h14"/><path d="M7 15a6.47 6.47 0 0 1 5 0 6.47 6.47 0 0 0 5 0"/><path d="m12 8 1-6h2"/></symbol>
+  <symbol id="ic-footprints" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z"/><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z"/><path d="M16 17h4"/><path d="M4 13h4"/></symbol>
+</svg>
+
+<header class="sd-nav sd-fixed" id="sdNav">
+  <div class="sd-nav-in">
+    <a class="sd-logo" href="https://www.selfdriven.health/" aria-label="selfdriven.health home"><span class="markdots" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><em>health</em></span></a>
+    <span class="sd-crumb">/ Fat burn</span>
+    <span class="sd-sp"></span>
+    <nav class="sd-links" aria-label="Sections"><a href="#balance">The balance</a><a href="#sugar">Sugar</a><a href="#ketosis">Ketosis</a><a href="#walking">Walking</a><a href="#supplements">Supplements</a><a href="#measure">Measure</a><a href="#check">Check first</a></nav>
+    <a class="sd-cta" href="#sugar">Count your sugar</a>
+  </div>
+</header>
+
+<header class="hero" id="top">
+  <div class="gblob gb1"></div><div class="gblob gb2"></div><div class="gblob gb3"></div><div class="gblob gb4"></div>
+  <div class="wrap">
+    <span class="hero-pill"><span class="dot"></span>Move · Fat burn</span>
+    <h1>Burning fat isn’t the same as losing it.<br><span class="grad">You lose it when more leaves than arrives.</span></h1>
+    <p class="sub">“Fat burning” is sold as a switch you flip: cut sugar, go keto, take a supplement. Your body does burn more fat in ketosis and on a brisk walk. But body fat only falls when you burn more than you take in, and the levers differ a lot in how far they move that. This guide looks at cutting sugar, then draws on our ketosis, walking, creatine, supplement and self-test guides, and grades each one on a single question: does it reduce body fat?</p>
+    <div class="safety">A history of disordered eating, diabetes medicines, or pregnant? <a href="#check">Read this before changing how you eat.</a></div>
+    <div class="hstats" aria-label="Fat loss in four numbers">
+      <div class="hstat"><i style="background:var(--curious)"></i><b>84%</b><span>Of the fat you lose leaves on your breath, as carbon dioxide</span></div>
+      <div class="hstat"><i style="background:var(--constructive)"></i><b>0.8 kg</b><span>Lost when adults cut free sugars, with no other diet rules</span></div>
+      <div class="hstat"><i style="background:var(--chill-bright)"></i><b>1.3 kg</b><span>Lost on walking programs with no diet change, over about 16 weeks</span></div>
+      <div class="hstat"><i style="background:var(--caring)"></i><b>No faster</b><span>Body-fat loss on a ketogenic diet, with calories held equal</span></div>
+    </div>
+    <div class="jump-row">
+      <a class="mode-pill mp-c" href="#balance"><svg><use href="#ic-telescope"/></svg>Curious <small>burn vs lose</small></a>
+      <a class="mode-pill mp-l" href="#evidence"><svg><use href="#ic-waves"/></svg>Chill <small>what holds up</small></a>
+      <a class="mode-pill mp-k" href="#check"><svg><use href="#ic-heart"/></svg>Caring <small>check first</small></a>
+      <a class="mode-pill mp-b" href="#measure"><svg><use href="#ic-hammer"/></svg>Constructive <small>measure it</small></a>
+    </div>
+    <p class="fine">Plain language, evidence-checked, and not medical advice.</p>
+  </div>
+</header>
+
+<main>
+
+<!-- 01 -->
+<section class="block" id="balance">
+  <div class="wrap">
+    <div class="eyebrow"><b>01</b> · The balance</div>
+    <h2>Burning more fat doesn’t mean losing more fat.</h2>
+    <p class="lede">Your body burns a mix of fat and carbohydrate all day. Eat fewer carbs and it burns more fat, because fat is what’s on hand. More fat is usually coming in, too. What changes your <b>body fat</b> is the gap between fat stored and fat burned, over days and weeks. In 2015, US National Institutes of Health researchers tested this in a metabolic ward. Nineteen adults with obesity each had the same number of calories cut from their diet twice: once from carbohydrate, once from fat.<a class="ref" href="#src-1">[1]</a> Switch between the two.</p>
+
+    <div class="fm" id="bal">
+      <div class="fm-top">
+        <div class="now"><small>Body fat lost a day</small><span id="balNow">53</span><em>g</em></div>
+        <div class="seg" role="group" aria-label="Which calories were cut">
+          <button type="button" id="balCarb" aria-pressed="true">Cut the carbs</button>
+          <button type="button" id="balFat" aria-pressed="false">Cut the fat</button>
+        </div>
+      </div>
+      <div class="fm-body">
+        <div class="fm-phase" aria-live="polite">
+          <span class="k-label" id="balK"></span>
+          <h3 id="balH"></h3>
+          <p id="balP"></p>
+          <div class="tip"><svg><use href="#ic-arrow"/></svg><span id="balTip"></span></div>
+        </div>
+        <div class="fm-meters" id="balMeters"></div>
+      </div>
+    </div>
+    <p class="note">The grams of body fat are the measured averages over six days. The other bars show direction only and are not measurements. The researchers’ model predicted that over months the two diets would end up close.<a class="ref" href="#src-1">[1]</a></p>
+
+    <h3 class="sub-h">Where the fat goes.</h3>
+    <p class="lede">Stored fat is made of carbon, hydrogen and oxygen. Burn it and those atoms have to leave. Two Sydney researchers worked out the route.<a class="ref" href="#src-2">[2]</a></p>
+    <div class="lab">
+      <div class="labc" style="--accent:var(--curious)"><span class="k-label">Breathed out</span><div class="fig">84% <small>as carbon dioxide</small></div><p>Most of the mass of lost fat leaves <b>through your lungs</b>.<a class="ref" href="#src-2">[2]</a></p></div>
+      <div class="labc" style="--accent:var(--chill-bright)"><span class="k-label">As water</span><div class="fig">16% <small>as water</small></div><p>The rest leaves in urine, sweat, breath and other fluids, and is easily replaced.<a class="ref" href="#src-2">[2]</a></p></div>
+      <div class="labc" style="--accent:var(--constructive)"><span class="k-label">For 10 kg of fat</span><div class="fig">29 kg <small>of oxygen in</small></div><p>Burning it produces <b>28 kg of carbon dioxide and 11 kg of water</b>.<a class="ref" href="#src-2">[2]</a> The fat isn’t turned into muscle or passed in faeces, two common beliefs.</p></div>
+    </div>
+
+    <div class="punch"><span class="k-label">What “fat burning” means on a label</span>On a supplement tub or a heart-rate chart, “fat burning” means <b>fat oxidation</b>: how much of the fuel you’re using right now is fat. It says nothing about whether your fat stores are shrinking. Ketosis and easy-pace exercise both raise the share. Neither guarantees a loss.</div>
+  </div>
+</section>
+
+<!-- 02 -->
+<section class="block" id="sugar">
+  <div class="wrap">
+    <div class="eyebrow"><b>02</b> · Sugar</div>
+    <h2>Cutting sugar works, mostly by cutting how much you eat.</h2>
+    <p class="lede"><b>Free sugars</b> are the sugars added to food and drink, plus the sugar in honey, syrups and fruit juice. The sugar inside whole fruit, vegetables and milk doesn’t count.<a class="ref" href="#src-5">[5]</a> The World Health Organization recommends keeping free sugars under 10% of your daily energy, and suggests going under 5%, about 25 g or 6 teaspoons a day.<a class="ref" href="#src-4">[4]</a><a class="ref" href="#src-5">[5]</a> Slide to see where a day’s intake sits.</p>
+
+    <div class="fm sc sg" id="sg">
+      <div class="fm-top">
+        <div class="now"><small>Free sugars a day</small><span id="sgNow">14</span><em id="sgG">tsp · about 60 g</em></div>
+        <span class="sp"></span>
+        <button type="button" class="btn" id="sgAvg"><svg><use href="#ic-users"/></svg><span>Australian average</span></button>
+      </div>
+      <div class="fm-track">
+        <div class="strip bands" aria-hidden="true" id="sgBands"></div>
+        <input type="range" id="sgR" min="0" max="30" step="1" value="14" aria-label="Teaspoons of free sugars a day">
+        <div class="fm-axis" aria-hidden="true" id="sgAxis"></div>
+      </div>
+      <div class="fm-body">
+        <div class="fm-phase" aria-live="polite">
+          <span class="k-label" id="sgK"></span>
+          <h3 id="sgH"></h3>
+          <p id="sgP"></p>
+          <div class="tip" id="sgTipBox"><svg><use href="#ic-arrow"/></svg><span id="sgTip"></span></div>
+        </div>
+        <div class="dka">
+          <span class="k-label" style="color:var(--curious)">How to count it</span>
+          <h3>Labels show total sugars, not free sugars.</h3>
+          <ol>
+            <li><span><b>4 g is about one teaspoon.</b> Divide the grams of sugar per serve by four.</span></li>
+            <li><span><b>The panel counts everything.</b> Plain milk and whole fruit show sugar that isn’t free sugar.</span></li>
+            <li><span><b>Read the ingredients.</b> Sugar, syrups, honey and juice concentrate are the added ones.</span></li>
+          </ol>
+          <p>Australian nutrition panels declare total sugars only. A proposal to list added sugars separately was dropped in March 2026.<a class="ref" href="#src-8">[8]</a></p>
+        </div>
+      </div>
+    </div>
+    <p class="note">Bands assume an adult eating about 8,700 kJ a day, where 10% of energy is about 50 g of sugar. Your own figure moves with how much you eat. General information, not a target to hit.</p>
+
+    <h3 class="sub-h">Three things the evidence says.</h3>
+    <div class="finds">
+      <article class="find" style="--accent:var(--constructive)">
+        <span class="num"><svg><use href="#ic-utensils"/></svg>1 · Cutting back</span>
+        <div class="said"><small>The finding</small>Adults who cut free sugars, with no other diet rules, ended up 0.80 kg lighter.</div>
+        <ul class="verdicts">
+          <li><span class="vi y"><svg><use href="#ic-check"/></svg></span><span><b>It runs both ways.</b> Adults who added sugars gained 0.75 kg.<a class="ref" href="#src-3">[3]</a></span></li>
+          <li><span class="vi m"><svg><use href="#ic-minus"/></svg></span><span><b>Calories explain it.</b> Swapping sugars for the same calories of other carbohydrate changed nothing.<a class="ref" href="#src-3">[3]</a></span></li>
+          <li><span class="vi y"><svg><use href="#ic-check"/></svg></span><span><b>The limit is built on it.</b> The WHO’s 10% line rests on body-weight trials and tooth decay studies.<a class="ref" href="#src-4">[4]</a></span></li>
+        </ul>
+        <p class="take"><span class="chip c-constructive">Holds up</span><span>A modest loss, through eating less.</span></p>
+      </article>
+
+      <article class="find" style="--accent:var(--curious)">
+        <span class="num"><svg><use href="#ic-cup"/></svg>2 · Drinks</span>
+        <div class="said"><small>The finding</small>Just over half of the free sugars Australians ate came from drinks.</div>
+        <ul class="verdicts">
+          <li><span class="vi y"><svg><use href="#ic-check"/></svg></span><span><b>Soft, sports and energy drinks led</b> at 19%, then fruit and vegetable juices and drinks at 13%, and cordial at 4.9%.<a class="ref" href="#src-6">[6]</a></span></li>
+          <li><span class="vi y"><svg><use href="#ic-check"/></svg></span><span><b>Juice counts.</b> The sugar in fruit juice is free sugar. The sugar in whole fruit isn’t.<a class="ref" href="#src-5">[5]</a></span></li>
+          <li><span class="vi m"><svg><use href="#ic-minus"/></svg></span><span><b>One can goes a long way.</b> A can of sugar-sweetened soft drink holds up to 40 g, about 10 teaspoons.<a class="ref" href="#src-5">[5]</a></span></li>
+        </ul>
+        <p class="take"><span class="chip c-constructive">Start here</span><span>The largest single source.</span></p>
+      </article>
+
+      <article class="find" style="--accent:var(--chill-bright)">
+        <span class="num"><svg><use href="#ic-flask"/></svg>3 · Sweeteners</span>
+        <div class="said"><small>The claim</small>Swap to diet drinks and sweeteners, and the weight comes off.</div>
+        <ul class="verdicts">
+          <li><span class="vi n"><svg><use href="#ic-x"/></svg></span><span><b>The WHO advises against it.</b> Its 2023 guideline says not to use non-sugar sweeteners for weight control.<a class="ref" href="#src-7">[7]</a></span></li>
+          <li><span class="vi m"><svg><use href="#ic-minus"/></svg></span><span><b>No long-term benefit found</b> for body fat in adults or children in its evidence review.<a class="ref" href="#src-7">[7]</a></span></li>
+          <li><span class="vi m"><svg><use href="#ic-minus"/></svg></span><span><b>One exception.</b> The advice doesn’t apply to people who already have diabetes.<a class="ref" href="#src-7">[7]</a></span></li>
+        </ul>
+        <p class="take"><span class="chip c-curious">Not shown</span><span>Aim for less sweet, not differently sweet.</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 03 -->
+<section class="block" id="ketosis">
+  <div class="wrap">
+    <div class="eyebrow"><b>03</b> · Ketosis</div>
+    <h2>Ketosis burns more fat. It doesn’t lose it faster.</h2>
+    <p class="lede">Hold carbohydrate to 20 to 50 g a day and your liver starts turning fat into ketones, a second fuel.<a class="ref" href="#src-9">[9]</a> Fat burning goes up, which is where the “fat-burning diet” idea comes from. For body fat, three results matter.</p>
+    <div class="lab">
+      <div class="labc" style="--accent:var(--caring)"><span class="k-label">At equal calories</span><div class="fig">No faster</div><p>In a metabolic ward, <b>17 men</b> switched to a ketogenic diet with calories and protein held constant. Body-fat loss slowed, not sped up.<a class="ref" href="#src-10">[10]</a></p></div>
+      <div class="labc" style="--accent:var(--constructive)"><span class="k-label">Appetite</span><div class="fig">Less hunger</div><p>Across pooled studies, people in ketosis felt slightly less hungry, even while losing weight.<a class="ref" href="#src-11">[11]</a> That can make eating less easier to keep up.</p></div>
+      <div class="labc" style="--accent:var(--curious)"><span class="k-label">The trade-off</span><div class="fig">LDL up</div><p>In adults with type 2 diabetes, triglycerides fell and <b>LDL cholesterol rose about 0.16 mmol/L</b> at 12 months.<a class="ref" href="#src-12">[12]</a></p></div>
+    </div>
+    <p class="note">In people with type 2 diabetes, early weight loss is quicker on a ketogenic diet than on higher-carbohydrate diets, and medicines usually need reviewing first.<a class="ref" href="#src-9">[9]</a> The full guide covers the fuel switch, ketone readings and who should not try it.</p>
+    <a class="src-link" href="https://www.selfdriven.health/ketosis"><svg><use href="#ic-arrow"/></svg>Read the ketosis guide</a>
+  </div>
+</section>
+
+<!-- 04 -->
+<section class="block" id="walking">
+  <div class="wrap">
+    <div class="eyebrow"><b>04</b> · Walking</div>
+    <h2>Walking shifts fat slowly, and does more for the rest of you.</h2>
+    <p class="lede">Walking is the lever most people can keep pulling. On its own, the fat loss is modest. The stronger case is everything else: at 7,000 steps a day, the risk of dying during follow-up was 47% lower than at 2,000, across 14 studies.<a class="ref" href="#src-13">[13]</a></p>
+    <div class="lab">
+      <div class="labc" style="--accent:var(--constructive)"><span class="k-label">Walking programs, no diet change</span><div class="fig">1.27 kg <small>lost</small></div><p>Across 9 studies of sedentary adults with overweight, over a median <b>16 weeks</b>. About 0.05 kg a week, and more the longer the program ran.<a class="ref" href="#src-14">[14]</a></p></div>
+      <div class="labc" style="--accent:var(--curious)"><span class="k-label">The “fat-burning zone”</span><div class="fig">A fuel mix</div><p>Fat burning rises from low to moderate effort, then drops as you push harder.<a class="ref" href="#src-15">[15]</a> That describes the fuel during the walk, not a change in your fat stores.</p></div>
+      <div class="labc" style="--accent:var(--chill-bright)"><span class="k-label">After meals</span><div class="fig">12% <small>smaller rise</small></div><p>In 41 adults with type 2 diabetes, three 10-minute walks after meals lowered the post-meal blood-sugar rise more than one 30-minute walk.<a class="ref" href="#src-16">[16]</a></p></div>
+    </div>
+    <p class="note">Brisk means about <b>100 steps a minute</b>, or 25 steps in 15 seconds.<a class="ref" href="#src-17">[17]</a> The walking guide has a pace check and a week planner.</p>
+    <a class="src-link" href="https://www.selfdriven.health/walking"><svg><use href="#ic-arrow"/></svg>Plan a walking week</a>
+  </div>
+</section>
+
+<!-- 05 -->
+<section class="block" id="supplements">
+  <div class="wrap">
+    <div class="eyebrow"><b>05</b> · Creatine and supplements</div>
+    <h2>Creatine builds muscle. “Fat burners” barely move fat.</h2>
+    <p class="lede">Creatine doesn’t burn fat. It helps you train harder, and the muscle you add lowers your body-fat <b>percentage</b> more than your fat mass. Products sold as fat burners have small or no measured effects, and a few carry real risks.</p>
+
+    <div class="finds">
+      <article class="find" style="--accent:var(--constructive)">
+        <span class="num"><svg><use href="#ic-dumbbell"/></svg>Creatine</span>
+        <div class="said"><small>In short</small>With resistance training, body-fat percentage falls a little. Fat mass barely changes.</div>
+        <ul class="verdicts">
+          <li><span class="vi y"><svg><use href="#ic-check"/></svg></span><span><b>More lean tissue.</b> 1.37 kg more than training alone, across 22 trials in older adults.<a class="ref" href="#src-18">[18]</a></span></li>
+          <li><span class="vi m"><svg><use href="#ic-minus"/></svg></span><span><b>Aged 50 and over:</b> body-fat percentage 0.55 points lower than placebo. Fat mass about 0.5 kg lower, not statistically significant.<a class="ref" href="#src-19">[19]</a></span></li>
+          <li><span class="vi m"><svg><use href="#ic-minus"/></svg></span><span><b>Under 50:</b> percentage 1.19 points lower. Fat mass 0.18 kg lower, not significant.<a class="ref" href="#src-20">[20]</a></span></li>
+          <li><span class="vi m"><svg><use href="#ic-minus"/></svg></span><span><b>The scale goes up first.</b> Expect a kilogram or two early on, mostly water.<a class="ref" href="#src-21">[21]</a></span></li>
+        </ul>
+        <p class="take"><span class="chip c-chill">Indirect</span><span>A muscle supplement, not a fat burner.</span></p>
+      </article>
+
+      <article class="find" style="--accent:var(--curious)">
+        <span class="num"><svg><use href="#ic-flame"/></svg>“Fat burner” ingredients</span>
+        <div class="said"><small>In short</small>Green tea extract, L-carnitine and caffeine are the common ones. The measured effects are small.</div>
+        <ul class="verdicts">
+          <li><span class="vi n"><svg><use href="#ic-x"/></svg></span><span><b>Green tea extract.</b> In a Cochrane review, the six trials run outside Japan found a very small loss that wasn’t statistically significant.<a class="ref" href="#src-23">[23]</a></span></li>
+          <li><span class="vi m"><svg><use href="#ic-minus"/></svg></span><span><b>L-carnitine.</b> Across 37 trials, 1.21 kg more weight and 2.08 kg more fat mass lost, but no significant change in waist or body-fat percentage.<a class="ref" href="#src-24">[24]</a></span></li>
+          <li><span class="vi m"><svg><use href="#ic-minus"/></svg></span><span><b>Caffeine.</b> Thirteen pooled trials suggested it might reduce weight and body fat, with results that varied widely between studies.<a class="ref" href="#src-25">[25]</a></span></li>
+        </ul>
+        <p class="take"><span class="chip c-curious">Modest at best</span><span>Small, and inconsistent between measures.</span></p>
+      </article>
+
+      <article class="find" style="--accent:var(--caring)">
+        <span class="num"><svg><use href="#ic-alert"/></svg>The risks</span>
+        <div class="said"><small>In short</small>Three ingredients have official Australian warnings.</div>
+        <ul class="verdicts">
+          <li><span class="vi n"><svg><use href="#ic-x"/></svg></span><span><b>DNP</b> (2,4-dinitrophenol), sold online in “shredders”, has killed people in Australia. There is no antidote and no safe dose.<a class="ref" href="#src-27">[27]</a><a class="ref" href="#src-28">[28]</a></span></li>
+          <li><span class="vi n"><svg><use href="#ic-x"/></svg></span><span><b>Garcinia cambogia (HCA).</b> Rare liver injury, including five reported liver transplants, one of them in Australia.<a class="ref" href="#src-29">[29]</a></span></li>
+          <li><span class="vi m"><svg><use href="#ic-minus"/></svg></span><span><b>Concentrated green tea extract.</b> Rare, unpredictable liver injury. Green tea as a drink is unlikely to cause harm.<a class="ref" href="#src-30">[30]</a></span></li>
+        </ul>
+        <p class="take"><span class="chip c-caring">Risk</span><span>Yellow skin or eyes, or dark urine: stop and see a doctor.</span></p>
+      </article>
+    </div>
+
+    <div class="punch"><span class="k-label">The one with a role: protein</span>In trials of calorie-restricted diets, the higher-protein versions lost about <b>0.9 kg more fat</b> and held on to more lean tissue than standard-protein versions with the same calories.<a class="ref" href="#src-26">[26]</a> That finding is about what’s on the plate. A powder is one way to get there, not a requirement.</div>
+
+    <div class="src-row">
+      <a class="src-link" href="https://www.selfdriven.health/creatine"><svg><use href="#ic-arrow"/></svg>Read the creatine guide</a>
+      <a class="src-link" href="https://www.selfdriven.health/supplements"><svg><use href="#ic-arrow"/></svg>Supplement run sheet</a>
+    </div>
+  </div>
+</section>
+
+<!-- 06 -->
+<section class="block" id="evidence">
+  <div class="wrap">
+    <div class="eyebrow"><b>06</b> · The evidence</div>
+    <h2>What moves body fat, graded.</h2>
+    <p class="lede">One thing to know before the grades: the measured effects are <b>small</b>, and they come from different trials in different people. Nothing here tested the levers together.</p>
+
+    <div class="base">
+      <div class="base-l">
+        <span class="k-label" style="color:var(--constructive)">Extra loss against the comparison group</span>
+        <h3>Most levers are worth a kilogram or less.</h3>
+        <p>The bars show how much more weight or fat people lost than the comparison group in each pooled analysis. <b>Read them as sizes, not a ranking</b>: the trials differ in who took part and how long they ran, and weight and fat mass aren’t the same measure.</p>
+        <p>Hollow bars were <b>not statistically significant</b>. A ketogenic diet isn’t on the chart because, with calories held equal, it lost no extra fat.<a class="ref" href="#src-10">[10]</a></p>
+      </div>
+      <div class="base-r">
+        <div class="fx" id="fx" role="img" aria-label="Extra loss in kilograms: walking program 1.27, L-carnitine 1.21, higher-protein diet 0.87, cutting free sugars 0.80, resistance training 0.55, creatine with training in over-50s 0.5 not significant, creatine with training in under-50s 0.18 not significant"></div>
+        <div class="fx-axis" aria-hidden="true"><span></span><div><span>0 kg</span><span>0.5</span><span>1.0</span><span>1.5 kg</span></div><span></span></div>
+      </div>
+    </div>
+
+    <h3 class="sub-h">Every claim, graded.</h3>
+    <p class="lede">From settled physiology to not shown. Each row says who or what it was tested in.</p>
+    <div class="tally" aria-label="How the claims grade">
+      <div class="tally-bar" id="tallyBar"></div>
+      <div class="tally-key" id="tallyKey"></div>
+    </div>
+    <div class="filters" role="group" aria-label="Filter claims by area" id="filters"></div>
+    <div class="ladder" id="ladder" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- 07 -->
+<section class="block" id="measure">
+  <div class="wrap">
+    <div class="eyebrow"><b>07</b> · Self-tests</div>
+    <h2>Measure the fat, not just the weight.</h2>
+    <p class="lede">Scales can’t tell fat from water or muscle. Creatine adds a kilogram or two of water early on,<a class="ref" href="#src-21">[21]</a> and resistance training adds muscle while it trims fat.<a class="ref" href="#src-22">[22]</a> Waist circumference is a good indicator of total body fat, and predicts heart disease and type 2 diabetes risk better than BMI does.<a class="ref" href="#src-31">[31]</a> Slide to your measurement.</p>
+
+    <div class="fm sc ws" id="ws">
+      <div class="fm-top">
+        <div class="now"><small>Waist</small><span id="wsNow">90</span><em>cm</em></div>
+        <div class="seg" role="group" aria-label="Which cut-offs to use">
+          <button type="button" id="wsM" aria-pressed="true">Men</button>
+          <button type="button" id="wsF" aria-pressed="false">Women</button>
+        </div>
+      </div>
+      <div class="fm-track">
+        <div class="strip bands" aria-hidden="true" id="wsBands"></div>
+        <input type="range" id="wsR" min="60" max="120" step="1" value="90" aria-label="Waist circumference in centimetres">
+        <div class="fm-axis" aria-hidden="true" id="wsAxis"></div>
+      </div>
+      <div class="fm-body">
+        <div class="fm-phase" aria-live="polite">
+          <span class="k-label" id="wsK"></span>
+          <h3 id="wsH"></h3>
+          <p id="wsP"></p>
+          <div class="tip" id="wsTipBox"><svg><use href="#ic-arrow"/></svg><span id="wsTip"></span></div>
+        </div>
+        <div class="dka">
+          <span class="k-label" style="color:var(--constructive)">Why a tape beats the scale</span>
+          <h3>Three things the scale can’t see.</h3>
+          <ol>
+            <li><span><b>Water.</b> Creatine adds one to two kilograms of it in the first weeks.<a class="ref" href="#src-21">[21]</a></span></li>
+            <li><span><b>Muscle.</b> Training can add lean tissue while fat mass falls.<a class="ref" href="#src-22">[22]</a></span></li>
+            <li><span><b>Where the fat is.</b> Waist tracks the fat around your middle.<a class="ref" href="#src-31">[31]</a></span></li>
+          </ol>
+          <p>Measure at the same spot and the same time of day each time, and compare over weeks.</p>
+        </div>
+      </div>
+    </div>
+    <p class="note">General cut-offs for adults, used in Australian health reporting.<a class="ref" href="#src-31">[31]</a> They don’t apply in pregnancy. A risk marker, not a diagnosis.</p>
+
+    <h3 class="sub-h">Blood tests worth pairing with each lever.</h3>
+    <div class="checks">
+      <div class="ck" style="--accent:var(--constructive);--accent-dim:var(--constructive-dim)">
+        <span class="ico"><svg><use href="#ic-droplet"/></svg></span>
+        <h3>HbA1c</h3>
+        <p>Your average blood sugar over recent months, and the marker most likely to move if you cut sugar or carbs. In adults with type 2 diabetes it was <b>about 0.6 points lower</b> after three months on a ketogenic diet.<a class="ref" href="#src-12">[12]</a></p>
+      </div>
+      <div class="ck" style="--accent:var(--curious);--accent-dim:var(--curious-dim)">
+        <span class="ico"><svg><use href="#ic-activity"/></svg></span>
+        <h3>Cholesterol and triglycerides</h3>
+        <p>Check before a ketogenic diet and again at about three months. Triglycerides tend to fall and <b>LDL to rise</b>.<a class="ref" href="#src-12">[12]</a></p>
+      </div>
+      <div class="ck" style="--accent:var(--chill-bright);--accent-dim:var(--chill-dim)">
+        <span class="ico"><svg><use href="#ic-flask"/></svg></span>
+        <h3>Kidney function</h3>
+        <p>Creatine raises blood creatinine, the marker used to estimate kidney function, so results can <b>look worse than they are</b>. Tell your GP you take it.<a class="ref" href="#src-21">[21]</a></p>
+      </div>
+      <div class="ck" style="--accent:var(--caring);--accent-dim:var(--caring-dim)">
+        <span class="ico"><svg><use href="#ic-pill"/></svg></span>
+        <h3>Liver function</h3>
+        <p>Worth a conversation if you take, or have taken, weight-loss supplements containing Garcinia or concentrated green tea extract.<a class="ref" href="#src-29">[29]</a><a class="ref" href="#src-30">[30]</a></p>
+      </div>
+      <div class="ck" style="--accent:var(--constructive);--accent-dim:var(--constructive-dim)">
+        <span class="ico"><svg><use href="#ic-gauge"/></svg></span>
+        <h3>Ketones</h3>
+        <p>Only if you’re trying ketosis. A finger-prick blood meter is the reference method. Urine strips aren’t accurate for mild ketosis.<a class="ref" href="#src-35">[35]</a></p>
+      </div>
+      <div class="ck" style="--accent:var(--chill-bright);--accent-dim:var(--chill-dim)">
+        <span class="ico"><svg><use href="#ic-list"/></svg></span>
+        <h3>How to get them</h3>
+        <p>Your GP can order these, with a Medicare rebate when there’s a clinical reason.<a class="ref" href="#src-33">[33]</a> Direct-access pathology services sell the same tests without a referral. Look up any marker on Pathology Tests Explained.<a class="ref" href="#src-37">[37]</a></p>
+      </div>
+    </div>
+    <a class="src-link" href="https://www.selfdriven.health/self-tests"><svg><use href="#ic-arrow"/></svg>Read the self-tests guide</a>
+  </div>
+</section>
+
+<!-- 08 -->
+<section class="block" id="check">
+  <div class="wrap">
+    <div class="eyebrow"><b>08</b> · Check first</div>
+    <h2>Check these before you change what you eat or take.</h2>
+    <p class="lede">Drinking less sugar and walking more are safe for almost everyone. Stricter diets and supplements are where the cautions sit.</p>
+    <div class="checks">
+      <div class="ck" style="--accent:var(--chill-bright);--accent-dim:var(--chill-dim)">
+        <span class="ico"><svg><use href="#ic-heart"/></svg></span>
+        <h3>An eating disorder, past or present</h3>
+        <p>Counting sugar, strict food rules and frequent measuring can feed disordered eating, and it’s a listed caution for very low carb diets.<a class="ref" href="#src-9">[9]</a> Butterfly’s National Helpline is free and confidential, 8am to midnight, 7 days.</p>
+        <a class="tel soft" href="tel:1800334673">Butterfly <b>1800 33 4673</b></a>
+      </div>
+      <div class="ck" style="--accent:var(--curious);--accent-dim:var(--curious-dim)">
+        <span class="ico"><svg><use href="#ic-syringe"/></svg></span>
+        <h3>Diabetes medicines</h3>
+        <p>Cutting carbs lowers blood glucose quickly. Insulin and sulfonylurea doses usually have to come down first.<a class="ref" href="#src-9">[9]</a> Medicines ending in <b style="white-space:nowrap">-gliflozin</b> carry a ketoacidosis risk with low-carb eating or fasting.<a class="ref" href="#src-36">[36]</a> Talk to your GP or diabetes team before you start.</p>
+      </div>
+      <div class="ck" style="--accent:var(--chill-bright);--accent-dim:var(--chill-dim)">
+        <span class="ico"><svg><use href="#ic-baby"/></svg></span>
+        <h3>Pregnant, breastfeeding or under 18</h3>
+        <p>Pregnancy and breastfeeding are listed cautions for very low carb diets,<a class="ref" href="#src-9">[9]</a> and most creatine trials are in adults who aren’t pregnant. Get individual advice first.</p>
+      </div>
+      <div class="ck" style="--accent:var(--caring);--accent-dim:var(--caring-dim)">
+        <span class="ico"><svg><use href="#ic-droplet"/></svg></span>
+        <h3>Kidney disease</h3>
+        <p>Creatine’s safety data come mostly from people with healthy kidneys.<a class="ref" href="#src-32">[32]</a> If you have kidney disease, or a past test showed reduced function, ask your GP or kidney specialist first.</p>
+      </div>
+      <div class="ck" style="--accent:var(--curious);--accent-dim:var(--curious-dim)">
+        <span class="ico"><svg><use href="#ic-pill"/></svg></span>
+        <h3>Liver problems</h3>
+        <p>The TGA advises avoiding Garcinia and HCA products if you have, or have had, liver problems.<a class="ref" href="#src-29">[29]</a> On any of these products, stop and get medical advice for <b>yellowing skin or eyes, dark urine, nausea or unusual tiredness</b>.</p>
+      </div>
+      <div class="ck stop" style="--accent:var(--caring);--accent-dim:var(--caring-dim)">
+        <span class="ico"><svg><use href="#ic-octagon"/></svg></span>
+        <h3>Get help now if</h3>
+        <p>You have <b>chest pain, arm or jaw pain, or shortness of breath</b> on a walk, which can be a heart attack.<a class="ref" href="#src-34">[34]</a> Or someone has taken DNP and is very hot, sweating heavily, or has a racing heart or fast breathing.<a class="ref" href="#src-27">[27]</a> Call triple zero.</p>
+        <a class="tel" href="tel:000">Emergency <b>000</b></a>
+      </div>
+    </div>
+    <p class="note"><b>Losing weight without trying?</b> That is a symptom to take to your GP, not a result.</p>
+  </div>
+</section>
+
+<!-- 09 -->
+<section class="block" id="ask">
+  <div class="wrap">
+    <div class="eyebrow"><b>09</b> · Ask your GP</div>
+    <h2>Put it together, then check it with your GP.</h2>
+    <p class="lede">If none of the cautions apply, the low-risk places to start are sugary drinks, steps and strength work. For anything stricter, or any supplement, a short conversation first makes it safer. Tick the questions that fit, then copy the list.</p>
+
+    <div class="rt">
+      <div class="rt-card">
+        <div class="rt-head"><h3>Questions to take</h3><span class="cnt" id="qCnt">0 selected</span></div>
+        <div class="qs" id="qs"></div>
+        <div class="acts">
+          <button type="button" class="btn" id="copyQ"><svg><use href="#ic-copy"/></svg><span>Copy list</span></button>
+          <button type="button" class="btn ghost" id="allQ"><svg><use href="#ic-check"/></svg><span>Select all</span></button>
+          <span class="msg" id="qMsg" aria-live="polite"></span>
+        </div>
+        <p class="fineprint">Your ticks are saved in this browser only.</p>
+      </div>
+
+      <div class="rt-card">
+        <h3>What the trials saw, and when</h3>
+        <ol class="tl">
+          <li><span class="when">6 days</span><span>Cutting fat removed <b>89 g of body fat a day</b> against 53 g for the same calories cut from carbohydrate.<a class="ref" href="#src-1">[1]</a></span></li>
+          <li><span class="when">About 4 weeks</span><span>Creatine at 3 g a day fills muscle stores,<a class="ref" href="#src-32">[32]</a> and the scale is <b>up a kilogram or two</b>, mostly water.<a class="ref" href="#src-21">[21]</a></span></li>
+          <li><span class="when">16 weeks</span><span>Walking programs with no diet change: <b>1.27 kg lost</b> at the midpoint of the studies.<a class="ref" href="#src-14">[14]</a></span></li>
+          <li><span class="when">3 months</span><span>Ketogenic diet in type 2 diabetes: <b>HbA1c about 0.6 points lower</b>, triglycerides about 0.2 mmol/L lower.<a class="ref" href="#src-12">[12]</a></span></li>
+          <li><span class="when">12 months</span><span>Triglycerides still lower. <b>LDL cholesterol about 0.16 mmol/L higher</b>.<a class="ref" href="#src-12">[12]</a> Few trials run longer.</span></li>
+        </ol>
+        <div class="caution"><svg><use href="#ic-alert"/></svg><span>Diabetes, or any glucose-lowering medicine? <a href="#check">Get your medicines reviewed before you change how you eat.</a></span></div>
+      </div>
+    </div>
+
+    <details class="sources">
+      <summary><svg><use href="#ic-chev"/></svg>Sources<span>37</span></summary>
+      <ol>
+        <li id="src-1">Hall KD, Bemis T, Brychta R, et al. <a href="https://doi.org/10.1016/j.cmet.2015.07.021" target="_blank" rel="noopener">Calorie for calorie, dietary fat restriction results in more body fat loss than carbohydrate restriction in people with obesity</a>. Cell Metab, 2015.</li>
+        <li id="src-2">Meerman R, Brown AJ. <a href="https://doi.org/10.1136/bmj.g7257" target="_blank" rel="noopener">When somebody loses weight, where does the fat go?</a> BMJ, 2014.</li>
+        <li id="src-3">Te Morenga L, Mallard S, Mann J. <a href="https://doi.org/10.1136/bmj.e7492" target="_blank" rel="noopener">Dietary sugars and body weight: systematic review and meta-analyses of randomised controlled trials and cohort studies</a>. BMJ, 2013.</li>
+        <li id="src-4">World Health Organization. <a href="https://www.ncbi.nlm.nih.gov/books/NBK285538/" target="_blank" rel="noopener">Guideline: sugars intake for adults and children</a>. 2015.</li>
+        <li id="src-5">World Health Organization. <a href="https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children" target="_blank" rel="noopener">WHO calls on countries to reduce sugars intake among adults and children</a>. 4 March 2015.</li>
+        <li id="src-6">Australian Bureau of Statistics. <a href="https://www.abs.gov.au/ausstats/abs@.nsf/lookup/4364.0.55.011main+features12011-12" target="_blank" rel="noopener">Australian Health Survey: consumption of added sugars, 2011–12</a>. Cat. no. 4364.0.55.011, released 2016.</li>
+        <li id="src-7">World Health Organization. <a href="https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline" target="_blank" rel="noopener">WHO advises not to use non-sugar sweeteners for weight control in newly released guideline</a>. 15 May 2023.</li>
+        <li id="src-8">Food Standards Australia New Zealand. <a href="https://www.foodstandards.gov.au/food-standards-code/proposals/Proposal-P1058-Nutrition-labelling-about-added-sugars" target="_blank" rel="noopener">Proposal P1058: nutrition labelling about added sugars</a>. Abandoned 31 March 2026.</li>
+        <li id="src-9">Australian Diabetes Society. <a href="https://www.diabetessociety.com.au/wp-content/uploads/2023/11/Managing-Type-2-Diabetes-with-Therapeutic-Carbohydrate-reduction-TCR-November-2023_Final.pdf" target="_blank" rel="noopener">Managing type 2 diabetes with therapeutic carbohydrate reduction (TCR)</a>. November 2023.</li>
+        <li id="src-10">Hall KD, Chen KY, Guo J, et al. <a href="https://doi.org/10.3945/ajcn.116.133561" target="_blank" rel="noopener">Energy expenditure and body composition changes after an isocaloric ketogenic diet in overweight and obese men</a>. Am J Clin Nutr, 2016.</li>
+        <li id="src-11">Gibson AA, Seimon RV, Lee CMY, et al. <a href="https://doi.org/10.1111/obr.12230" target="_blank" rel="noopener">Do ketogenic diets really suppress appetite? A systematic review and meta-analysis</a>. Obes Rev, 2015.</li>
+        <li id="src-12">Patikorn C, Saidoung P, Pham T, et al. <a href="https://doi.org/10.1186/s12916-023-02874-y" target="_blank" rel="noopener">Effects of ketogenic diet on health outcomes: an umbrella review of meta-analyses of randomized clinical trials</a>. BMC Med, 2023.</li>
+        <li id="src-13">Ding D, Nguyen B, Nau T, et al. <a href="https://doi.org/10.1016/S2468-2667(25)00164-1" target="_blank" rel="noopener">Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis</a>. Lancet Public Health, 2025.</li>
+        <li id="src-14">Richardson CR, Newton TL, Abraham JJ, Sen A, Jimbo M, Swartz AM. <a href="https://doi.org/10.1370/afm.761" target="_blank" rel="noopener">A meta-analysis of pedometer-based walking interventions and weight loss</a>. Ann Fam Med, 2008.</li>
+        <li id="src-15">Achten J, Jeukendrup AE. <a href="https://pubmed.ncbi.nlm.nih.gov/14598198/" target="_blank" rel="noopener">Maximal fat oxidation during exercise in trained men</a>. Int J Sports Med, 2003.</li>
+        <li id="src-16">Reynolds AN, Mann JI, Williams S, Venn BJ. Walking after meals and post-meal blood glucose in type 2 diabetes: a randomised crossover study. Diabetologia, 2016. Summary: <a href="https://www.otago.ac.nz/news/newsroom/short-walks-after-meals-may-prove-important-tool-in-managing-diabetes" target="_blank" rel="noopener">University of Otago</a>.</li>
+        <li id="src-17">Tudor-Locke C, et al. <a href="https://doi.org/10.1136/bjsports-2017-097628" target="_blank" rel="noopener">How fast is fast enough? Walking cadence (steps/min) as a practical estimate of intensity in adults: a narrative review</a>. Br J Sports Med, 2018.</li>
+        <li id="src-18">Chilibeck PD, Kaviani M, Candow DG, Zello GA. <a href="https://doi.org/10.2147/OAJSM.S123529" target="_blank" rel="noopener">Effect of creatine supplementation during resistance training on lean tissue mass and muscular strength in older adults: a meta-analysis</a>. Open Access J Sports Med, 2017.</li>
+        <li id="src-19">Forbes SC, Candow DG, Krentz JR, Roberts MD, Young KC. <a href="https://doi.org/10.3390/jfmk4030062" target="_blank" rel="noopener">Changes in fat mass following creatine supplementation and resistance training in adults ≥50 years of age: a meta-analysis</a>. J Funct Morphol Kinesiol, 2019.</li>
+        <li id="src-20">Candow DG, Prokopidis K, Forbes SC, et al. <a href="https://www.mdpi.com/2072-6643/15/20/4343" target="_blank" rel="noopener">Resistance exercise and creatine supplementation on fat mass in adults &lt;50 years of age: a systematic review and meta-analysis</a>. Nutrients, 2023.</li>
+        <li id="src-21">Antonio J, Candow DG, Forbes SC, et al. <a href="https://doi.org/10.1186/s12970-021-00412-w" target="_blank" rel="noopener">Common questions and misconceptions about creatine supplementation: what does the scientific evidence really show?</a> J Int Soc Sports Nutr, 2021.</li>
+        <li id="src-22">Wewege MA, Desai I, Honey C, et al. <a href="https://doi.org/10.1007/s40279-021-01562-2" target="_blank" rel="noopener">The effect of resistance training in healthy adults on body fat percentage, fat mass and visceral fat: a systematic review and meta-analysis</a>. Sports Med, 2022.</li>
+        <li id="src-23">Jurgens TM, Whelan AM, Killian L, Doucette S, Kirk S, Foy E. <a href="https://doi.org/10.1002/14651858.CD008650.pub2" target="_blank" rel="noopener">Green tea for weight loss and weight maintenance in overweight or obese adults</a>. Cochrane Database Syst Rev, 2012.</li>
+        <li id="src-24">Talenezhad N, Mohammadi M, Ramezani-Jolfaie N, Mozaffari-Khosravi H, Salehi-Abargouei A. <a href="https://doi.org/10.1016/j.clnesp.2020.03.008" target="_blank" rel="noopener">Effects of L-carnitine supplementation on weight loss and body composition: a systematic review and meta-analysis of 37 randomized controlled clinical trials with dose-response analysis</a>. Clin Nutr ESPEN, 2020.</li>
+        <li id="src-25">Tabrizi R, Saneei P, Lankarani KB, et al. <a href="https://pubmed.ncbi.nlm.nih.gov/30335479/" target="_blank" rel="noopener">The effects of caffeine intake on weight loss: a systematic review and dose-response meta-analysis of randomized controlled trials</a>. Crit Rev Food Sci Nutr, 2019.</li>
+        <li id="src-26">Wycherley TP, Moran LJ, Clifton PM, Noakes M, Brinkworth GD. <a href="https://doi.org/10.3945/ajcn.112.044321" target="_blank" rel="noopener">Effects of energy-restricted high-protein, low-fat compared with standard-protein, low-fat diets: a meta-analysis of randomized controlled trials</a>. Am J Clin Nutr, 2012.</li>
+        <li id="src-27">NSW Health. <a href="https://www.health.nsw.gov.au/news/Pages/20180831_00.aspx" target="_blank" rel="noopener">Toxic chemical in some weight loss products</a>. 31 August 2018.</li>
+        <li id="src-28">Cairns R, Raubenheimer J, Brown JA, McArdle K, Buckley NA. <a href="https://www.mja.com.au/journal/2020/212/9/24-dinitrophenol-exposures-and-deaths-australia-after-2017-scheduling" target="_blank" rel="noopener">2,4-Dinitrophenol exposures and deaths in Australia after the 2017 up-scheduling</a>. Med J Aust, 2020.</li>
+        <li id="src-29">Therapeutic Goods Administration. <a href="https://www.tga.gov.au/safety/safety-alerts/medicines-containing-garcinia-gummi-gutta-garcinia-cambogia-or-hydroxycitric-acid-hca" target="_blank" rel="noopener">Medicines containing Garcinia gummi-gutta (Garcinia cambogia) or hydroxycitric acid (HCA)</a>. Safety alert.</li>
+        <li id="src-30">Therapeutic Goods Administration. <a href="https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/camellia-sinensis-green-tea-extract" target="_blank" rel="noopener">Camellia sinensis (green tea) extract</a>. Safety alert.</li>
+        <li id="src-31">Australian Institute of Health and Welfare. <a href="https://www.aihw.gov.au/reports/diabetes/diabetes/contents/diabetes-risk-factors/waist-circumference" target="_blank" rel="noopener">Diabetes: Australian facts. Waist circumference</a>.</li>
+        <li id="src-32">Kreider RB, Kalman DS, Antonio J, et al. <a href="https://doi.org/10.1186/s12970-017-0173-z" target="_blank" rel="noopener">International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine</a>. J Int Soc Sports Nutr, 2017.</li>
+        <li id="src-33">Australian Government Department of Health. <a href="https://www.health.gov.au/topics/pathology/about-pathology" target="_blank" rel="noopener">What pathology is</a>.</li>
+        <li id="src-34">Heart Foundation. <a href="https://www.heartfoundation.org.au/your-heart/heart-attack-warning-signs" target="_blank" rel="noopener">Heart attack warning signs</a>.</li>
+        <li id="src-35"><a href="https://doi.org/10.1002/osp4.432" target="_blank" rel="noopener">Urine dipsticks are not accurate for detecting mild ketosis during a severely energy restricted diet</a>. Obes Sci Pract, 2020.</li>
+        <li id="src-36">Australian Diabetes Society, ADEA, ANZCA, NZSSD. <a href="https://diabetessociety.com.au/downloads/20220726%20ADS%20ADEA%20ANZCA%20NZSSD_DKA_SGLT2i_Alert_Ver%20July%202022.pdf" target="_blank" rel="noopener">Alert update: periprocedural diabetic ketoacidosis with SGLT2 inhibitor use</a>. July 2022.</li>
+        <li id="src-37">healthdirect. <a href="https://healthdirect.gov.au/partners/pathology-tests-explained" target="_blank" rel="noopener">Pathology Tests Explained</a>, at <a href="https://ptex.au" target="_blank" rel="noopener">ptex.au</a>.</li>
+      </ol>
+    </details>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <div class="eyebrow">Use each lever for what it’s good at</div>
+    <h2>Drink less sugar, walk more, lift something. Skip the fat burners.</h2>
+    <p class="lede">No food, diet or pill switches fat loss on. Cutting sugary drinks trims what you take in, walking and strength work raise what you use, and creatine helps the strength work. In trials most of these are worth a kilogram or less, and the first three are worth doing for other reasons.</p>
+    <div class="links">
+      <a class="companion" href="https://www.selfdriven.health/ketosis">Ketosis <svg><use href="#ic-arrow"/></svg></a>
+      <a class="companion" href="https://www.selfdriven.health/walking">Walking <svg><use href="#ic-arrow"/></svg></a>
+      <a class="companion" href="https://www.selfdriven.health/creatine">Creatine <svg><use href="#ic-arrow"/></svg></a>
+      <a class="companion" href="https://www.selfdriven.health/supplements">Supplements <svg><use href="#ic-arrow"/></svg></a>
+      <a class="companion" href="https://www.selfdriven.health/self-tests">Self-tests <svg><use href="#ic-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="sd-foot">
+  <a class="sd-logo" href="https://www.selfdriven.health/" aria-label="selfdriven.health home"><span class="markdots" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><em>health</em></span></a>
+  <div class="sd-tag">Feel · Grow · Move</div>
+  <nav class="sd-more" aria-label="More guides"><a href="https://www.selfdriven.health/ketosis"><i style="background:var(--constructive)"></i>Ketosis</a><a href="https://www.selfdriven.health/walking"><i style="background:var(--constructive)"></i>Walking</a><a href="https://www.selfdriven.health/creatine"><i style="background:var(--constructive)"></i>Creatine</a><a href="https://www.selfdriven.health/supplements"><i style="background:var(--constructive)"></i>Supplements</a><a href="https://www.selfdriven.health/self-tests"><i style="background:var(--constructive)"></i>Self-tests</a><a href="https://www.selfdriven.health/#guides"><i style="background:var(--caring)"></i>All guides</a></nav>
+  <div class="sd-divider"></div>
+  <div class="sd-init">Companion to <a href="https://selfdriven.you" target="_blank" rel="noopener">selfdriven.you</a></div>
+  <div class="sd-init">An initiative of the <a href="https://selfdriven.foundation" target="_blank" rel="noopener">selfdriven Foundation</a></div>
+  <p class="sd-note"><b>Plain language, evidence-checked, and not medical advice.</b> If you have diabetes, take glucose-lowering medicines, are pregnant, or have a history of disordered eating, talk to your GP before changing how you eat. In an emergency, call 000.</p>
+</footer>
+
+<script>
+/* ================= 01 · the balance ================= */
+(function(){
+  var host = document.getElementById('balMeters'); if (!host) return;
+  var S = {
+    carb: {now:'53', k:'Six days, carbohydrate cut', h:'More fat burned',
+      p:'Insulin fell and the body burned more fat, as the low-carb theory predicts. Body fat came off at <b>53 g a day</b>.<a class="ref" href="#src-1">[1]</a>',
+      tip:'Fat coming in didn’t change, so the extra burning was the whole gap.'},
+    fat: {now:'89', k:'Six days, fat cut', h:'More fat lost',
+      p:'Insulin and fat burning didn’t change. But with far less fat coming in, the gap between fat eaten and fat burned was wider, and body fat came off at <b>89 g a day</b>.<a class="ref" href="#src-1">[1]</a>',
+      tip:'Burning more fat mattered less than the gap between fat in and fat out.'}
+  };
+  var M = [
+    {n:'Insulin', ic:'gauge', c:'var(--chill-bright)', v:{carb:38, fat:66}, w:{carb:'Lower', fat:'Unchanged'}},
+    {n:'Fat burned', ic:'flame', c:'var(--caring)', v:{carb:86, fat:60}, w:{carb:'Higher', fat:'Unchanged'}},
+    {n:'Fat eaten', ic:'utensils', c:'var(--curious)', v:{carb:70, fat:14}, w:{carb:'Unchanged', fat:'Much lower'}},
+    {n:'Body fat lost', ic:'activity', c:'var(--constructive)', v:{carb:53, fat:89}, w:{carb:'53 g a day', fat:'89 g a day'}}
+  ];
+  host.innerHTML = M.map(function(m,i){
+    return '<div class="mtr" style="--c:'+m.c+'"><svg aria-hidden="true"><use href="#ic-'+m.ic+'"/></svg><span class="nm">'+m.n+'</span><span class="bar" aria-hidden="true"><i id="bb'+i+'"></i></span><span class="wd" id="bw'+i+'"></span></div>';
+  }).join('');
+  var bC = document.getElementById('balCarb'), bF = document.getElementById('balFat');
+  function set(k){
+    var s = S[k];
+    bC.setAttribute('aria-pressed', String(k === 'carb')); bF.setAttribute('aria-pressed', String(k === 'fat'));
+    document.getElementById('balNow').textContent = s.now;
+    document.getElementById('balK').textContent = s.k;
+    document.getElementById('balH').textContent = s.h;
+    document.getElementById('balP').innerHTML = s.p;
+    document.getElementById('balTip').textContent = s.tip;
+    M.forEach(function(m,i){
+      document.getElementById('bb'+i).style.width = m.v[k] + '%';
+      document.getElementById('bw'+i).textContent = m.w[k];
+    });
+  }
+  bC.addEventListener('click', function(){ set('carb'); });
+  bF.addEventListener('click', function(){ set('fat'); });
+  set('carb');
+})();
+
+/* ================= shared banded scale (02 sugar, 07 waist) ================= */
+function sdScale(o){
+  var R = document.getElementById(o.id + 'R'); if (!R) return null;
+  var MIN = +R.min, MAX = +R.max, span = MAX - MIN;
+  var bandsEl = document.getElementById(o.id + 'Bands'), axis = document.getElementById(o.id + 'Axis');
+  var last = null;
+  function bands(){ return o.bands(); }
+  function bandOf(v){ var b = bands(); for (var i=0;i<b.length;i++){ if (v < b[i].to) return i; } return b.length-1; }
+  function build(){
+    var b = bands(), from = MIN, html = '';
+    b.forEach(function(x, i){
+      var to = Math.min(MAX, x.to);
+      var w = (to - from) / span * 100;
+      html += '<span class="'+x.cls+'" data-i="'+i+'" style="width:calc('+w.toFixed(3)+'% - '+(i < b.length-1 ? '3' : '0')+'px)">'+x.s+'</span>';
+      from = to;
+    });
+    bandsEl.innerHTML = html;
+    var t = o.ticks();
+    axis.innerHTML = '<span style="left:0">'+MIN+'</span>' + t.map(function(v){ return '<span style="left:'+((v-MIN)/span*100)+'%">'+v+'</span>'; }).join('') + '<span style="left:100%">'+MAX+'+</span>';
+  }
+  function render(force){
+    var v = +R.value, i = bandOf(v), x = bands()[i];
+    o.now(v, v >= MAX);
+    R.setAttribute('aria-valuetext', o.say(v) + ': ' + x.h.toLowerCase());
+    var key = o.ctx() + i;
+    if (!force && key === last) return;
+    last = key;
+    document.getElementById(o.id + 'K').textContent = x.k;
+    document.getElementById(o.id + 'H').textContent = x.h;
+    document.getElementById(o.id + 'P').innerHTML = x.p;
+    document.getElementById(o.id + 'Tip').textContent = x.tip;
+    document.getElementById(o.id + 'TipBox').className = 'tip' + (x.tc ? ' ' + x.tc : '');
+    Array.prototype.forEach.call(bandsEl.children, function(el, j){ el.classList.toggle('on', j === i); });
+  }
+  R.addEventListener('input', function(){ render(false); });
+  build(); render(true);
+  return {rebuild: function(){ build(); render(true); }, set: function(v){ R.value = v; render(false); }};
+}
+
+/* ================= 02 · sugar ================= */
+(function(){
+  var B = [
+    {to:6, cls:'', s:'Under 5%', k:'Under 6 teaspoons · under about 25 g', h:'Under 5% of energy',
+     p:'Inside the WHO’s lower, conditional target.<a class="ref" href="#src-5">[5]</a> The case for going this low comes mainly from tooth decay studies, not body weight.<a class="ref" href="#src-4">[4]</a>',
+     tip:'No need to chase zero. The sugar in whole fruit and plain milk isn’t counted.', tc:''},
+    {to:12, cls:'n', s:'Under 10%', k:'6 to under 12 teaspoons · about 25 to 50 g', h:'Under 10% of energy',
+     p:'Inside the WHO’s main limit, a strong recommendation based on body weight and tooth decay.<a class="ref" href="#src-4">[4]</a><a class="ref" href="#src-5">[5]</a>',
+     tip:'One can of sugar-sweetened soft drink can hold up to 40 g, which is most of this band.', tc:''},
+    {to:999, cls:'w', s:'Above the WHO limit', k:'12 teaspoons or more · about 50 g and up', h:'Above the WHO limit',
+     p:'More than 10% of energy. In the ABS’s 2011–12 national survey the average Australian was here, at <b>60 g a day, 14 teaspoons</b>, and 52% of people exceeded the limit.<a class="ref" href="#src-6">[6]</a>',
+     tip:'Drinks are the first place to look. They supplied 52% of Australians’ free sugars.', tc:'w'}
+  ];
+  var now = document.getElementById('sgNow'), g = document.getElementById('sgG');
+  var sc = sdScale({
+    id:'sg', bands:function(){ return B; }, ticks:function(){ return [6, 12]; }, ctx:function(){ return 's'; },
+    say:function(v){ return v + ' teaspoons'; },
+    now:function(v, top){ now.textContent = v + (top ? '+' : ''); g.textContent = 'tsp · about ' + (Math.round(v * 4.2 / 5) * 5) + ' g'; }
+  });
+  var avg = document.getElementById('sgAvg');
+  if (sc && avg) avg.addEventListener('click', function(){ sc.set(14); });
+})();
+
+/* ================= 07 · waist ================= */
+(function(){
+  var sex = 'm';
+  var CUT = {m:[94, 102], f:[80, 88]};
+  function B(){
+    var c = CUT[sex], who = sex === 'm' ? 'men' : 'women';
+    return [
+      {to:c[0], cls:'', s:'Lower', k:'Under '+c[0]+' cm', h:'Below the risk cut-off',
+       p:'Under the level where chronic disease risk is counted as increased for '+who+'.<a class="ref" href="#src-31">[31]</a>', tip:'A baseline worth writing down, with the date.', tc:''},
+      {to:c[1], cls:'w', s:'Raised', k:c[0]+' to under '+c[1]+' cm', h:'Increased risk',
+       p:'A waist of '+c[0]+' cm or more in '+who+' is associated with an increased risk of chronic conditions such as heart disease and type 2 diabetes.<a class="ref" href="#src-31">[31]</a>', tip:'Worth raising at your next GP visit, along with HbA1c and cholesterol.', tc:'w'},
+      {to:999, cls:'r', s:'High', k:c[1]+' cm or more', h:'Substantially increased risk',
+       p:'A waist of '+c[1]+' cm or more in '+who+' is associated with a substantially increased risk of chronic conditions.<a class="ref" href="#src-31">[31]</a>', tip:'Talk to your GP about a plan. Small, steady changes in waist still count.', tc:'r'}
+    ];
+  }
+  var now = document.getElementById('wsNow');
+  var sc = sdScale({
+    id:'ws', bands:B, ticks:function(){ return CUT[sex]; }, ctx:function(){ return sex; },
+    say:function(v){ return v + ' centimetres'; },
+    now:function(v, top){ now.textContent = v + (top ? '+' : ''); }
+  });
+  if (!sc) return;
+  var bM = document.getElementById('wsM'), bF = document.getElementById('wsF');
+  var card = document.getElementById('ws');
+  function paint(){ var c = CUT[sex]; card.style.setProperty('--a', ((c[0]-60)/60*100).toFixed(1)+'%'); card.style.setProperty('--b', ((c[1]-60)/60*100).toFixed(1)+'%'); }
+  function set(s){ sex = s; bM.setAttribute('aria-pressed', String(s === 'm')); bF.setAttribute('aria-pressed', String(s === 'f')); paint(); sc.rebuild(); }
+  paint();
+  bM.addEventListener('click', function(){ set('m'); });
+  bF.addEventListener('click', function(){ set('f'); });
+})();
+
+/* ================= 06 · evidence ================= */
+(function(){
+  var fx = document.getElementById('fx');
+  if (fx){
+    var F = [
+      {n:'Walking program', m:'weight', v:1.27, r:14},
+      {n:'L-carnitine', m:'weight', v:1.21, r:24},
+      {n:'Higher-protein diet', m:'fat mass', v:0.87, r:26},
+      {n:'Cutting free sugars', m:'weight', v:0.80, r:3},
+      {n:'Resistance training', m:'fat mass', v:0.55, r:22},
+      {n:'Creatine with training, 50+', m:'fat mass', v:0.5, r:19, ns:1, t:'~0.5'},
+      {n:'Creatine with training, under 50', m:'fat mass', v:0.18, r:20, ns:1}
+    ];
+    fx.innerHTML = F.map(function(f){
+      return '<div class="fx-row'+(f.ns?' ns':'')+'"><span class="fx-n">'+f.n+' <em>'+f.m+'</em></span><span class="fx-bar"><i style="width:'+(f.v/1.5*100).toFixed(1)+'%"></i></span><span class="fx-v">'+(f.t || f.v.toFixed(2))+' kg<a class="ref" href="#src-'+f.r+'">['+f.r+']</a></span></div>';
+    }).join('');
+  }
+  var host = document.getElementById('ladder'); if (!host) return;
+  var G = {
+    est:{l:'Established', c:'c-constructive', col:'var(--constructive)'},
+    sup:{l:'Supported', c:'c-constructive', col:'#00b37d'},
+    some:{l:'Some evidence', c:'c-chill', col:'var(--chill-bright)'},
+    no:{l:'Not shown', c:'c-caring', col:'var(--caring)'},
+    risk:{l:'Risk', c:'c-curious', col:'var(--curious)'}
+  };
+  var ORDER = ['est','sup','some','no','risk'];
+  var A = [
+    {id:'sugar', l:'Sugar', ic:'cup'},
+    {id:'keto', l:'Ketosis', ic:'droplet'},
+    {id:'walk', l:'Walking', ic:'footprints'},
+    {id:'train', l:'Creatine & training', ic:'dumbbell'},
+    {id:'supp', l:'Supplements', ic:'pill'}
+  ];
+  var IN = {
+    phys:['ic-activity','Human physiology'], free:['ic-users','Adults eating freely'], who:['ic-list','WHO evidence review'],
+    aus:['ic-users','Australian national survey'], ob:['ic-users','Adults with obesity'], ow:['ic-users','Adults with overweight'],
+    t2d:['ic-droplet','Adults with type 2 diabetes'], pool:['ic-users','Pooled studies'], sed:['ic-users','Sedentary adults with overweight'],
+    years:['ic-clock','Adults followed over years'], healthy:['ic-users','Healthy adults'], older:['ic-users','Older adults lifting weights'],
+    both:['ic-users','Adults under and over 50'], take:['ic-users','Adults taking creatine'], cr:['ic-utensils','Adults on calorie-restricted diets'],
+    mix:['ic-users','Mixed groups'], reg:['ic-shield','Regulator and poisons reports']
+  };
+  var D = [
+    {a:'sugar', g:'sup', in:'free', hl:1, t:'Cutting free sugars lowers body weight', n:'Adults eating freely ended up <b>0.80 kg</b> lighter when they cut sugars, and 0.75 kg heavier when they added them.<a class="ref" href="#src-3">[3]</a>'},
+    {a:'sugar', g:'no', in:'free', t:'Sugar is uniquely fattening, calorie for calorie', n:'Swapping sugars for the same calories of other carbohydrate made no difference to weight. The effect runs through how much people eat.<a class="ref" href="#src-3">[3]</a>'},
+    {a:'sugar', g:'est', in:'aus', t:'Drinks are the largest source of free sugars', n:'Drinks supplied <b>52%</b> of Australians’ free sugars: soft, sports and energy drinks 19%, juices and fruit drinks 13%.<a class="ref" href="#src-6">[6]</a>'},
+    {a:'sugar', g:'no', in:'who', t:'Sweeteners help with weight control', n:'The WHO’s review found no long-term benefit for body fat in adults or children, and it advises against using them for weight control.<a class="ref" href="#src-7">[7]</a>'},
+    {a:'keto', g:'est', in:'phys', t:'Low-carb eating raises fat burning', n:'With carbohydrate at 20 to 50 g a day the body runs mostly on fat and the liver makes ketones.<a class="ref" href="#src-9">[9]</a> In the 2015 ward study, cutting carbs raised fat burning within days.<a class="ref" href="#src-1">[1]</a>'},
+    {a:'keto', g:'no', in:'ow', hl:1, t:'More fat loss at the same calories', n:'With calories and protein held constant in a metabolic ward, body-fat loss in <b>17 men</b> slowed, not sped up, after they switched to a ketogenic diet.<a class="ref" href="#src-10">[10]</a>'},
+    {a:'keto', g:'no', in:'ob', t:'Lower insulin means more fat lost', n:'Cutting carbs lowered insulin and raised fat burning, yet cutting the same calories from fat removed more body fat: <b>89 g against 53 g a day</b> over six days.<a class="ref" href="#src-1">[1]</a>'},
+    {a:'keto', g:'some', in:'pool', t:'Less hunger', n:'Across pooled studies, people in ketosis felt slightly less hungry and had less desire to eat, even while losing weight.<a class="ref" href="#src-11">[11]</a>'},
+    {a:'keto', g:'sup', in:'t2d', t:'Faster early weight loss', n:'Quicker early loss than higher-carbohydrate diets in people with type 2 diabetes.<a class="ref" href="#src-9">[9]</a>'},
+    {a:'keto', g:'risk', in:'t2d', t:'Higher LDL cholesterol', n:'Up about <b>0.16 mmol/L</b> on average at 12 months, rated high-quality evidence.<a class="ref" href="#src-12">[12]</a>'},
+    {a:'walk', g:'sup', in:'sed', hl:1, t:'A walking program lowers weight a little', n:'<b>1.27 kg</b> lost across 9 studies with no diet change, over a median 16 weeks. Longer programs lost more.<a class="ref" href="#src-14">[14]</a>'},
+    {a:'walk', g:'est', in:'phys', t:'Fat burning peaks at moderate effort', n:'Fat burning rises from low to moderate intensity and falls at high intensity.<a class="ref" href="#src-15">[15]</a> This is the fuel mix during exercise, not a measure of fat lost.'},
+    {a:'walk', g:'some', in:'t2d', t:'Walks after meals blunt blood-sugar rises', n:'In 41 adults, three 10-minute walks after meals beat one 30-minute walk by <b>12%</b> on post-meal blood sugar.<a class="ref" href="#src-16">[16]</a>'},
+    {a:'walk', g:'sup', in:'years', t:'About 7,000 steps a day goes with longer life', n:'Death from any cause was <b>47%</b> less likely than at 2,000 steps, across 14 studies. Observational, so healthier people walking more may explain part of it.<a class="ref" href="#src-13">[13]</a>'},
+    {a:'train', g:'sup', in:'healthy', hl:1, t:'Resistance training trims fat on its own', n:'Across 54 trials against no exercise, body-fat percentage fell <b>1.46 points</b> and fat mass 0.55 kg.<a class="ref" href="#src-22">[22]</a>'},
+    {a:'train', g:'sup', in:'older', t:'Creatine with training adds lean tissue', n:'<b>1.37 kg</b> more lean tissue than training with placebo, across 22 trials.<a class="ref" href="#src-18">[18]</a>'},
+    {a:'train', g:'some', in:'both', t:'Creatine with training lowers body-fat percentage', n:'By 0.55 points in adults 50 and over,<a class="ref" href="#src-19">[19]</a> and 1.19 points in adults under 50.<a class="ref" href="#src-20">[20]</a> Both against training with placebo.'},
+    {a:'train', g:'no', in:'both', t:'Creatine burns fat', n:'Fat mass was about 0.5 kg lower in the older group and 0.18 kg lower in the younger group. Neither difference was statistically significant.<a class="ref" href="#src-19">[19]</a><a class="ref" href="#src-20">[20]</a>'},
+    {a:'train', g:'est', in:'take', t:'Creatine raises scale weight at first', n:'A kilogram or two early on, mostly water.<a class="ref" href="#src-21">[21]</a>'},
+    {a:'supp', g:'some', in:'cr', t:'Higher-protein diets lose more fat', n:'At the same calories, <b>0.87 kg</b> more fat mass lost than on standard-protein diets, with more lean tissue kept.<a class="ref" href="#src-26">[26]</a>'},
+    {a:'supp', g:'some', in:'mix', t:'L-carnitine', n:'Across 37 trials, 1.21 kg more weight and 2.08 kg more fat mass lost, but no significant change in waist or body-fat percentage.<a class="ref" href="#src-24">[24]</a>'},
+    {a:'supp', g:'some', in:'mix', t:'Caffeine', n:'Thirteen pooled trials suggested it might reduce weight, BMI and body fat. Results varied widely between studies.<a class="ref" href="#src-25">[25]</a>'},
+    {a:'supp', g:'no', in:'ow', t:'Green tea extract', n:'A Cochrane review found a very small, non-significant loss in the trials run outside Japan, and no benefit for keeping weight off.<a class="ref" href="#src-23">[23]</a>'},
+    {a:'supp', g:'risk', in:'reg', t:'Green tea extract and the liver', n:'Rare, unpredictable liver injury with concentrated extracts. Twenty reports to the TGA.<a class="ref" href="#src-30">[30]</a>'},
+    {a:'supp', g:'risk', in:'reg', t:'Garcinia cambogia (HCA) and the liver', n:'Rare liver injury, with five reported cases ending in liver transplant, one of them Australian.<a class="ref" href="#src-29">[29]</a>'},
+    {a:'supp', g:'risk', in:'reg', hl:1, t:'DNP “shredders”', n:'Deaths in Australia, including two after it was up-scheduled in 2017.<a class="ref" href="#src-28">[28]</a> No antidote.<a class="ref" href="#src-27">[27]</a>'}
+  ];
+
+  var cnt = {}; ORDER.forEach(function(g){ cnt[g] = 0; }); D.forEach(function(d){ cnt[d.g]++; });
+  document.getElementById('tallyBar').innerHTML = ORDER.filter(function(g){ return cnt[g]; }).map(function(g){ return '<i style="flex-grow:'+cnt[g]+';background:'+G[g].col+'" title="'+G[g].l+': '+cnt[g]+'"></i>'; }).join('');
+  document.getElementById('tallyKey').innerHTML = ORDER.filter(function(g){ return cnt[g]; }).map(function(g){ return '<span><i style="background:'+G[g].col+'"></i>'+G[g].l+' <b>'+cnt[g]+'</b></span>'; }).join('');
+
+  var f = document.getElementById('filters'), cur = 'all';
+  var btns = [{id:'all', l:'All', ic:'list'}].concat(A);
+  f.innerHTML = btns.map(function(b){
+    var n = b.id === 'all' ? D.length : D.filter(function(d){ return d.a === b.id; }).length;
+    return '<button type="button" data-a="'+b.id+'" aria-pressed="'+(b.id==='all')+'"><svg aria-hidden="true"><use href="#ic-'+b.ic+'"/></svg>'+b.l+' <span>'+n+'</span></button>';
+  }).join('');
+  function row(d){
+    var g = G[d.g], tin = IN[d.in];
+    return '<div class="rung'+(d.g==='no'?' no':'')+(d.g==='risk'?' risk':'')+'"><div class="g"><span class="chip '+g.c+'">'+g.l+'</span></div><div><div class="cl">'+d.t+'</div><span class="in'+(d.hl?' hl':'')+'"><svg aria-hidden="true"><use href="#'+tin[0]+'"/></svg>'+tin[1]+'</span></div><div class="ev">'+d.n+'</div></div>';
+  }
+  function draw(){
+    var html = '';
+    A.forEach(function(a){
+      if (cur !== 'all' && cur !== a.id) return;
+      var items = D.filter(function(d){ return d.a === a.id; });
+      if (cur === 'all') html += '<div class="grp"><svg aria-hidden="true"><use href="#ic-'+a.ic+'"/></svg>'+a.l+'</div>';
+      html += items.map(row).join('');
+    });
+    host.innerHTML = html;
+  }
+  f.addEventListener('click', function(e){
+    var b = e.target.closest('button'); if (!b) return;
+    cur = b.dataset.a;
+    Array.prototype.forEach.call(f.querySelectorAll('button'), function(x){ x.setAttribute('aria-pressed', String(x === b)); });
+    draw();
+  });
+  draw();
+})();
+
+/* ================= 09 · questions for your GP ================= */
+(function(){
+  var host = document.getElementById('qs'); if (!host) return;
+  var KEY = 'sdh-fat-burn-v1';
+  var Q = [
+    'Is losing body fat a sensible goal for me, and what would count as enough?',
+    'Do any of my medicines need changing before I cut sugar or carbs, especially insulin, a sulfonylurea or an SGLT2 inhibitor?',
+    'Can I have my waist, HbA1c, cholesterol and triglycerides checked now, and again in about three months?',
+    'Is creatine reasonable given my kidneys, and how should my kidney test be read if I take it?',
+    'Is anything I already take, including supplements, a concern for my liver?',
+    'Is there any reason I should build up walking or strength training gradually?',
+    'Would a referral to an Accredited Practising Dietitian or an exercise physiologist help?'
+  ];
+  var sel = Q.map(function(){ return false; });
+  try { var v = JSON.parse(localStorage.getItem(KEY) || 'null'); if (v && Array.isArray(v.q)) sel = Q.map(function(_, i){ return !!v.q[i]; }); } catch(e){}
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify({q: sel})); } catch(e){} }
+  host.innerHTML = Q.map(function(q, i){
+    return '<button type="button" class="q" role="checkbox" aria-checked="false" data-i="'+i+'"><span class="bx" aria-hidden="true"><svg><use href="#ic-check"/></svg></span><span>'+q+'</span></button>';
+  }).join('');
+  var cnt = document.getElementById('qCnt'), msg = document.getElementById('qMsg'), all = document.getElementById('allQ');
+  function render(){
+    var n = 0;
+    Array.prototype.forEach.call(host.children, function(b, i){ b.setAttribute('aria-checked', String(sel[i])); if (sel[i]) n++; });
+    cnt.textContent = n + ' selected';
+    all.querySelector('span').textContent = n === Q.length ? 'Clear all' : 'Select all';
+  }
+  host.addEventListener('click', function(e){ var b = e.target.closest('.q'); if (!b) return; var i = +b.dataset.i; sel[i] = !sel[i]; msg.textContent = ''; save(); render(); });
+  all.addEventListener('click', function(){ var on = sel.some(function(x){ return !x; }); sel = sel.map(function(){ return on; }); msg.textContent = ''; save(); render(); });
+  document.getElementById('copyQ').addEventListener('click', function(){
+    var pick = Q.filter(function(_, i){ return sel[i]; });
+    if (!pick.length) pick = Q.slice();
+    var L = ['Questions for my GP: losing body fat', ''];
+    pick.forEach(function(q, i){ L.push((i+1) + '. ' + q); });
+    L.push('', 'From selfdriven.health/fat-burn');
+    var s = L.join('\n');
+    var ok = function(){ msg.textContent = 'Copied.'; };
+    var fallback = function(){
+      var ta = document.getElementById('copyFallback');
+      if (!ta){ ta = document.createElement('textarea'); ta.id = 'copyFallback'; ta.className = 'copy-fallback'; ta.setAttribute('aria-label','Your questions to copy'); msg.parentNode.parentNode.insertBefore(ta, msg.parentNode.nextSibling); }
+      ta.value = s; ta.focus(); ta.select();
+      msg.textContent = 'Selected below. Copy it with your keyboard or long-press.';
+    };
+    try { navigator.clipboard.writeText(s).then(ok, fallback); } catch(e){ fallback(); }
+  });
+  render();
+})();
+</script>
+
+<script>
+/* selfdriven.health chrome: logo dot wave */
+(function(){
+  var dotsList = document.querySelectorAll('.sd-nav .markdots, .sd-foot .markdots');
+  Array.prototype.forEach.call(dotsList, function(dots){
+    function wave(){ dots.classList.remove('wave'); void dots.offsetWidth; dots.classList.add('wave'); }
+    if (dots.closest('.sd-nav')) { if (document.readyState === 'complete') wave(); else window.addEventListener('load', wave); }
+    (dots.parentNode || dots).addEventListener('mouseenter', wave);
+  });
+})();
+</script>
+
+</body>
+</html>
