@@ -1,0 +1,1318 @@
+---
+layout: null
+title: "Tick-borne diseases - selfdriven Health"
+permalink: /tick-borne-diseases
+---
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tick-borne diseases - selfdriven Health</title>
+<meta name="description" content="Tick bites in Australia: the safe way to remove a tick, the spotted fevers, allergies and paralysis Australian ticks can cause, the facts on Lyme disease at home and overseas, and when to get help.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090f'/%3E%3Ccircle cx='14' cy='32' r='6' fill='%23f5c842'/%3E%3Ccircle cx='27' cy='32' r='6' fill='%23ff5f7e'/%3E%3Ccircle cx='40' cy='32' r='6' fill='%2300e5a0'/%3E%3Ccircle cx='53' cy='32' r='6' fill='%237b6cff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="selfdriven.health">
+<meta property="og:title" content="What a tick bite can leave behind">
+<meta property="og:description" content="Freeze it, don't squeeze it. What Australian ticks cause, the facts on Lyme disease, and when to get help.">
+<meta property="og:url" content="https://www.selfdriven.health/tick-borne-diseases">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* selfdriven.health 4Cs system, dark by design (single look, shared with every guide).
+   Layout: tick guide with four threads. Mint (Constructive) carries what to do: removal and prevention.
+   Violet (Chill) carries infection, at home and overseas. Rose (Caring) carries allergy and red flags.
+   Amber (Curious) marks the toxin and what is contested or worth checking. */
+:root{
+  color-scheme:dark;
+  --bg:#09090f;--surface:#111118;--surface2:#18181f;
+  --border:rgba(255,255,255,.08);--border2:rgba(255,255,255,.14);
+  --text:#f0eeff;--muted:#8f8bad;--muted2:#3d3a55;
+  --soft:rgba(240,238,255,.8);
+  --curious:#f5c842;--caring:#ff5f7e;--constructive:#00e5a0;--chill:#7b6cff;--chill-bright:#9b8fff;
+  --curious-dim:rgba(245,200,66,.13);--caring-dim:rgba(255,95,126,.13);--constructive-dim:rgba(0,229,160,.13);--chill-dim:rgba(123,108,255,.13);
+  --curious-line:rgba(245,200,66,.3);--caring-line:rgba(255,95,126,.3);--constructive-line:rgba(0,229,160,.3);--chill-line:rgba(123,108,255,.34);
+  --neutral-dim:rgba(240,238,255,.07);
+  --ink:#09090f;
+  --pill:999px;
+  --sd-accent:var(--chill-bright);
+  --display:'Bricolage Grotesque',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --sans:'DM Sans',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:1100px;margin:0 auto;padding-inline:24px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--chill-bright);outline-offset:2px}
+a{color:inherit}
+
+/* the two threads */
+.t-inf{--c:var(--chill-bright);--c-dim:var(--chill-dim);--c-line:var(--chill-line)}
+.t-act{--c:var(--constructive);--c-dim:var(--constructive-dim);--c-line:var(--constructive-line)}
+.t-chk{--c:var(--curious);--c-dim:var(--curious-dim);--c-line:var(--curious-line)}
+.t-red{--c:var(--caring);--c-dim:var(--caring-dim);--c-line:var(--caring-line)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding-block:136px 76px}
+.gblob{position:absolute;border-radius:50%;filter:blur(95px);opacity:.16;z-index:0}
+.gb1{width:540px;height:540px;background:var(--chill);top:-180px;left:-170px;animation:gb 19s ease-in-out infinite}
+.gb2{width:440px;height:440px;background:var(--constructive);top:60px;right:-150px;animation:gb 23s ease-in-out infinite reverse}
+.gb3{width:300px;height:300px;background:var(--curious);bottom:-110px;left:38%;animation:gb 21s ease-in-out infinite 4s}
+@keyframes gb{0%,100%{transform:translate(0,0) scale(1)}40%{transform:translate(34px,-26px) scale(1.08)}70%{transform:translate(-22px,30px) scale(.93)}}
+.hero::after{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 88% 74% at 50% 50%,rgba(9,9,15,.86),rgba(9,9,15,.55) 46%,rgba(9,9,15,.18) 78%,transparent)}
+.hero .wrap{position:relative;z-index:2}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:56px;align-items:center}
+.hero-copy{min-width:0}
+.hero-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(9,9,15,.55);border:1px solid rgba(255,255,255,.22);border-radius:var(--pill);padding:8px 18px;font-size:12px;font-weight:500;color:rgba(240,238,255,.7);letter-spacing:.08em;text-transform:uppercase;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.hero-pill .dot{width:7px;height:7px;border-radius:50%;background:var(--chill-bright);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+.hero h1{text-wrap:balance;font-family:var(--display);font-weight:800;font-size:clamp(40px,6.2vw,74px);line-height:.98;letter-spacing:-.045em;margin:24px 0 20px}
+.grad{background:linear-gradient(90deg,var(--chill-bright),var(--constructive));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{max-width:560px;font-size:clamp(17px,2vw,19.5px);line-height:1.55;color:rgba(240,238,255,.9)}
+.byline{margin-top:18px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--muted)}
+.byline b{color:var(--soft);font-weight:500}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+
+/* hero card: three ways the two connect */
+.ways{background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--border2);border-radius:22px;padding:22px 24px 10px;box-shadow:0 30px 70px rgba(0,0,0,.55);min-width:0}
+.ways-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-bottom:12px}
+.ways-title{font-family:var(--display);font-weight:800;font-size:21px;letter-spacing:-.035em}
+.ways-count{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.way-row{display:grid;grid-template-columns:58px minmax(0,1fr);gap:2px 16px;padding:16px 0;border-top:1px solid var(--border)}
+.way-row .glyph{grid-row:span 3;width:58px;height:36px;margin-top:2px}
+.way-row h3{font-size:18px}
+.way-row p{font-size:14.5px;color:var(--soft);line-height:1.5}
+.way-row .chip{justify-self:start;margin-top:8px}
+.glyph .g-r{fill:var(--chill-dim);stroke:var(--chill-bright);stroke-width:1.5}
+.glyph .g-r-ghost{fill:none;stroke:var(--chill-bright);stroke-width:1.5;stroke-dasharray:3 3;opacity:.8}
+.glyph .g-n{fill:var(--constructive-dim);stroke:var(--constructive);stroke-width:1.5}
+.glyph .g-a{fill:none;stroke:var(--curious);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* pills + chips + buttons */
+.mode-pill{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:var(--pill);font-family:var(--display);font-size:14px;font-weight:600;text-decoration:none;border:1.5px solid transparent;transition:transform .2s,box-shadow .2s}
+.mode-pill:hover{transform:translateY(-4px) rotate(-1.5deg);box-shadow:0 14px 36px rgba(0,0,0,.5)}
+.mode-pill svg{width:16px;height:16px}
+.mp-c{background:var(--curious-dim);color:var(--curious);border-color:var(--curious-line)}
+.mp-k{background:var(--caring-dim);color:var(--caring);border-color:var(--caring-line)}
+.mp-b{background:var(--constructive-dim);color:var(--constructive);border-color:var(--constructive-line)}
+.mp-l{background:var(--chill-dim);color:var(--chill-bright);border-color:var(--chill-line)}
+.mp-solid{background:var(--chill-bright);color:var(--ink);border-color:var(--chill-bright)}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:2px 10px;border-radius:var(--pill);font-family:var(--display);font-size:12.5px;font-weight:600;border:1px solid transparent;line-height:1.5;white-space:nowrap}
+.c-curious{background:var(--curious-dim);color:var(--curious);border-color:var(--curious-line)}
+.c-caring{background:var(--caring-dim);color:var(--caring);border-color:var(--caring-line)}
+.c-constructive{background:var(--constructive-dim);color:var(--constructive);border-color:var(--constructive-line)}
+.c-chill{background:var(--chill-dim);color:var(--chill-bright);border-color:var(--chill-line)}
+.c-neutral{background:var(--neutral-dim);color:var(--soft);border-color:var(--border2)}
+.btn{display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border-radius:var(--pill);border:1px solid var(--border2);background:var(--surface2);color:var(--text);font-family:var(--sans);font-size:13.5px;font-weight:600;transition:border-color .2s,transform .2s;white-space:nowrap;text-decoration:none}
+.btn:hover{border-color:rgba(255,255,255,.3);transform:translateY(-1px)}
+.btn svg{width:15px;height:15px}
+.btn.go{background:var(--chill-bright);border-color:var(--chill-bright);color:var(--ink)}
+.btn.warn{border-color:var(--caring-line);color:var(--caring)}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+
+/* sections */
+section.block{padding-block:84px 0}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.eyebrow b{font-weight:500;color:var(--chill-bright)}
+.eyebrow.e-nrv b{color:var(--constructive)}
+.eyebrow.e-chk b{color:var(--curious)}
+.eyebrow.e-red b{color:var(--caring)}
+h2{text-wrap:balance;font-family:var(--display);font-weight:800;font-size:clamp(31px,4.8vw,52px);line-height:1.02;letter-spacing:-.04em;margin:10px 0 14px;max-width:880px}
+.lede{max-width:700px;font-size:17px;color:var(--soft)}
+h3{font-family:var(--display);font-weight:700;letter-spacing:-.03em;line-height:1.15;text-wrap:balance}
+.note{margin-top:16px;font-size:14px;color:var(--muted);max-width:760px}
+.note b{color:var(--text);font-weight:600}
+.note a,.tstep p a{color:var(--text);text-underline-offset:3px;text-decoration-color:var(--border2)}
+.ref{font-family:var(--mono);font-size:.72em;font-weight:500;color:var(--muted);text-decoration:none;vertical-align:.32em;margin-left:1px;white-space:nowrap}
+.ref:hover{color:var(--chill-bright)}
+
+.qlist{display:grid;gap:8px;margin-top:14px}
+.q{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:12px 14px;border-radius:14px;border:1px solid var(--border);background:var(--surface2);font-size:15px;line-height:1.45;color:var(--soft);transition:border-color .2s,background .2s,color .2s}
+.q:hover{border-color:var(--border2);color:var(--text)}
+.q .box{width:22px;height:22px;border-radius:7px;border:1.5px solid var(--border2);flex:none;display:grid;place-items:center;margin-top:-1px;transition:background .2s,border-color .2s}
+.q .box svg{width:14px;height:14px;color:var(--ink);opacity:0}
+.q[aria-pressed="true"]{border-color:var(--c-line);background:var(--c-dim);color:var(--text)}
+.q[aria-pressed="true"] .box{background:var(--c);border-color:var(--c)}
+.q[aria-pressed="true"] .box svg{opacity:1}
+
+.knee{display:flex;align-items:flex-start;gap:12px;margin-top:14px;padding:14px 18px;border-radius:16px;border:1px dashed var(--border2);font-size:14px;color:var(--soft);max-width:860px}
+.knee svg{width:18px;height:18px;flex:none;color:var(--chill-bright);margin-top:2px}
+
+/* evidence ladder */
+.ladder{display:grid;gap:8px;margin-top:30px}
+.lrow{display:grid;grid-template-columns:118px minmax(0,1fr);gap:6px 18px;align-items:start;padding:16px 20px;border-radius:18px;border:1px solid var(--border);background:var(--surface)}
+.lrow .chip{justify-self:start;margin-top:2px}
+.lrow h3{font-size:17.5px}
+.lrow p{grid-column:2;font-size:14px;color:var(--muted);line-height:1.5}
+.grade-solid{--c:var(--constructive)}
+.grade-mod{--c:var(--chill-bright)}
+.grade-early{--c:var(--curious)}
+.grade-no{--c:var(--caring)}
+.lrow{border-left:3px solid var(--c)}
+
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.fld{display:flex;flex-direction:column;gap:6px;min-width:0}
+.fld.full{grid-column:1/-1}
+.fld>label,.fld>.fl{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.fld input[type="date"],.fld select,.fld input[type="text"],.fld textarea{width:100%;min-width:0;padding:10px 12px;border-radius:12px;border:1px solid var(--border2);background:var(--surface2);color:var(--text);font-size:14.5px;color-scheme:dark}
+.fld textarea{resize:vertical;min-height:120px;font-family:var(--mono);font-size:12.5px;line-height:1.55}
+.fld select:focus,.fld input:focus,.fld textarea:focus{outline:2px solid var(--chill-bright);outline-offset:1px}
+.feels{display:flex;flex-wrap:wrap;gap:6px}
+.feel{padding:6px 12px;border-radius:var(--pill);border:1px solid var(--border2);background:var(--surface2);font-size:13.5px;color:var(--soft);transition:background .2s,border-color .2s,color .2s}
+.feel[aria-pressed="true"]{background:var(--chill-dim);border-color:var(--chill-line);color:var(--text)}
+.factions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}
+.fmsg{font-size:13px;color:var(--muted)}
+.fmsg.err{color:var(--caring)}
+
+/* children + red flags */
+.kids{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:14px;margin-top:30px;align-items:start}
+.kcard{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:24px;min-width:0}
+.kcard ul{list-style:none;display:grid;gap:12px}
+.kcard li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:10px;font-size:15px;color:var(--soft);line-height:1.5}
+.kcard li::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--chill-bright);margin-top:9px}
+.kcard li b{color:var(--text);font-weight:600}
+.flags{border-radius:22px;border:1px solid var(--caring-line);background:linear-gradient(180deg,var(--caring-dim),transparent 70%);padding:24px;min-width:0}
+.flags h3{font-size:21px;display:flex;align-items:center;gap:10px}
+.flags h3 svg{width:20px;height:20px;color:var(--caring)}
+.ftier{margin-top:16px}
+.ftier .tl{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--caring)}
+.ftier .tl.soft{color:var(--curious)}
+.ftier ul{list-style:none;display:grid;gap:6px;margin-top:8px}
+.ftier li{font-size:14.5px;color:var(--soft);padding-left:16px;position:relative;line-height:1.45}
+.ftier li::before{content:'';position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:2px;background:var(--caring)}
+.ftier .tl.soft+ul li::before{background:var(--curious)}
+.flags .fs{margin-top:14px;font-size:12.5px;color:var(--muted)}
+
+/* questions */
+.ask{margin-top:30px;background:var(--surface);border:1px solid var(--border2);border-radius:24px;padding:26px 28px}
+.ask ol{list-style:none;counter-reset:q;display:grid;gap:0}
+.ask li{counter-increment:q;display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;padding:13px 0;border-top:1px solid var(--border);font-size:16px;color:var(--text);line-height:1.45}
+.ask li:first-child{border-top:0}
+.ask li::before{content:counter(q);font-family:var(--mono);font-size:12px;color:var(--chill-bright);width:28px;height:28px;border-radius:50%;border:1px solid var(--chill-line);display:grid;place-items:center;margin-top:-2px}
+.ask li span{display:block;font-size:13.5px;color:var(--muted);margin-top:2px}
+.ask-foot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:18px;padding-top:16px;border-top:1px solid var(--border)}
+.ask textarea{width:100%;margin-top:12px;min-height:150px;padding:12px;border-radius:12px;border:1px solid var(--border2);background:var(--surface2);color:var(--text);font-family:var(--mono);font-size:12.5px;color-scheme:dark}
+
+/* sources */
+.sources{margin-top:36px;border-top:1px solid var(--border);padding-top:18px}
+.sources summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:-.02em}
+.sources summary::-webkit-details-marker{display:none}
+.sources summary svg{width:16px;height:16px;transition:transform .2s;color:var(--muted)}
+.sources[open] summary svg{transform:rotate(90deg)}
+.sources summary span{font-family:var(--mono);font-size:11.5px;font-weight:500;color:var(--muted);border:1px solid var(--border2);border-radius:var(--pill);padding:1px 9px}
+.sources ol{margin:16px 0 0;padding-left:26px;display:grid;gap:8px;font-size:13.5px;color:var(--muted);max-width:900px}
+.sources li{padding-left:4px;scroll-margin-top:90px}
+.sources li:target{color:var(--soft)}
+.sources a{color:var(--soft);text-decoration-color:var(--border2);text-underline-offset:3px;overflow-wrap:anywhere}
+.sources a:hover{color:var(--chill-bright)}
+
+/* closing */
+.closing{padding-block:96px 12px;text-align:center;overflow:hidden}
+.closing h2{margin:10px auto 14px}
+.closing .lede{margin:0 auto}
+.jump-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:30px}
+.companion-row{margin-top:26px;max-width:100%}
+.companion{font-size:14.5px;line-height:1.7;color:var(--soft);text-decoration:underline;text-decoration-color:var(--border2);text-underline-offset:5px;text-decoration-thickness:1px}
+.companion:hover{color:var(--text);text-decoration-color:var(--soft)}
+.companion .nw{white-space:nowrap}
+.companion svg{display:inline-block;width:15px;height:15px;vertical-align:-2px;margin-left:6px}
+
+@media (prefers-reduced-motion:reduce){
+  .gblob,.hero-pill .dot,.mk-ring.on{animation:none}
+  html{scroll-behavior:auto}
+}
+
+/* ---------- selfdriven.health chrome: nav, cursor, footer (shared by every guide) ---------- */
+.sd-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:100;background:rgba(9,9,15,.74);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--border)}
+.sd-nav.sd-fixed{position:fixed;top:0;left:0;right:0;padding-top:env(safe-area-inset-top,0px)}
+.sd-nav-in{max-width:1100px;margin:0 auto;padding-inline:24px;min-height:63px;display:flex;align-items:center;gap:14px}
+.sd-logo{font-family:var(--display);font-size:19px;font-weight:800;letter-spacing:-.04em;color:var(--text);text-decoration:none;display:inline-flex;align-items:center;gap:10px;white-space:nowrap}
+.sd-logo em{font-style:normal;color:var(--caring)}
+.sd-nav .markdots,.sd-foot .markdots{display:inline-flex;gap:3px;flex-shrink:0}
+.sd-nav .markdots i,.sd-foot .markdots i{width:7px;height:7px;border-radius:50%;display:block}
+.sd-nav .markdots i:nth-child(1),.sd-foot .markdots i:nth-child(1){background:var(--curious)}
+.sd-nav .markdots i:nth-child(2),.sd-foot .markdots i:nth-child(2){background:var(--caring)}
+.sd-nav .markdots i:nth-child(3),.sd-foot .markdots i:nth-child(3){background:var(--constructive)}
+.sd-nav .markdots i:nth-child(4),.sd-foot .markdots i:nth-child(4){background:var(--chill)}
+@keyframes sdWave{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-5px)}}
+.markdots.wave i{animation:sdWave .7s ease}
+.markdots.wave i:nth-child(2){animation-delay:.12s}.markdots.wave i:nth-child(3){animation-delay:.24s}.markdots.wave i:nth-child(4){animation-delay:.36s}
+.sd-crumb{font-family:var(--display);font-size:14.5px;font-weight:600;letter-spacing:-.01em;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.sd-sp{flex:1}
+.sd-links{display:flex;gap:22px}
+.sd-links a{font-family:var(--sans);font-size:13.5px;font-weight:500;color:var(--muted);text-decoration:none;white-space:nowrap;transition:color .2s}
+.sd-links a:hover{color:var(--text)}
+.sd-cta{display:inline-flex;align-items:center;gap:8px;border:0;background:var(--sd-accent);color:var(--ink);font-family:var(--display);font-size:13.5px;font-weight:700;line-height:1.2;padding:10px 18px;border-radius:999px;text-decoration:none;white-space:nowrap;transition:transform .2s,box-shadow .2s}
+.sd-cta:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.45)}
+@media (max-width:1040px){.sd-links{display:none}}
+@media (max-width:560px){.sd-crumb{display:none}.sd-cta{padding:9px 14px;font-size:13px}}
+@media (max-width:640px){.sd-nav-in{padding-inline:16px}}
+@media (max-width:420px){.sd-nav-in{gap:10px}.sd-nav .sd-logo{font-size:17px;gap:8px}}
+body>main,.sd-foot{position:relative;z-index:1}
+
+#cur{display:none}
+@media (hover:hover) and (pointer:fine){
+  body,a,button,label,summary,select,[role="button"],[role="tab"],.zone{cursor:none}
+  #cur{display:block;opacity:0;width:14px;height:14px;margin:-7px 0 0 -7px;background:var(--curious);border-radius:50%;position:fixed;top:0;left:0;pointer-events:none;z-index:9999;mix-blend-mode:difference;transition:width .18s,height .18s,margin .18s,opacity .18s;will-change:transform}
+  #cur.on{opacity:1}
+  #cur.on.big{width:52px;height:52px;margin:-26px 0 0 -26px;opacity:.45}
+}
+
+.sd-foot{margin-top:104px;padding:56px 16px 44px;border-top:1px solid var(--border);display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;background:var(--bg);color:var(--muted)}
+.sd-foot .sd-logo{font-size:20px;margin-bottom:4px}
+.sd-tag{font-family:var(--sans);font-size:12px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.sd-more{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:16px 0 8px;max-width:760px}
+.sd-more a{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;border:1.5px solid var(--border2);color:var(--text);font-family:var(--display);font-size:13px;font-weight:700;text-decoration:none;transition:transform .2s,border-color .2s}
+.sd-more a:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.3)}
+.sd-more a i{width:8px;height:8px;border-radius:50%;display:inline-block;flex:none}
+.sd-divider{width:32px;height:1px;background:var(--border2);margin:10px auto 4px}
+.sd-init{font-family:var(--sans);font-size:12.5px;color:var(--muted)}
+.sd-init a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--border2);padding-bottom:1px;transition:color .2s,border-color .2s}
+.sd-init a:hover{color:var(--curious);border-color:var(--curious)}
+.sd-note{font-family:var(--sans);font-size:12.5px;color:var(--muted);max-width:640px;line-height:1.6;margin:10px 0 0}
+.sd-note b{color:var(--text);font-weight:600}
+@media (prefers-reduced-motion:reduce){.markdots.wave i{animation:none!important}#cur{transition:none}}
+
+/* ---------- tick guide: threads and components ---------- */
+.gb1{background:var(--constructive)}
+.gb2{background:var(--chill)}
+.gb3{background:var(--caring)}
+.grad{background-image:linear-gradient(90deg,var(--constructive),var(--chill-bright))}
+.hero-pill .dot{background:var(--constructive)}
+.eyebrow b{color:var(--constructive)}
+.eyebrow.e-inf b{color:var(--chill-bright)}
+.mp-solid{background:var(--constructive);color:var(--ink);border-color:var(--constructive)}
+.btn.go{background:var(--constructive);border-color:var(--constructive)}
+:root{--sd-accent:var(--constructive)}
+
+/* hero card glyphs */
+.glyph .g-i{fill:var(--chill-dim);stroke:var(--chill-bright);stroke-width:1.5}
+.glyph .g-i-dot{fill:var(--chill-bright)}
+.glyph .g-k{fill:none;stroke:var(--caring);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.glyph .g-k-fill{fill:var(--caring-dim);stroke:var(--caring);stroke-width:1.5}
+.glyph .g-t{fill:none;stroke:var(--curious);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* bitten now: route picker */
+.routes{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.rt{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:var(--pill);border:1px solid var(--border2);background:var(--surface);font-family:var(--display);font-size:14px;font-weight:600;color:var(--soft);transition:border-color .2s,background .2s,color .2s}
+.rt small{font-family:var(--mono);font-weight:500;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.rt:hover{color:var(--text);border-color:rgba(255,255,255,.3)}
+.rt[aria-pressed="true"]{background:var(--c-dim);border-color:var(--c-line);color:var(--text)}
+.rt[aria-pressed="true"] small{color:var(--c)}
+.rt.t-red[aria-pressed="true"]{background:var(--caring-dim)}
+.route-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:14px;margin-top:14px;align-items:start}
+.steps{background:var(--surface);border:1px solid var(--c-line);border-radius:24px;padding:26px 26px 12px;min-width:0;position:relative;overflow:hidden}
+.steps::before{content:'';position:absolute;inset:0 0 auto 0;height:110px;background:linear-gradient(180deg,var(--c-dim),transparent);pointer-events:none}
+.steps>*{position:relative}
+.mantra{font-family:var(--display);font-weight:800;font-size:clamp(25px,3.2vw,34px);line-height:1.05;letter-spacing:-.04em;color:var(--c)}
+.mantra-sub{font-size:14.5px;color:var(--soft);margin-top:6px;max-width:560px}
+.steps ol{list-style:none;counter-reset:s;display:grid;margin-top:16px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--border);font-size:15px;color:var(--soft);line-height:1.5}
+.steps li::before{content:counter(s);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--c);color:var(--c);font-family:var(--mono);font-size:12.5px;margin-top:-3px}
+.steps li b{color:var(--text);font-weight:600}
+.steps .snote{font-size:13px;color:var(--muted);padding:12px 0 14px;border-top:1px solid var(--border)}
+.dont{border-radius:24px;border:1px solid var(--caring-line);background:linear-gradient(180deg,var(--caring-dim),transparent 70%);padding:24px;min-width:0}
+.dont h3{font-size:20px;display:flex;align-items:center;gap:10px}
+.dont h3 svg{width:19px;height:19px;color:var(--caring)}
+.dont ul{list-style:none;display:grid;gap:9px;margin-top:14px}
+.dont li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:8px;font-size:14.5px;color:var(--soft);line-height:1.45}
+.dont li svg{width:14px;height:14px;color:var(--caring);margin-top:4px}
+.dont .fs{margin-top:14px;padding-top:12px;border-top:1px solid var(--border);font-size:13px;color:var(--muted)}
+.why{display:flex;align-items:flex-start;gap:12px;margin-top:14px;padding:16px 20px;border-radius:18px;border:1px dashed var(--border2);font-size:14px;color:var(--soft);max-width:980px}
+.why svg{width:18px;height:18px;flex:none;color:var(--curious);margin-top:2px}
+.why b{color:var(--text);font-weight:600}
+
+/* ticks in Australia */
+.tstats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:30px}
+.ts{padding:20px;border-radius:20px;background:var(--surface);border:1px solid var(--border);min-width:0}
+.ts b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(30px,3.6vw,40px);letter-spacing:-.045em;line-height:1;color:var(--c,var(--text));font-variant-numeric:tabular-nums}
+.ts span{display:block;margin-top:10px;font-size:13.5px;color:var(--soft);line-height:1.45}
+.season{margin-top:14px;background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:22px 24px}
+.season-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px}
+.season h3{font-size:19px}
+.season-head span{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.gantt{display:grid;grid-template-columns:200px minmax(0,1fr);gap:10px 16px;margin-top:16px;align-items:center}
+.gantt .gl{font-size:13.5px;color:var(--soft);line-height:1.35}
+.gantt .gl small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:var(--muted);margin-top:2px}
+.gtrack{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;height:22px}
+.gtrack i{border-radius:5px;background:var(--neutral-dim)}
+.gtrack i.on{background:var(--c)}
+.gmonths{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;font-family:var(--mono);font-size:10.5px;color:var(--muted);text-align:center}
+.gantt .gx{grid-column:2}
+.season .note{margin-top:14px}
+
+/* what Australian ticks cause */
+.cgroup{margin-top:34px}
+.cgroup-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding-bottom:4px}
+.cgroup-head h3{font-size:clamp(22px,2.6vw,27px);display:flex;align-items:center;gap:10px}
+.cgroup-head h3 i{width:11px;height:11px;border-radius:50%;background:var(--c);display:inline-block}
+.cgroup-head p{font-size:14.5px;color:var(--muted);flex-basis:100%;max-width:720px}
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.cond{background:var(--surface);border:1px solid var(--c-line);border-radius:22px;padding:22px 22px 12px;min-width:0;position:relative;overflow:hidden}
+.cond::before{content:'';position:absolute;inset:0 0 auto 0;height:80px;background:linear-gradient(180deg,var(--c-dim),transparent);pointer-events:none}
+.cond-top{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.cond-top .chip{white-space:normal;text-align:left}
+.cond h4{font-family:var(--display);font-weight:700;font-size:21px;letter-spacing:-.03em;line-height:1.15}
+.cond dl{position:relative;margin-top:14px;display:grid}
+.cond dl div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--border)}
+.cond dt{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--c);padding-top:3px}
+.cond dd{font-size:14.5px;color:var(--soft);line-height:1.5;min-width:0}
+.cond dd b{color:var(--text);font-weight:600}
+.cond.wide{grid-column:1/-1}
+.minor{margin-top:14px;padding:16px 20px;border-radius:18px;border:1px dashed var(--border2);font-size:14px;color:var(--soft)}
+.minor b{color:var(--text);font-weight:600}
+
+/* Lyme */
+.lyme-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:14px;margin-top:30px;align-items:start}
+.lcard{background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:26px;min-width:0}
+.lcard h3{font-size:21px}
+.lcard .k{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--chill-bright);margin-bottom:6px}
+.ltl{list-style:none;margin-top:18px;display:grid;position:relative}
+.ltl::before{content:'';position:absolute;left:11px;top:10px;bottom:16px;width:2px;background:linear-gradient(180deg,var(--constructive),var(--chill-bright) 45%,var(--caring))}
+.ltl li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:14px;padding:0 0 18px}
+.ltl li::before{content:'';width:12px;height:12px;border-radius:50%;background:var(--surface);border:2px solid var(--c);margin:5px 0 0 6px;position:relative;z-index:1}
+.ltl .when{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
+.ltl h4{font-family:var(--display);font-weight:700;font-size:17.5px;letter-spacing:-.02em;margin-top:2px}
+.ltl p{font-size:14.5px;color:var(--soft);line-height:1.5;margin-top:2px}
+.ltl p b{color:var(--text);font-weight:600}
+.lnums{display:grid;gap:10px}
+.lnum{padding:18px 20px;border-radius:20px;background:var(--surface);border:1px solid var(--border);min-width:0}
+.lnum b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(30px,3.4vw,38px);letter-spacing:-.045em;line-height:1;color:var(--chill-bright);font-variant-numeric:tabular-nums}
+.lnum span{display:block;margin-top:8px;font-size:13.5px;color:var(--soft);line-height:1.45}
+.lnum.vac{border-style:dashed}
+.lnum.vac b{font-size:22px;letter-spacing:-.03em;color:var(--constructive)}
+.pep{margin-top:14px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 22px;align-items:center;padding:20px 24px;border-radius:20px;border:1px solid var(--chill-line);background:linear-gradient(90deg,var(--chill-dim),transparent 70%)}
+.pep .big{font-family:var(--display);font-weight:800;font-size:clamp(34px,4vw,44px);letter-spacing:-.045em;line-height:1;color:var(--chill-bright)}
+.pep .big small{display:block;font-family:var(--sans);font-weight:500;font-size:12.5px;letter-spacing:0;color:var(--muted);margin-top:6px}
+.pep p{font-size:14.5px;color:var(--soft)}
+.pep p b{color:var(--text);font-weight:600}
+
+/* Lyme in Australia */
+.lrow{grid-template-columns:132px minmax(0,1fr)}
+.note .ref{color:var(--muted)}
+.grade-open{--c:var(--curious)}
+.agree{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.acol{padding:22px;border-radius:22px;border:1px solid var(--c-line);background:var(--surface);min-width:0}
+.acol .k{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--c)}
+.acol h3{font-size:19px;margin-top:6px}
+.acol ul{list-style:none;display:grid;gap:9px;margin-top:12px}
+.acol li{display:grid;grid-template-columns:12px minmax(0,1fr);gap:8px;font-size:14px;color:var(--soft);line-height:1.5}
+.acol li::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--c);margin-top:8px}
+.acol li b{color:var(--text);font-weight:600}
+.events{margin-top:14px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid var(--border);border-radius:20px;overflow:hidden}
+.ev{padding:16px 18px;border-left:1px solid var(--border);min-width:0}
+.ev:first-child{border-left:0}
+.ev b{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--curious);font-weight:500}
+.ev span{display:block;font-size:13.5px;color:var(--soft);line-height:1.45;margin-top:4px}
+
+/* overseas */
+.rfilter{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;align-items:center}
+.rf{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:var(--pill);border:1px solid var(--border2);background:var(--surface);font-family:var(--display);font-size:13.5px;font-weight:600;color:var(--soft);transition:border-color .2s,background .2s,color .2s}
+.rf:hover{color:var(--text);border-color:rgba(255,255,255,.3)}
+.rf[aria-pressed="true"]{background:var(--chill-dim);border-color:var(--chill-line);color:var(--text)}
+.rcount{font-family:var(--mono);font-size:12px;color:var(--muted);margin-left:4px}
+.ogrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.ocard{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:20px 22px 10px;min-width:0;border-top:3px solid var(--c)}
+.ocard-top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 12px}
+.ocard h4{font-family:var(--display);font-weight:700;font-size:20px;letter-spacing:-.03em}
+.where{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ocard dl{margin-top:12px;display:grid}
+.ocard dl div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;padding:9px 0;border-top:1px solid var(--border)}
+.ocard dt{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.ocard dd{font-size:14px;color:var(--soft);line-height:1.5;min-width:0}
+.ocard dd b{color:var(--text);font-weight:600}
+.sev-high{--c:var(--caring)}
+.sev-mid{--c:var(--curious)}
+.sev-low{--c:var(--chill-bright)}
+.olegend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:12.5px;color:var(--muted)}
+.olegend i{display:inline-block;width:14px;height:4px;border-radius:2px;vertical-align:3px;margin-right:6px}
+
+/* prevention */
+.prev{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px}
+.pcol{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:22px;min-width:0}
+.pcol .k{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--constructive)}
+.pcol h3{font-size:20px;margin-top:6px}
+.pcol ul{list-style:none;display:grid;gap:9px;margin-top:12px}
+.pcol li{display:grid;grid-template-columns:12px minmax(0,1fr);gap:8px;font-size:14.5px;color:var(--soft);line-height:1.5}
+.pcol li::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--constructive);margin-top:8px}
+.pcol li b{color:var(--text);font-weight:600}
+.bcheck{margin-top:14px;background:var(--surface);border:1px solid var(--constructive-line);border-radius:24px;padding:24px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:26px;align-items:start}
+.bcheck h3{font-size:21px}
+.bcheck .sub{font-size:14px;color:var(--muted);margin-top:4px}
+.bmeter{margin-top:16px}
+.bmeter .lab{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;color:var(--soft)}
+.bmeter .lab b{font-family:var(--mono);font-weight:500;color:var(--constructive);font-variant-numeric:tabular-nums}
+.bbar{height:10px;border-radius:5px;background:var(--neutral-dim);border:1px solid var(--border);margin-top:8px;overflow:hidden}
+.bbar i{display:block;height:100%;width:0;background:var(--constructive);transition:width .25s}
+.bdone{margin-top:12px;font-size:14px;color:var(--soft)}
+.bdone b{color:var(--constructive);font-weight:600}
+.bspots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.bspots .q{--c:var(--constructive);--c-dim:var(--constructive-dim);--c-line:var(--constructive-line)}
+
+/* get help */
+.helpgrid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:14px;margin-top:30px;align-items:start}
+.flags h4{font-family:var(--display);font-weight:700;font-size:15px;margin-top:4px}
+.bnote{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:22px;min-width:0}
+.bnote h3{font-size:20px}
+.bnote .sub{font-size:13.5px;color:var(--muted);margin-top:2px}
+.fld select option{background:var(--surface2)}
+.watch{margin-top:16px;display:grid;gap:8px}
+.wrow{display:grid;grid-template-columns:132px minmax(0,1fr);gap:12px;padding:12px 14px;border-radius:14px;border:1px solid var(--border);background:var(--surface2);border-left:3px solid var(--c)}
+.wrow .wd{font-family:var(--mono);font-size:11.5px;color:var(--c);line-height:1.4;font-variant-numeric:tabular-nums}
+.wrow .wd small{display:block;color:var(--muted);font-size:10.5px;letter-spacing:.04em;margin-top:2px}
+.wrow p{font-size:14px;color:var(--soft);line-height:1.45}
+.wrow p b{color:var(--text);font-weight:600}
+.bnote textarea{width:100%;margin-top:12px;min-height:170px;padding:12px;border-radius:12px;border:1px solid var(--border2);background:var(--surface2);color:var(--text);font-family:var(--mono);font-size:12.5px;line-height:1.55;color-scheme:dark}
+
+@media (max-width:980px){
+  .route-grid,.lyme-grid,.helpgrid{grid-template-columns:1fr}
+  .tstats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .agree,.prev{grid-template-columns:1fr}
+  .events{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ev:nth-child(3){border-left:0}
+  .ev:nth-child(n+3){border-top:1px solid var(--border)}
+  .bcheck{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .ways{max-width:560px}
+  .cgrid,.ogrid{grid-template-columns:1fr}
+  .kids{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .wrap{padding-inline:16px}
+  .hero{padding-block:116px 60px}
+  section.block{padding-top:64px}
+  .gblob{opacity:.14}
+  .ways{padding:18px 18px 6px}
+  .steps,.dont,.cond,.lcard,.acol,.pcol,.bcheck,.bnote,.flags,.ocard{padding-left:18px;padding-right:18px}
+  .ask{padding:18px}
+  .cond dl div,.ocard dl div{grid-template-columns:1fr;gap:2px}
+  .gantt{grid-template-columns:1fr;gap:4px}
+  .gantt .gx{grid-column:1}
+  .gantt .gtrack{margin-bottom:8px}
+  .lrow{grid-template-columns:1fr;padding:14px 16px}
+  .lrow p{grid-column:1}
+  .pep{grid-template-columns:1fr}
+  .events{grid-template-columns:1fr}
+  .ev{border-left:0;border-top:1px solid var(--border)}
+  .ev:first-child{border-top:0}
+  .bspots{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr}
+  .wrow{grid-template-columns:1fr;gap:4px}
+  .tstats{gap:8px}
+  .ts{padding:16px}
+}
+
+.urgent{display:flex;gap:8px;align-items:flex-start;margin-top:14px;padding:12px 14px;border-radius:14px;border:1px solid var(--caring-line);background:var(--caring-dim);font-size:14px;color:var(--text)}
+.urgent svg{color:var(--caring);flex:none;margin-top:3px}
+.bcheck .reset{margin-top:14px}
+.bnote .fgrid{margin-top:16px}
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ic-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="ic-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+  <symbol id="ic-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="ic-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+  <symbol id="ic-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></symbol>
+  <symbol id="ic-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="ic-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+  <symbol id="ic-snow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"/><path d="M12 2v20"/><path d="m20 16-4-4 4-4"/><path d="m4 8 4 4-4 4"/><path d="m16 4-4 4-4-4"/><path d="m8 20 4-4 4 4"/></symbol>
+  <symbol id="ic-bug" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 2 1.88 1.88"/><path d="M14.12 3.88 16 2"/><path d="M9 7.13v-1a3.003 3.003 0 1 1 6 0v1"/><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6"/><path d="M12 20v-9"/><path d="M6.53 9C4.6 8.8 3 7.1 3 5"/><path d="M6 13H2"/><path d="M3 21c0-2.1 1.7-3.9 3.8-4"/><path d="M20.97 5c0 2.1-1.6 3.8-3.5 4"/><path d="M22 13h-4"/><path d="M17.2 17c2.1.1 3.8 1.9 3.8 4"/></symbol>
+  <symbol id="ic-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+</svg>
+
+<div id="cur" aria-hidden="true"></div>
+
+<header class="sd-nav sd-fixed" id="sdNav">
+  <div class="sd-nav-in">
+    <a class="sd-logo" href="https://www.selfdriven.health/" aria-label="selfdriven.health home"><span class="markdots" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>selfdriven<em>.health</em></span></a>
+    <span class="sd-crumb">/ Tick-borne diseases</span>
+    <span class="sd-sp"></span>
+    <nav class="sd-links" aria-label="Sections"><a href="#now">Bitten now</a><a href="#causes">What ticks cause</a><a href="#lyme">Lyme</a><a href="#overseas">Overseas</a><a href="#prevent">Prevention</a><a href="#help">Get help</a></nav>
+    <a class="sd-cta" href="#now">Bitten now?</a>
+  </div>
+</header>
+
+<main>
+<header class="hero" id="top">
+  <div class="gblob gb1"></div><div class="gblob gb2"></div><div class="gblob gb3"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="hero-pill"><span class="dot"></span>Guide · Move</span>
+        <h1>What a tick bite can <span class="grad">leave behind</span></h1>
+        <p class="sub">Lyme disease is the tick illness most people have heard of, but Australian ticks aren't known to spread it. Here, ticks cause spotted fevers, allergies including a red meat allergy, and, rarely, paralysis. This guide covers what each looks like, the Australian way to remove a tick, and when to get help.</p>
+        <p class="byline"><b>Checked against 55 sources</b> · Australian context · December 2026</p>
+        <div class="cta-row">
+          <a class="mode-pill mp-solid" href="#now"><svg><use href="#ic-snow"/></svg>Bitten right now</a>
+          <a class="mode-pill mp-l" href="#causes"><svg><use href="#ic-bug"/></svg>What ticks cause</a>
+          <a class="mode-pill mp-c" href="#lyme"><svg><use href="#ic-globe"/></svg>Lyme disease</a>
+        </div>
+      </div>
+
+      <aside class="ways" aria-label="Three ways a tick can harm you">
+        <div class="ways-head"><span class="ways-title">Three ways a tick can harm you</span><span class="ways-count">One bite</span></div>
+        <div class="way-row">
+          <svg class="glyph" viewBox="0 0 58 36" aria-hidden="true"><circle class="g-i" cx="29" cy="18" r="14"/><circle class="g-i-dot" cx="23" cy="14" r="2.6"/><circle class="g-i-dot" cx="33" cy="12" r="2.2"/><circle class="g-i-dot" cx="30" cy="22" r="2.6"/><circle class="g-i-dot" cx="21" cy="22" r="1.8"/><circle class="g-i-dot" cx="37" cy="20" r="1.8"/></svg>
+          <h3>Infection</h3>
+          <p>Bacteria pass over in the tick's saliva. In Australia that means spotted fevers. Overseas it includes Lyme disease.</p>
+          <span class="chip c-chill">Days to weeks later</span>
+        </div>
+        <div class="way-row">
+          <svg class="glyph" viewBox="0 0 58 36" aria-hidden="true"><circle class="g-k-fill" cx="29" cy="18" r="7"/><path class="g-k" d="M29 4v4M29 28v4M15 18h4M39 18h4M19 8l3 3M36 25l3 3M39 8l-3 3M22 25l-3 3"/></svg>
+          <h3>Allergy</h3>
+          <p>The immune system reacts to the tick, or months later to red meat. Anaphylaxis is the emergency.</p>
+          <span class="chip c-caring">Minutes to months</span>
+        </div>
+        <div class="way-row">
+          <svg class="glyph" viewBox="0 0 58 36" aria-hidden="true"><path class="g-t" d="M6 18h10l4-10 6 20 6-20 6 20 4-10h10"/></svg>
+          <h3>Toxin</h3>
+          <p>The paralysis tick's saliva can weaken nerves after days of feeding. Rare in people, and mostly in young children.</p>
+          <span class="chip c-curious">After 4–5 days attached</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+</header>
+
+<section class="block" id="now">
+  <div class="wrap">
+    <div class="eyebrow"><b>Bitten now</b> · do this first</div>
+    <h2>Kill the tick where it is. Don't pull it out alive.</h2>
+    <p class="lede">Australian advice differs from most countries. Squeezing or disturbing a live tick makes it inject more saliva, which raises the risk of allergy. So the tick is killed first and left to drop off. Pick what you're dealing with.<a class="ref" href="#s1">[1]</a><a class="ref" href="#s2">[2]</a><a class="ref" href="#s3">[3]</a></p>
+
+    <div class="routes" role="group" aria-label="What you're dealing with">
+      <button class="rt t-act" type="button" data-route="adult" aria-pressed="true">Adult tick <small>you can see it</small></button>
+      <button class="rt t-act" type="button" data-route="tiny" aria-pressed="false">Tiny ticks <small>larvae or nymphs</small></button>
+      <button class="rt t-red" type="button" data-route="allergy" aria-pressed="false">Known tick allergy <small>don't touch it</small></button>
+    </div>
+
+    <div class="route-grid">
+      <div>
+        <article class="steps t-act" data-panel="adult">
+          <p class="mantra">Freeze it, don't squeeze it.</p>
+          <p class="mantra-sub">For adult ticks you can see clearly.<a class="ref" href="#s1">[1]</a></p>
+          <ol>
+            <li><span><b>Leave it alone.</b> Don't squeeze, twist, jerk or scratch at it.</span></li>
+            <li><span><b>Get an ether-containing freezing spray made for ticks</b> from a pharmacy. Ask the pharmacist which suits, and read the label.</span></li>
+            <li><span><b>Spray the tick where it is.</b> The spray freezes and kills it. Most sprays do this in about five minutes.</span></li>
+            <li><span><b>Let the dead tick drop off on its own.</b> Don't pull it out.</span></li>
+            <li><span><b>Note the date and where you were,</b> then watch for symptoms. The <a href="#help">bite note</a> works out the dates.</span></li>
+          </ol>
+          <p class="snote">If it won't drop off, or you can't freeze it, leave it in place and see a doctor.<a class="ref" href="#s1">[1]</a></p>
+        </article>
+        <article class="steps t-act" data-panel="tiny" hidden>
+          <p class="mantra">Dab it, don't grab it.</p>
+          <p class="mantra-sub">For larvae and nymphs you can hardly see.<a class="ref" href="#s1">[1]</a></p>
+          <ol>
+            <li><span><b>Leave them alone.</b> Don't scratch or pick at them.</span></li>
+            <li><span><b>Dab on a generous amount of permethrin cream</b> from a pharmacy, right over the ticks.</span></li>
+            <li><span><b>Do it at least twice,</b> about a minute apart.</span></li>
+            <li><span><b>After 60 to 90 minutes, scrape them off</b> gently with a sharp edge, taking care not to break the skin.</span></li>
+            <li><span><b>Note the date and where you were.</b></span></li>
+          </ol>
+          <p class="snote">Pregnant or breastfeeding? Check with a pharmacist before using permethrin.<a class="ref" href="#s1">[1]</a></p>
+        </article>
+        <article class="steps t-red" data-panel="allergy" hidden>
+          <p class="mantra">Don't touch it. Get help.</p>
+          <p class="mantra-sub">For anyone known to be allergic to ticks.<a class="ref" href="#s1">[1]</a></p>
+          <ol>
+            <li><span><b>Get urgent medical help</b> as soon as you know a tick is attached.</span></li>
+            <li><span><b>Don't remove it yourself.</b> It should come out in a hospital or emergency department, where anaphylaxis can be treated.</span></li>
+            <li><span><b>Keep your adrenaline injector and phone with you,</b> and follow your ASCIA Action Plan for Anaphylaxis.</span></li>
+            <li><span><b>If anaphylaxis starts:</b> lie flat with your legs raised, don't stand or walk, use the adrenaline injector, and call 000.<a class="ref" href="#s4">[4]</a></span></li>
+          </ol>
+          <p class="snote">If you're alone: open the front door, lie down with your feet up, use your injector, call 000, and leave a note about the tick bite if there's time.<a class="ref" href="#s1">[1]</a></p>
+        </article>
+      </div>
+
+      <aside class="dont" aria-label="What not to do">
+        <h3><svg><use href="#ic-alert"/></svg>Skip these</h3>
+        <ul>
+          <li><svg><use href="#ic-x"/></svg><span>Methylated spirits, kerosene, petroleum jelly, nail polish, oil or alcohol</span></li>
+          <li><svg><use href="#ic-x"/></svg><span>A lit match</span></li>
+          <li><svg><use href="#ic-x"/></svg><span>Household tweezers, which tend to squeeze the tick</span></li>
+          <li><svg><use href="#ic-x"/></svg><span>Fingernails or removal gadgets</span></li>
+          <li><svg><use href="#ic-x"/></svg><span>Scratching an itchy spot before looking at it, if you've been in tick country</span></li>
+        </ul>
+        <p class="fs">These don't work, can make the tick burrow deeper, or push more saliva in.<a class="ref" href="#s5">[5]</a><a class="ref" href="#s1">[1]</a></p>
+      </aside>
+    </div>
+
+    <p class="why"><svg><use href="#ic-info"/></svg><span><b>Why Australia is different.</b> Most overseas advice, including the US CDC's, is to pull a tick out with fine-tipped tweezers.<a class="ref" href="#s6">[6]</a> Australian allergy specialists recommend killing it in place first. In one Australian emergency department study, 3 of 61 people whose ticks were killed before removal had an allergic reaction, and none had anaphylaxis.<a class="ref" href="#s3">[3]</a> Whichever method, act quickly: delays of several hours may raise the risk of infection.<a class="ref" href="#s1">[1]</a></span></p>
+  </div>
+</section>
+
+<section class="block" id="ticks">
+  <div class="wrap">
+    <div class="eyebrow"><b>Ticks in Australia</b> · who bites, and when</div>
+    <h2>One tick does most of the biting.</h2>
+    <p class="lede">The Australian paralysis tick, <i>Ixodes holocyclus</i>, lives along the humid east coast. It's behind most tick bites on people there, and most tick-borne illness in Australia.<a class="ref" href="#s7">[7]</a><a class="ref" href="#s8">[8]</a></p>
+
+    <div class="tstats">
+      <div class="ts" style="--c:var(--constructive)"><b>17 of 70+</b><span>tick species in Australia feed on human blood.<a class="ref" href="#s5">[5]</a></span></div>
+      <div class="ts" style="--c:var(--constructive)"><b>&gt;95%</b><span>of tick bites in eastern Australia come from the paralysis tick.<a class="ref" href="#s7">[7]</a></span></div>
+      <div class="ts" style="--c:var(--chill-bright)"><b>Jul–Dec</b><span>is the usual tick season, though ticks are around all year.<a class="ref" href="#s7">[7]</a></span></div>
+      <div class="ts" style="--c:var(--caring)"><b>0</b><span>vaccines for the spotted fevers Australian ticks spread.<a class="ref" href="#s9">[9]</a><a class="ref" href="#s10">[10]</a><a class="ref" href="#s11">[11]</a></span></div>
+    </div>
+
+    <div class="season">
+      <div class="season-head"><h3>When to be most careful</h3><span>Southern hemisphere months</span></div>
+      <div class="gantt">
+        <div class="gl">Tick season<small>generally</small></div>
+        <div class="gtrack" style="--c:var(--constructive)" aria-label="July to December"><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+        <div class="gl">Queensland tick typhus<small>peaks late winter</small></div>
+        <div class="gtrack" style="--c:var(--chill-bright)" aria-label="August"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></div>
+        <div class="gl">Australian spotted fever<small>most cases in autumn</small></div>
+        <div class="gtrack" style="--c:var(--chill-bright)" aria-label="March to May"><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="gmonths gx" aria-hidden="true"><span>J</span><span>F</span><span>M</span><span>A</span><span>M</span><span>J</span><span>J</span><span>A</span><span>S</span><span>O</span><span>N</span><span>D</span></div>
+      </div>
+      <p class="note">Timing varies with where you live, and both infections can turn up in any month. Risk is highest in bush, long grass and humid coastal areas, especially after rain.<a class="ref" href="#s7">[7]</a><a class="ref" href="#s9">[9]</a><a class="ref" href="#s12">[12]</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="causes">
+  <div class="wrap">
+    <div class="eyebrow"><b>What Australian ticks cause</b> · infection, allergy, toxin</div>
+    <h2>Spotted fevers, allergies and paralysis.</h2>
+    <p class="lede">These are the conditions Australian ticks are known to cause. Most bites only leave redness, itching and swelling around the bite.<a class="ref" href="#s5">[5]</a><a class="ref" href="#s7">[7]</a></p>
+
+    <div class="cgroup t-inf">
+      <div class="cgroup-head"><h3><i></i>Infections</h3><span class="chip c-chill">Treated with antibiotics</span>
+        <p>Three spotted fevers, caused by <i>Rickettsia</i> bacteria, look alike and can mimic other illnesses. If a doctor strongly suspects one, treatment should start without waiting for test results.<a class="ref" href="#s13">[13]</a><a class="ref" href="#s10">[10]</a></p></div>
+      <div class="cgrid">
+        <article class="cond t-inf">
+          <div class="cond-top"><h4>Queensland tick typhus</h4><span class="chip c-chill"><i>Rickettsia australis</i></span></div>
+          <dl>
+            <div><dt>Where</dt><dd>The east coast, from the Torres Strait Islands to Gippsland in Victoria, and spreading to new areas.<a class="ref" href="#s9">[9]</a></dd></div>
+            <div><dt>Carried by</dt><dd>The paralysis tick and two related ticks.<a class="ref" href="#s9">[9]</a></dd></div>
+            <div><dt>Shows up</dt><dd>Usually 7 to 14 days after the bite.<a class="ref" href="#s9">[9]</a></dd></div>
+            <div><dt>Signs</dt><dd>Fever, headache, tiredness and aching muscles, a rash on the chest, belly and limbs, swollen glands near the bite, and a dark scab (an <b>eschar</b>) where the tick fed.<a class="ref" href="#s9">[9]</a></dd></div>
+            <div><dt>Outlook</dt><dd>Usually mild. It can become severe, especially if treatment is delayed.<a class="ref" href="#s9">[9]</a></dd></div>
+          </dl>
+        </article>
+        <article class="cond t-inf">
+          <div class="cond-top"><h4>Flinders Island spotted fever</h4><span class="chip c-chill"><i>Rickettsia honei</i></span></div>
+          <dl>
+            <div><dt>Where</dt><dd>Flinders Island, Tasmania and south-eastern Australia.<a class="ref" href="#s10">[10]</a></dd></div>
+            <div><dt>Carried by</dt><dd>The southern reptile tick.<a class="ref" href="#s10">[10]</a></dd></div>
+            <div><dt>Signs</dt><dd>Similar to Queensland tick typhus. It's hard to diagnose because it mimics other illnesses, which can delay treatment.<a class="ref" href="#s10">[10]</a></dd></div>
+            <div><dt>Outlook</dt><dd>Usually mild, but it can cause severe illness.<a class="ref" href="#s10">[10]</a></dd></div>
+          </dl>
+        </article>
+        <article class="cond t-inf">
+          <div class="cond-top"><h4>Australian spotted fever</h4><span class="chip c-chill"><i>R. honei</i> subsp. <i>marmionii</i></span></div>
+          <dl>
+            <div><dt>Carried by</dt><dd>A tick, <i>Haemaphysalis novaeguineae</i>, found on many animals.<a class="ref" href="#s11">[11]</a></dd></div>
+            <div><dt>Signs</dt><dd>Similar to the other two spotted fevers.<a class="ref" href="#s11">[11]</a></dd></div>
+            <div><dt>How common</dt><dd>Recently recognised. Only seven cases had been reported when the national factsheet was written, most in autumn.<a class="ref" href="#s12">[12]</a></dd></div>
+            <div><dt>Outlook</dt><dd>No known severe cases so far, but it has the potential to cause severe infection.<a class="ref" href="#s11">[11]</a></dd></div>
+          </dl>
+        </article>
+        <article class="cond t-inf">
+          <div class="cond-top"><h4>Q fever</h4><span class="chip c-chill"><i>Coxiella burnetii</i></span></div>
+          <dl>
+            <div><dt>Mostly from</dt><dd>Cattle, sheep and goats. Ticks spread it between animals, but catching it from a tick is rare.<a class="ref" href="#s14">[14]</a><a class="ref" href="#s15">[15]</a></dd></div>
+            <div><dt>How common</dt><dd>878 cases were notified in Australia in 2024, a big rise on earlier years.<a class="ref" href="#s16">[16]</a></dd></div>
+            <div><dt>Prevention</dt><dd>The one infection on this list with a vaccine, offered mainly to people whose work puts them at risk.<a class="ref" href="#s17">[17]</a></dd></div>
+          </dl>
+        </article>
+      </div>
+      <p class="minor">Queensland tick typhus and Australian spotted fever don't spread between people, and reinfection is unlikely.<a class="ref" href="#s9">[9]</a><a class="ref" href="#s11">[11]</a> Tularaemia is also on the national list of illnesses Australian ticks can cause.<a class="ref" href="#s7">[7]</a></p>
+    </div>
+
+    <div class="cgroup t-red">
+      <div class="cgroup-head"><h3><i></i>Allergies</h3><span class="chip c-caring">Can be life-threatening</span>
+        <p>Tick anaphylaxis and mammalian meat allergy are the most serious tick-induced allergies. Tick anaphylaxis is rare outside Australia, and meat allergy is increasingly common in tick areas here and in the US.<a class="ref" href="#s18">[18]</a><a class="ref" href="#s19">[19]</a></p></div>
+      <div class="cgrid">
+        <article class="cond t-red">
+          <div class="cond-top"><h4>Tick anaphylaxis</h4><span class="chip c-caring">Emergency</span></div>
+          <dl>
+            <div><dt>What</dt><dd>A life-threatening allergic reaction to the tick itself. It's rare outside Australia.<a class="ref" href="#s18">[18]</a><a class="ref" href="#s19">[19]</a></dd></div>
+            <div><dt>Watch for</dt><dd>Any one of: difficult or noisy breathing, a swollen tongue, swelling or tightness in the throat, trouble talking or a hoarse voice, wheeze or a persistent cough, persistent dizziness or collapse, or a young child going pale and floppy.<a class="ref" href="#s4">[4]</a></dd></div>
+            <div><dt>Act</dt><dd>Lie the person flat and don't let them stand or walk. Give adrenaline if they have an injector. Call 000.<a class="ref" href="#s4">[4]</a><a class="ref" href="#s1">[1]</a></dd></div>
+          </dl>
+        </article>
+        <article class="cond t-red">
+          <div class="cond-top"><h4>Mammalian meat allergy</h4><span class="chip c-caring">Alpha-gal</span></div>
+          <dl>
+            <div><dt>What</dt><dd>An allergy to alpha-gal, a sugar found in most mammals but not in people. A tick bite can set it off.<a class="ref" href="#s20">[20]</a></dd></div>
+            <div><dt>Signs</dt><dd>Hives, swelling, gut symptoms or anaphylaxis, typically <b>3 to 6 hours after</b> eating meat such as beef, lamb or pork. The delay makes it easy to miss.<a class="ref" href="#s21">[21]</a><a class="ref" href="#s20">[20]</a></dd></div>
+            <div><dt>Trend</dt><dd>Preliminary CSIRO findings suggest Australian cases have risen about 22% a year since 2020.<a class="ref" href="#s20">[20]</a></dd></div>
+            <div><dt>Checks</dt><dd>Blood tests for alpha-gal antibodies help confirm it.<a class="ref" href="#s22">[22]</a> Some medicines also contain alpha-gal, so tell your doctors.<a class="ref" href="#s20">[20]</a></dd></div>
+          </dl>
+        </article>
+      </div>
+      <p class="minor">Australian allergy specialists were the first to link tick bites to meat allergy.<a class="ref" href="#s22">[22]</a> Removing ticks safely is thought to lower the chance of developing it.<a class="ref" href="#s23">[23]</a></p>
+    </div>
+
+    <div class="cgroup t-chk">
+      <div class="cgroup-head"><h3><i></i>Toxin</h3><span class="chip c-curious">Rare in people</span></div>
+      <div class="cgrid">
+        <article class="cond t-chk wide">
+          <div class="cond-top"><h4>Tick paralysis</h4><span class="chip c-curious">Mostly children aged 1 to 5</span></div>
+          <dl>
+            <div><dt>Why rare</dt><dd>A tick has to stay attached for 4 to 5 days to inject enough toxin. It's far more common in pets than people.<a class="ref" href="#s8">[8]</a><a class="ref" href="#s5">[5]</a></dd></div>
+            <div><dt>Where on the body</dt><dd>In children the tick is usually on the head or chest, so check the scalp and behind the ears.<a class="ref" href="#s8">[8]</a></dd></div>
+            <div><dt>Early signs</dt><dd>Rash, headache, fever, flu-like feelings, tender glands, an unsteady walk, discomfort in bright light, weak limbs and a partly drooping face. Children may go quiet, refuse food and sleep much more than usual. Older children and adults may notice double vision.<a class="ref" href="#s8">[8]</a></dd></div>
+            <div><dt>After removal</dt><dd>Paralysis can keep developing for days after the tick comes off, so get medical help early and keep watching.<a class="ref" href="#s24">[24]</a></dd></div>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="lyme">
+  <div class="wrap">
+    <div class="eyebrow e-inf"><b>Lyme disease</b> · caught overseas</div>
+    <h2>Lyme disease is real. In Australia, it's caught overseas.</h2>
+    <p class="lede">Lyme disease is caused by <i>Borrelia burgdorferi</i> and related bacteria, carried by <i>Ixodes</i> ticks in North America, Europe and Asia. It's the most common tick-borne disease in Europe. Most people diagnosed with confirmed Lyme disease in Australia caught it in Europe.<a class="ref" href="#s25">[25]</a><a class="ref" href="#s26">[26]</a></p>
+
+    <div class="lyme-grid">
+      <div class="lcard">
+        <p class="k">If it isn't treated</p>
+        <h3>How Lyme disease unfolds</h3>
+        <ol class="ltl">
+          <li style="--c:var(--constructive)"><div><span class="when">The bite</span><h4>The tick needs time</h4><p>A tick usually has to stay attached <b>for more than a day</b> to pass on the bacteria, which is why daily checks and quick removal matter.<a class="ref" href="#s27">[27]</a></p></div></li>
+          <li style="--c:var(--chill-bright)"><div><span class="when">3 to 30 days</span><h4>Early Lyme</h4><p>An expanding red rash, <b>erythema migrans</b>, in about 70 to 80 in 100 people. It can look very different on different skin tones. Fever, chills, headache, tiredness, aching joints and swollen glands can come with or without it.<a class="ref" href="#s28">[28]</a></p></div></li>
+          <li style="--c:var(--chill-bright)"><div><span class="when">Weeks to months</span><h4>Spread through the body</h4><p>Severe headaches and a stiff neck, more rashes, facial palsy, an irregular heartbeat, and arthritis with swollen knees.<a class="ref" href="#s28">[28]</a><a class="ref" href="#s29">[29]</a></p></div></li>
+          <li style="--c:var(--caring)"><div><span class="when">After treatment</span><h4>Most recover fully</h4><p>A few weeks of antibiotics usually works. Some people have lasting tiredness, aches or trouble thinking. More antibiotics are unlikely to help and can cause harm.<a class="ref" href="#s29">[29]</a></p></div></li>
+        </ol>
+      </div>
+      <div class="lnums">
+        <div class="lnum"><b>476,000</b><span>people a year estimated to be diagnosed and treated for Lyme disease in the US. Over 89,000 cases were reported in 2023.<a class="ref" href="#s30">[30]</a></span></div>
+        <div class="lnum"><b>~129,000</b><span>cases reported a year across 25 European countries with surveillance, likely an undercount.<a class="ref" href="#s25">[25]</a></span></div>
+        <div class="lnum vac"><b>No vaccine yet</b><span>A six-strain vaccine, LB6V, from Pfizer and Valneva showed over 70% efficacy in a large trial reported in March 2026, though it missed its formal primary goal. Decisions in Europe and Canada are expected in 2027.<a class="ref" href="#s31">[31]</a><a class="ref" href="#s32">[32]</a><a class="ref" href="#s33">[33]</a></span></div>
+      </div>
+    </div>
+
+    <div class="pep">
+      <div class="big">72 h<small>window after removing<br>a high-risk tick</small></div>
+      <p>After a high-risk bite in a Lyme area overseas (an <i>Ixodes</i> tick attached for 36 hours or more), US guidelines recommend <b>a single antibiotic dose within 72 hours</b> of removing it. Without those features, watching for symptoms works as well. It isn't recommended for preventing other tick infections. Ask a doctor.<a class="ref" href="#s34">[34]</a><a class="ref" href="#s6">[6]</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="australia">
+  <div class="wrap">
+    <div class="eyebrow e-chk"><b>Lyme in Australia</b> · the contested part</div>
+    <h2>Real symptoms. An unsettled cause.</h2>
+    <p class="lede">Many Australians live with long-lasting, disabling symptoms that they link to a tick bite. Health authorities call this <b>DSCATT</b>: debilitating symptom complexes attributed to ticks. Reported symptoms include fatigue, trouble thinking, sensory disturbance, joint pain and headache. What causes it is where people disagree.<a class="ref" href="#s7">[7]</a><a class="ref" href="#s35">[35]</a></p>
+
+    <div class="ladder">
+      <div class="lrow grade-solid"><span class="chip c-constructive">Established</span><h3>Lyme disease diagnosed in Australia was caught overseas.</h3><p>Most laboratory-confirmed cases here were infected in Europe. The national clinical pathway states that the Australian medical profession doesn't support diagnosing locally acquired Lyme disease.<a class="ref" href="#s26">[26]</a><a class="ref" href="#s36">[36]</a></p></div>
+      <div class="lrow grade-solid"><span class="chip c-constructive">Established</span><h3>Classic Lyme bacteria haven't been found in Australian ticks or animals.</h3><p>A search of about 12,000 ticks from coastal New South Wales found none, and Australia doesn't appear to have a tick that can carry them.<a class="ref" href="#s37">[37]</a><a class="ref" href="#s26">[26]</a></p></div>
+      <div class="lrow grade-early"><span class="chip c-curious">Open question</span><h3>Australian wildlife ticks carry their own <i>Borrelia</i>.</h3><p>A newly described species, <i>'Candidatus Borrelia tachyglossi'</i>, was found in ticks on echidnas. Whether it can make people ill isn't known.<a class="ref" href="#s38">[38]</a></p></div>
+      <div class="lrow grade-open"><span class="chip c-curious">Unresolved</span><h3>Debilitating symptoms with no agreed cause.</h3><p>Even specialists who doubt local Lyme say there's no doubt people are becoming ill after tick bites. The Australian Government says it remains open-minded about the cause.<a class="ref" href="#s39">[39]</a><a class="ref" href="#s40">[40]</a></p></div>
+      <div class="lrow grade-no"><span class="chip c-caring">Not supported</span><h3>Lyme results from unaccredited or overseas labs.</h3><p>Australian guidance says Lyme testing should follow advice from an infectious diseases physician or microbiologist, using an accredited Australian laboratory.<a class="ref" href="#s35">[35]</a></p></div>
+    </div>
+
+    <div class="agree">
+      <div class="acol t-act"><p class="k">Broadly agreed</p><h3>What most sides accept</h3>
+        <ul>
+          <li><span>People are becoming genuinely unwell after tick bites.<a class="ref" href="#s39">[39]</a></span></li>
+          <li><span>Australian ticks cause spotted fevers, Q fever, allergies and paralysis.<a class="ref" href="#s7">[7]</a></span></li>
+          <li><span>Lyme caught overseas needs proper diagnosis and treatment.<a class="ref" href="#s35">[35]</a></span></li>
+        </ul></div>
+      <div class="acol t-chk"><p class="k">Disputed</p><h3>Where views split</h3>
+        <ul>
+          <li><span><b>Whether a local Lyme-like infection exists.</b> Many patients and advocacy groups say yes. Infectious diseases specialists who have looked for it for decades say they haven't found it.<a class="ref" href="#s26">[26]</a><a class="ref" href="#s39">[39]</a></span></li>
+          <li><span><b>Whether the DSCATT pathway serves patients.</b> It was strongly criticised at the 2025 Senate hearing.<a class="ref" href="#s41">[41]</a></span></li>
+          <li><span><b>Long antibiotic courses.</b> The authors of a major Australian review call them unjustified and likely to do more harm than good.<a class="ref" href="#s26">[26]</a></span></li>
+        </ul></div>
+      <div class="acol t-inf"><p class="k">If this is you</p><h3>Practical steps</h3>
+        <ul>
+          <li><span>Ask your GP to work through the DSCATT clinical pathway, which checks for known tick infections and other treatable causes.<a class="ref" href="#s35">[35]</a><a class="ref" href="#s42">[42]</a></span></li>
+          <li><span>Keep a record of bites, places, dates and symptoms. The <a href="#help">bite note</a> starts one.</span></li>
+          <li><span>If you're tested for Lyme, ask whether the lab is accredited in Australia.<a class="ref" href="#s35">[35]</a></span></li>
+          <li><span>Ask whether a referral to an infectious diseases physician makes sense.<a class="ref" href="#s35">[35]</a></span></li>
+        </ul></div>
+    </div>
+
+    <div class="events" aria-label="Timeline of the national response">
+      <div class="ev"><b>2016</b><span>Senate inquiry into a Lyme-like illness.<a class="ref" href="#s36">[36]</a></span></div>
+      <div class="ev"><b>2020</b><span>DSCATT Clinical Pathway released.<a class="ref" href="#s35">[35]</a></span></div>
+      <div class="ev"><b>March 2025</b><span>Second Senate report: seven recommendations, two on DSCATT.<a class="ref" href="#s36">[36]</a><a class="ref" href="#s43">[43]</a></span></div>
+      <div class="ev"><b>October 2025</b><span>Government response, published in November.<a class="ref" href="#s40">[40]</a></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="overseas">
+  <div class="wrap">
+    <div class="eyebrow e-inf"><b>Travelling</b> · overseas ticks</div>
+    <h2>Different ticks abroad, different diseases.</h2>
+    <p class="lede">A bite overseas can carry infections Australian ticks aren't known to spread. Filter by where you're going. If you get sick within a month of a bite abroad, tell your doctor where you were.</p>
+
+    <div class="rfilter" role="group" aria-label="Filter by region">
+      <button class="rf" type="button" data-r="all" aria-pressed="true">Everywhere</button>
+      <button class="rf" type="button" data-r="na" aria-pressed="false">North America</button>
+      <button class="rf" type="button" data-r="eu" aria-pressed="false">Europe</button>
+      <button class="rf" type="button" data-r="as" aria-pressed="false">Asia</button>
+      <button class="rf" type="button" data-r="af" aria-pressed="false">Africa &amp; Middle East</button>
+      <span class="rcount" id="rcount" role="status">8 conditions</span>
+    </div>
+
+    <div class="ogrid" id="ogrid">
+      <article class="ocard sev-mid" data-r="na eu as">
+        <div class="ocard-top"><h4>Lyme disease</h4><span class="where">N America · Europe · Asia</span></div>
+        <dl>
+          <div><dt>Signs</dt><dd>An expanding rash, fever and aches. Later, facial palsy, heart rhythm and joint problems.<a class="ref" href="#s28">[28]</a></dd></div>
+          <div><dt>Treatment</dt><dd>Antibiotics. Most people recover fully.<a class="ref" href="#s29">[29]</a></dd></div>
+          <div><dt>Prevention</dt><dd>No vaccine approved yet. A single antibiotic dose may suit high-risk bites.<a class="ref" href="#s34">[34]</a></dd></div>
+        </dl>
+      </article>
+      <article class="ocard sev-high" data-r="eu as">
+        <div class="ocard-top"><h4>Tick-borne encephalitis</h4><span class="where">Europe · Asia</span></div>
+        <dl>
+          <div><dt>Signs</dt><dd>Fever, tiredness, headache and aches, then in some people inflammation of the brain or its lining.<a class="ref" href="#s44">[44]</a></dd></div>
+          <div><dt>Severity</dt><dd>The European type kills 0.5–2% and leaves up to 10% with lasting nerve problems. The Far Eastern type kills up to 35%.<a class="ref" href="#s44">[44]</a></dd></div>
+          <div><dt>Prevention</dt><dd><b>A vaccine is available.</b> Also avoid unpasteurised dairy, which can carry the virus.<a class="ref" href="#s44">[44]</a><a class="ref" href="#s45">[45]</a></dd></div>
+        </dl>
+      </article>
+      <article class="ocard sev-high" data-r="na">
+        <div class="ocard-top"><h4>Rocky Mountain spotted fever</h4><span class="where">North America</span></div>
+        <dl>
+          <div><dt>Signs</dt><dd>Fever, headache and muscle aches. A rash usually follows 2 to 4 days after the fever starts.<a class="ref" href="#s46">[46]</a></dd></div>
+          <div><dt>Severity</dt><dd>Can kill within 7 to 9 days. Untreated, 20–25% of cases are fatal.<a class="ref" href="#s47">[47]</a></dd></div>
+          <div><dt>Treatment</dt><dd>Doxycycline for all ages, best started within 5 days of symptoms.<a class="ref" href="#s46">[46]</a><a class="ref" href="#s48">[48]</a></dd></div>
+        </dl>
+      </article>
+      <article class="ocard sev-mid" data-r="na">
+        <div class="ocard-top"><h4>Anaplasmosis and ehrlichiosis</h4><span class="where">United States</span></div>
+        <dl>
+          <div><dt>Carried by</dt><dd>Blacklegged and lone star ticks.<a class="ref" href="#s49">[49]</a></dd></div>
+          <div><dt>Signs</dt><dd>A fever and flu-like illness.<a class="ref" href="#s49">[49]</a></dd></div>
+          <div><dt>Treatment</dt><dd>Doxycycline, the first choice for tick-borne rickettsial diseases.<a class="ref" href="#s48">[48]</a></dd></div>
+        </dl>
+      </article>
+      <article class="ocard sev-mid" data-r="na">
+        <div class="ocard-top"><h4>Babesiosis</h4><span class="where">United States</span></div>
+        <dl>
+          <div><dt>What</dt><dd>A parasite that infects red blood cells, spread mainly by blacklegged ticks.<a class="ref" href="#s50">[50]</a></dd></div>
+          <div><dt>Signs</dt><dd>Many people have none. Others get a flu-like illness, and it can cause anaemia.<a class="ref" href="#s50">[50]</a></dd></div>
+          <div><dt>Higher risk</dt><dd>People without a spleen or with weakened immunity can become seriously ill.<a class="ref" href="#s50">[50]</a></dd></div>
+        </dl>
+      </article>
+      <article class="ocard sev-high" data-r="na">
+        <div class="ocard-top"><h4>Powassan virus</h4><span class="where">North America</span></div>
+        <dl>
+          <div><dt>Signs</dt><dd>Often none. Severe cases cause confusion, poor coordination, trouble speaking and seizures.<a class="ref" href="#s51">[51]</a></dd></div>
+          <div><dt>Severity</dt><dd>About 1 in 10 people with severe disease die, and about half of survivors have long-term problems.<a class="ref" href="#s51">[51]</a></dd></div>
+          <div><dt>Treatment</dt><dd>No vaccine and no specific medicine.<a class="ref" href="#s51">[51]</a></dd></div>
+        </dl>
+      </article>
+      <article class="ocard sev-high" data-r="eu as af">
+        <div class="ocard-top"><h4>Crimean-Congo haemorrhagic fever</h4><span class="where">Africa · Balkans · Middle East · Asia</span></div>
+        <dl>
+          <div><dt>Carried by</dt><dd><i>Hyalomma</i> ticks, and also caught from the blood of infected livestock.<a class="ref" href="#s52">[52]</a></dd></div>
+          <div><dt>Severity</dt><dd>Outbreaks kill up to 40% of people infected.<a class="ref" href="#s52">[52]</a></dd></div>
+          <div><dt>Treatment</dt><dd>No specific approved treatment. Early intensive supportive care improves survival.<a class="ref" href="#s52">[52]</a></dd></div>
+        </dl>
+      </article>
+      <article class="ocard sev-mid" data-r="na">
+        <div class="ocard-top"><h4>Alpha-gal syndrome</h4><span class="where">United States</span></div>
+        <dl>
+          <div><dt>What</dt><dd>The US version of mammalian meat allergy, mostly linked to the lone star tick.<a class="ref" href="#s53">[53]</a></dd></div>
+          <div><dt>How common</dt><dd>Over 110,000 suspected cases between 2010 and 2022, and possibly up to 450,000 people affected.<a class="ref" href="#s53">[53]</a></dd></div>
+        </dl>
+      </article>
+    </div>
+    <div class="olegend" aria-hidden="true"><span><i style="background:var(--caring)"></i>Can be life-threatening</span><span><i style="background:var(--curious)"></i>Usually treatable, can be serious</span></div>
+  </div>
+</section>
+
+<section class="block" id="prevent">
+  <div class="wrap">
+    <div class="eyebrow"><b>Prevention</b> · before, during, after</div>
+    <h2>The best fix is not getting bitten.</h2>
+    <p class="lede">There are no vaccines for the infections Australian ticks spread, apart from Q fever, so preventing bites does the heavy lifting.<a class="ref" href="#s13">[13]</a></p>
+
+    <div class="prev">
+      <div class="pcol"><p class="k">Before</p><h3>Dress for it</h3>
+        <ul>
+          <li><span><b>Permethrin-treated clothing</b> is considered the most effective way to prevent tick bites in tick areas. You can treat your own or buy it treated.<a class="ref" href="#s54">[54]</a></span></li>
+          <li><span>Light-coloured clothes that cover arms and legs, and a wide-brimmed hat.<a class="ref" href="#s7">[7]</a></span></li>
+          <li><span>Shirt tucked into pants, pants tucked into socks.<a class="ref" href="#s7">[7]</a></span></li>
+          <li><span>Repellent with DEET, picaridin or oil of lemon eucalyptus on bare skin, used as the label says.<a class="ref" href="#s7">[7]</a> Don't use oil of lemon eucalyptus on children under 3.<a class="ref" href="#s55">[55]</a></span></li>
+        </ul></div>
+      <div class="pcol"><p class="k">Out there</p><h3>Where you walk</h3>
+        <ul>
+          <li><span>Stay out of bush and long grass where you can, especially after rain.<a class="ref" href="#s7">[7]</a></span></li>
+          <li><span>Keep children away from tick-prone areas.<a class="ref" href="#s7">[7]</a></span></li>
+          <li><span>Use camp beds when camping.<a class="ref" href="#s7">[7]</a></span></li>
+        </ul></div>
+      <div class="pcol"><p class="k">Back home</p><h3>Check and clear</h3>
+        <ul>
+          <li><span>Put clothes in the dryer for 20 minutes.<a class="ref" href="#s7">[7]</a></span></li>
+          <li><span>Check your body, and your children's, with the list below.<a class="ref" href="#s7">[7]</a></span></li>
+          <li><span>Use tick prevention on pets.<a class="ref" href="#s7">[7]</a></span></li>
+          <li><span>Around the house: keep leaf litter and overhanging plants down, mow regularly, and keep out bandicoots and rats.<a class="ref" href="#s7">[7]</a></span></li>
+        </ul></div>
+    </div>
+
+    <div class="bcheck">
+      <div>
+        <h3>Tick check</h3>
+        <p class="sub">Tap each spot as you check it. Ticks like warm, hidden places.<a class="ref" href="#s7">[7]</a></p>
+        <div class="bmeter"><div class="lab"><span>Checked</span><b id="bCount">0 of 8</b></div><div class="bbar"><i id="bBar"></i></div></div>
+        <p class="bdone" id="bDone" role="status">Start with the hair and ears.</p>
+        <button class="btn reset" type="button" id="bReset">Reset</button>
+      </div>
+      <div class="bspots" id="bSpots">
+        <button class="q" type="button" aria-pressed="false"><span class="box"><svg><use href="#ic-check"/></svg></span>Hair and scalp</button>
+        <button class="q" type="button" aria-pressed="false"><span class="box"><svg><use href="#ic-check"/></svg></span>In and behind the ears</button>
+        <button class="q" type="button" aria-pressed="false"><span class="box"><svg><use href="#ic-check"/></svg></span>Under the arms</button>
+        <button class="q" type="button" aria-pressed="false"><span class="box"><svg><use href="#ic-check"/></svg></span>Belly button</button>
+        <button class="q" type="button" aria-pressed="false"><span class="box"><svg><use href="#ic-check"/></svg></span>Around the waist</button>
+        <button class="q" type="button" aria-pressed="false"><span class="box"><svg><use href="#ic-check"/></svg></span>Between the legs</button>
+        <button class="q" type="button" aria-pressed="false"><span class="box"><svg><use href="#ic-check"/></svg></span>Backs of the knees</button>
+        <button class="q" type="button" aria-pressed="false"><span class="box"><svg><use href="#ic-check"/></svg></span>Anywhere that itches</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="help">
+  <div class="wrap">
+    <div class="eyebrow e-red"><b>Get help</b> · and keep a record</div>
+    <h2>Know which signs can't wait.</h2>
+    <p class="lede">Most bites need nothing more than safe removal and a few weeks of watching. These signs need a doctor, some of them straight away.</p>
+
+    <div class="helpgrid">
+      <div class="flags">
+        <h3><svg><use href="#ic-alert"/></svg>Get help fast</h3>
+        <div class="ftier"><p class="tl">Now · call 000 or go to an emergency department</p>
+          <ul>
+            <li>Any sign of anaphylaxis: difficult or noisy breathing, a swollen tongue or throat, trouble talking, wheeze, persistent dizziness or collapse, or a young child who is pale and floppy<a class="ref" href="#s4">[4]</a></li>
+            <li>A tick is attached and you know you're allergic to ticks<a class="ref" href="#s1">[1]</a></li>
+            <li>Weakness, an unsteady walk or a drooping face after a tick bite<a class="ref" href="#s8">[8]</a></li>
+            <li>A child who goes quiet, refuses food or sleeps much more than usual after a bite<a class="ref" href="#s8">[8]</a></li>
+          </ul></div>
+        <div class="ftier"><p class="tl soft">Soon · see your GP</p>
+          <ul>
+            <li>A tick you can't freeze, that won't drop off, or that left parts in the skin<a class="ref" href="#s1">[1]</a><a class="ref" href="#s13">[13]</a></li>
+            <li>Fever, headache, rash, swollen glands or a dark scab at the bite in the two weeks after<a class="ref" href="#s9">[9]</a></li>
+            <li>An expanding red rash or fever within a month of a bite overseas<a class="ref" href="#s28">[28]</a></li>
+            <li>Hives, swelling or a churning stomach a few hours after eating red meat<a class="ref" href="#s21">[21]</a></li>
+          </ul></div>
+        <p class="fs">Tell the doctor about the bite and any travel. Tick infections can look like other illnesses.<a class="ref" href="#s10">[10]</a></p>
+      </div>
+
+      <div class="bnote" id="bnote">
+        <h3>Bite note</h3>
+        <p class="sub">Record the bite while it's fresh. The note works out what to watch for and until when, ready to copy for your GP. Nothing you enter leaves this page.</p>
+        <div class="fgrid">
+          <div class="fld"><label for="nDate">Date of the bite</label><input type="date" id="nDate"></div>
+          <div class="fld"><label for="nWhere">Where you were</label>
+            <select id="nWhere">
+              <option value="east">East coast of Australia</option>
+              <option value="aus">Elsewhere in Australia</option>
+              <option value="na">North America</option>
+              <option value="eu">Europe</option>
+              <option value="as">Asia</option>
+              <option value="af">Africa or Middle East</option>
+            </select></div>
+          <div class="fld"><label for="nBody">Where on the body</label><input type="text" id="nBody" placeholder="e.g. behind the left ear"></div>
+          <div class="fld"><label for="nTick">The tick</label>
+            <select id="nTick">
+              <option>Adult, could see it</option>
+              <option>Tiny, larva or nymph</option>
+              <option>Not sure</option>
+              <option>Didn't see it</option>
+            </select></div>
+          <div class="fld full"><label for="nHow">How it was dealt with</label>
+            <select id="nHow">
+              <option>Frozen with spray, dropped off</option>
+              <option>Permethrin cream, scraped off</option>
+              <option>Pulled out</option>
+              <option>Removed by a doctor</option>
+              <option>Still attached</option>
+            </select></div>
+          <div class="fld full"><span class="fl" id="nFeelLab">Since the bite</span>
+            <div class="feels" id="nFeels" role="group" aria-labelledby="nFeelLab">
+              <button class="feel" type="button" aria-pressed="false" data-s="Itch or redness at the bite">Itch or redness</button>
+              <button class="feel" type="button" aria-pressed="false" data-s="Fever">Fever</button>
+              <button class="feel" type="button" aria-pressed="false" data-s="Headache">Headache</button>
+              <button class="feel" type="button" aria-pressed="false" data-s="Rash">Rash</button>
+              <button class="feel" type="button" aria-pressed="false" data-s="Dark scab at the bite">Dark scab at bite</button>
+              <button class="feel" type="button" aria-pressed="false" data-s="Swollen glands">Swollen glands</button>
+              <button class="feel" type="button" aria-pressed="false" data-s="Weakness or unsteadiness" data-urgent="1">Weak or unsteady</button>
+              <button class="feel" type="button" aria-pressed="false" data-s="Reaction hours after eating red meat">Reaction after red meat</button>
+            </div></div>
+        </div>
+        <p class="urgent" id="nUrgent" role="alert" hidden><svg width="16" height="16"><use href="#ic-alert"/></svg><span>Weakness or unsteadiness after a tick bite needs help now. Call 000 or go to an emergency department.</span></p>
+        <div class="watch" id="nWatch" aria-live="polite"></div>
+        <textarea id="nOut" aria-label="Bite note as text" readonly></textarea>
+        <div class="factions">
+          <button class="btn go" type="button" id="nCopy"><svg><use href="#ic-copy"/></svg>Copy the note</button>
+          <span class="fmsg" id="nMsg" role="status"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="ask">
+  <div class="wrap">
+    <div class="eyebrow"><b>Questions</b> · for your GP</div>
+    <h2>Eight questions to take with you.</h2>
+    <p class="lede">Pick the ones that fit. They steer the visit toward the right tests and the right specialist.</p>
+
+    <div class="ask">
+      <ol id="qlist">
+        <li><div>Could this be a spotted fever, and should treatment start before the results are back?<span>Guidance says not to wait when the suspicion is strong.</span></div></li>
+        <li><div>Is the dark scab where the tick was an eschar?<span>It's a common sign of Queensland tick typhus.</span></div></li>
+        <li><div>Should I be tested for mammalian meat allergy?<span>A blood test for alpha-gal antibodies, and an allergy specialist if needed.</span></div></li>
+        <li><div>Do I need an ASCIA action plan or an adrenaline injector?<span>If I've reacted badly to a tick bite or to meat.</span></div></li>
+        <li><div>Do any of my medicines contain mammalian ingredients?<span>Relevant if I have mammalian meat allergy.</span></div></li>
+        <li><div>I was bitten in a Lyme area overseas. Is a single antibiotic dose worth it?<span>It's only recommended within 72 hours of removing a high-risk tick.</span></div></li>
+        <li><div>If you're testing for Lyme, which laboratory will do it?<span>Australian guidance recommends an accredited Australian lab.</span></div></li>
+        <li><div>What else could explain my symptoms, and what should we rule out first?<span>Including treatable conditions that can look like a tick illness.</span></div></li>
+      </ol>
+      <div class="ask-foot">
+        <button class="btn go" type="button" id="qCopy"><svg><use href="#ic-copy"/></svg>Copy the questions</button>
+        <span class="fmsg" id="qmsg" role="status"></span>
+      </div>
+      <textarea id="qOut" aria-label="Questions as text" readonly hidden></textarea>
+    </div>
+
+    <details class="sources">
+      <summary><svg><use href="#ic-chev"/></svg>Sources <span>55</span></summary>
+      <ol>
+        <li id="s1">Australian Centre for Disease Control. <a target="_blank" rel="noopener" href="https://www.cdc.gov.au/system/files/2025-09/management-of-tick-bites-in-australia.pdf">Management of tick bites in Australia</a> (factsheet).</li>
+        <li id="s2">National Allergy Council. <a target="_blank" rel="noopener" href="https://nationalallergycouncil.org.au/resources/anaphylaxis-resources/tick-allergy">Tick allergy: how to safely remove a tick</a>.</li>
+        <li id="s3">Taylor BWP, Ratchford A, van Nunen S, Burns B. Tick killing in situ before removal to prevent allergic and anaphylactic reactions in humans: a cross-sectional study. <a target="_blank" rel="noopener" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6494660/">Asia Pacific Allergy, 2019</a>.</li>
+        <li id="s4">Australasian Society of Clinical Immunology and Allergy (ASCIA). <a target="_blank" rel="noopener" href="https://allergy.org.au/hp/anaphylaxis/first-aid-for-anaphylaxis">First aid plan for anaphylaxis</a>.</li>
+        <li id="s5">healthdirect Australia. <a target="_blank" rel="noopener" href="https://www.healthdirect.gov.au/tick-bites">Tick bites</a>.</li>
+        <li id="s6">US Centers for Disease Control and Prevention. <a target="_blank" rel="noopener" href="https://stacks.cdc.gov/view/cdc/82662">Recommendations for patients after a tick bite</a> (guidance for clinicians).</li>
+        <li id="s7">Australian Centre for Disease Control. <a target="_blank" rel="noopener" href="https://www.cdc.gov.au/advice/preventing-tick-bites">Preventing tick bites</a>.</li>
+        <li id="s8">Australian Centre for Disease Control. <a target="_blank" rel="noopener" href="https://www.cdc.gov.au/system/files/2025-09/paralysis-from-tick-bites.pdf">Paralysis from tick bites</a> (factsheet).</li>
+        <li id="s9">Australian Centre for Disease Control. <a target="_blank" rel="noopener" href="https://www.cdc.gov.au/diseases/queensland-tick-typhus">Queensland tick typhus</a>.</li>
+        <li id="s10">Australian Centre for Disease Control. <a target="_blank" rel="noopener" href="https://www.cdc.gov.au/diseases/flinders-island-spotted-fever">Flinders Island spotted fever</a>.</li>
+        <li id="s11">Australian Centre for Disease Control. <a target="_blank" rel="noopener" href="https://www.cdc.gov.au/diseases/australian-spotted-fever">Australian spotted fever</a>.</li>
+        <li id="s12">Australian Government Department of Health. <a target="_blank" rel="noopener" href="https://www.health.gov.au/sites/default/files/2022-11/australian-endemic-tick-borne-diseases-australian-spotted-fever_0.pdf">Australian endemic tick-borne diseases: Australian spotted fever</a> (factsheet), November 2022.</li>
+        <li id="s13">Tasmanian Department of Health. <a target="_blank" rel="noopener" href="https://dhhs.tas.gov.au/node/17676">Tick-borne diseases</a>.</li>
+        <li id="s14">Australian Centre for Disease Control. <a target="_blank" rel="noopener" href="https://www.cdc.gov.au/topics/q-fever">Q fever</a>.</li>
+        <li id="s15">Victorian Department of Health. <a target="_blank" rel="noopener" href="https://www.health.vic.gov.au/immunisation/q-fever">Q fever</a>.</li>
+        <li id="s16">Australian Centre for Disease Control. <a target="_blank" rel="noopener" href="https://www.cdc.gov.au/topics/q-fever-health-professionals">Q fever for health professionals</a>.</li>
+        <li id="s17">NSW Health. <a target="_blank" rel="noopener" href="https://www.health.nsw.gov.au/Infectious/factsheets/Pages/q-fever-vaccine.aspx">Q fever vaccination</a> (fact sheet).</li>
+        <li id="s18">Australian Centre for Disease Control. <a target="_blank" rel="noopener" href="https://www.cdc.gov.au/system/files/2025-09/serious-allergic-reactions-to-tick-bites.pdf">Serious allergic reactions to tick bites</a> (factsheet).</li>
+        <li id="s19">van Nunen S. Tick-induced allergies: mammalian meat allergy, tick anaphylaxis and their significance. <a target="_blank" rel="noopener" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4313755/">Asia Pacific Allergy, 2015</a>.</li>
+        <li id="s20">CSIRO. <a target="_blank" rel="noopener" href="https://www.csiro.au/en/news/all/articles/2026/may/mammalian-meat-allergy">Mammalian meat allergy</a>. May 2026.</li>
+        <li id="s21">van Nunen SA. Tick-induced allergies: mammalian meat allergy and tick anaphylaxis. <a target="_blank" rel="noopener" href="https://www.mja.com.au/journal/2018/208/7/tick-induced-allergies-mammalian-meat-allergy-and-tick-anaphylaxis">Medical Journal of Australia, 2018</a>.</li>
+        <li id="s22">ASCIA. <a target="_blank" rel="noopener" href="https://www.allergy.org.au/images/pc/ASCIA_PC_Mammalian_Meat_Allergy_FAQ_2024.pdf">Mammalian meat and tick allergy: frequently asked questions</a>. 2024.</li>
+        <li id="s23">Allergy &amp; Anaphylaxis Australia. <a target="_blank" rel="noopener" href="https://allergyfacts.org.au/allergy/ticks/">Ticks</a>.</li>
+        <li id="s24">Miller MK. Massive tick (<i>Ixodes holocyclus</i>) infestation with delayed facial-nerve palsy. <a target="_blank" rel="noopener" href="https://www.mja.com.au/journal/2002/176/6/massive-tick-ixodes-holocyclus-infestation-delayed-facial-nerve-palsy">Medical Journal of Australia, 2002</a>.</li>
+        <li id="s25">Stark JH, Pilz A, Jodar L, Moïsi JC. The epidemiology of Lyme borreliosis in Europe: an updated review on a growing public health issue. <a target="_blank" rel="noopener" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10122224/">Vector-Borne and Zoonotic Diseases, 2023</a>.</li>
+        <li id="s26">Collignon PJ, Lum GD, Robson JMB. Does Lyme disease exist in Australia? <a target="_blank" rel="noopener" href="https://www.mja.com.au/journal/2016/205/9/does-lyme-disease-exist-australia">Medical Journal of Australia, 2016</a>.</li>
+        <li id="s27">US CDC. <a target="_blank" rel="noopener" href="https://www.cdc.gov/lyme/faq/">Lyme disease frequently asked questions</a>.</li>
+        <li id="s28">US CDC. <a target="_blank" rel="noopener" href="https://www.cdc.gov/lyme/signs-symptoms/">Signs and symptoms of untreated Lyme disease</a>.</li>
+        <li id="s29">US CDC. <a target="_blank" rel="noopener" href="https://www.cdc.gov/lyme/media/pdfs/2026/09/CDC-NCEZID_Lyme-Rack-Brochure_Final_508Remediated.pdf">Lyme disease</a> (patient brochure). Revised September 2026.</li>
+        <li id="s30">US CDC. <a target="_blank" rel="noopener" href="https://www.cdc.gov/lyme/data-research/facts-stats/index.html">Lyme disease surveillance and data</a>.</li>
+        <li id="s31">Pfizer and Valneva. <a target="_blank" rel="noopener" href="https://www.pfizer.com/news/press-release/press-release-detail/pfizer-and-valneva-announce-lyme-disease-vaccine-candidate">Lyme disease vaccine candidate demonstrates strong efficacy in Phase 3 VALOR trial</a>. Press release, March 2026.</li>
+        <li id="s32">Healio. <a target="_blank" rel="noopener" href="https://www.healio.com/news/infectious-disease/20260324/pfizer-will-seek-approval-for-its-lyme-disease-vaccine">Pfizer will seek approval for its Lyme disease vaccine</a>. March 2026.</li>
+        <li id="s33">BioPharm International. <a target="_blank" rel="noopener" href="https://www.biopharminternational.com/view/valneva-and-pfizer-s-lyme-disease-vaccine-lb6v-moves-toward-2027-regulatory-decisions">Valneva and Pfizer's Lyme disease vaccine LB6V moves toward 2027 regulatory decisions</a>. November 2026.</li>
+        <li id="s34">Lantos PM, Rumbaugh J, Bockenstedt LK, et al. Clinical practice guidelines by the IDSA, AAN and ACR: 2020 guidelines for the prevention, diagnosis and treatment of Lyme disease. <a target="_blank" rel="noopener" href="https://academic.oup.com/cid/article/72/1/e1/5899116">Clinical Infectious Diseases, 2021</a>.</li>
+        <li id="s35">Australian Government Department of Health. <a target="_blank" rel="noopener" href="https://www.cdc.gov.au/system/files/2025-09/debilitating-symptom-complexes-attributed-to-ticks-dscatt-clinical-pathway_0.docx">Debilitating Symptom Complexes Attributed to Ticks (DSCATT) Clinical Pathway</a>. October 2020.</li>
+        <li id="s36">Senate Community Affairs References Committee. <a target="_blank" rel="noopener" href="https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Community_Affairs/Tick-bornediseases/Report/Chapter_2_-_Research_and_guidelines">Access to diagnosis and treatment for people in Australia with tick-borne diseases</a>. Report, March 2025.</li>
+        <li id="s37">Russell RC, Doggett SL, Munro R, et al. Lyme disease: a search for a causative agent in ticks in south-eastern Australia. <a target="_blank" rel="noopener" href="https://www.cambridge.org/core/product/37811EFEFB9B7103D056E48FD6B346C2">Epidemiology and Infection, 1994</a>.</li>
+        <li id="s38">Loh SM, Gillett A, Ryan U, Irwin P, Oskam C. Molecular characterization of 'Candidatus Borrelia tachyglossi' in echidna ticks, <i>Bothriocroton concolor</i>. <a target="_blank" rel="noopener" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5817193/">International Journal of Systematic and Evolutionary Microbiology, 2017</a>.</li>
+        <li id="s39">InSight+ (Medical Journal of Australia). <a target="_blank" rel="noopener" href="https://insightplus.mja.com.au/2016/42/there-is-no-locally-acquired-lyme-disease">There is no locally acquired Lyme disease</a>. 2016.</li>
+        <li id="s40">Australian Government. <a target="_blank" rel="noopener" href="https://www.health.gov.au/sites/default/files/2025-11/australian-government-response-to-the-senate-community-affairs-references-committee-report-access-to-diagnosis-and-treatment-for-tick-borne-diseases.pdf">Response to the Senate Community Affairs References Committee report on tick-borne diseases</a>. October 2025, tabled November 2025.</li>
+        <li id="s41">The Medical Republic. <a target="_blank" rel="noopener" href="https://www.medicalrepublic.com.au/?p=114069">Gaslighting and cults: our baffling relationship with tick-borne diseases</a>. January 2025.</li>
+        <li id="s42">Haisman-Welsh R, Marshall C, Van P, Hooper C, Houliston P. <a target="_blank" rel="noopener" href="https://www.cdc.gov.au/system/files/2025-09/literature-review-to-support-the-debilitating-symptom-complexes-attributed-to-ticks-dscatt-clinical-pathway.pdf">A literature review to support the DSCATT Clinical Pathway</a>. Department of Health, 2020.</li>
+        <li id="s43">The Medical Republic. <a target="_blank" rel="noopener" href="https://www.medicalrepublic.com.au/?p=115730">Tick-borne diseases inquiry makes seven recommendations</a>. 2025.</li>
+        <li id="s44">European Centre for Disease Prevention and Control. <a target="_blank" rel="noopener" href="https://www.ecdc.europa.eu/en/tick-borne-encephalitis">Tick-borne encephalitis</a>.</li>
+        <li id="s45">Hills SL, Poehling KA, Chen WH, Staples JE. Tick-borne encephalitis vaccine: recommendations of the Advisory Committee on Immunization Practices. <a target="_blank" rel="noopener" href="https://www.cdc.gov/mmwr/volumes/72/rr/rr7205a1.htm">MMWR Recommendations and Reports, 2023</a>.</li>
+        <li id="s46">US CDC. <a target="_blank" rel="noopener" href="https://stacks.cdc.gov/view/cdc/57888">Rocky Mountain spotted fever: treat early</a> (clinician quick reference).</li>
+        <li id="s47">US CDC. <a target="_blank" rel="noopener" href="https://stacks.cdc.gov/view/cdc/57890">Timeline of Rocky Mountain spotted fever signs and symptoms</a>.</li>
+        <li id="s48">US CDC. <a target="_blank" rel="noopener" href="https://www.cdc.gov/rocky-mountain-spotted-fever/hcp/clinical-care/">Clinical care of Rocky Mountain spotted fever</a>.</li>
+        <li id="s49">US CDC. <a target="_blank" rel="noopener" href="https://stacks.cdc.gov/view/cdc/121111">Tickborne diseases of the United States: a reference manual for healthcare providers</a>. 6th edition, 2022.</li>
+        <li id="s50">US CDC. <a target="_blank" rel="noopener" href="https://www.cdc.gov/babesiosis/about/">About babesiosis</a>.</li>
+        <li id="s51">US CDC. <a target="_blank" rel="noopener" href="https://www.cdc.gov/powassan/symptoms-diagnosis-treatment/index.html">Powassan: symptoms, diagnosis and treatment</a>.</li>
+        <li id="s52">World Health Organization. <a target="_blank" rel="noopener" href="https://www.who.int/news-room/fact-sheets/detail/crimean-congo-haemorrhagic-fever">Crimean-Congo haemorrhagic fever</a> (fact sheet). 2025.</li>
+        <li id="s53">US CDC. <a target="_blank" rel="noopener" href="https://www.cdc.gov/media/releases/2023/p0727-emerging-tick-bites.html">Emerging tick bite-associated meat allergy potentially affects thousands</a>. July 2023.</li>
+        <li id="s54">Australian Government Department of Health. <a target="_blank" rel="noopener" href="https://www.cdc.gov.au/system/files/2025-09/prevention-of-tick-bites-in-australia_0.docx">Prevention of tick bites in Australia</a> (factsheet).</li>
+        <li id="s55">US CDC. <a target="_blank" rel="noopener" href="https://www.cdc.gov/ticks/prevention/index.html">Preventing tick bites</a>.</li>
+      </ol>
+    </details>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <div class="eyebrow">Remember one line</div>
+    <h2>Freeze it. Don't squeeze it.</h2>
+    <p class="lede">Kill the tick where it is, let it drop off, and write down the date. Then watch for a few weeks, and get help fast if anything on the red list appears.</p>
+    <div class="jump-row">
+      <a class="mode-pill mp-b" href="#now"><svg><use href="#ic-snow"/></svg>Bitten now</a>
+      <a class="mode-pill mp-l" href="#causes"><svg><use href="#ic-bug"/></svg>What ticks cause</a>
+      <a class="mode-pill mp-c" href="#bnote"><svg><use href="#ic-book"/></svg>Bite note</a>
+      <a class="mode-pill mp-k" href="#ask"><svg><use href="#ic-chat"/></svg>Questions to ask</a>
+    </div>
+    <p class="companion-row"><a class="companion" href="/walking">Heading out on bush walks? See the walking <span class="nw">guide<svg><use href="#ic-arrow"/></svg></span></a></p>
+  </div>
+</section>
+</main>
+
+<footer class="sd-foot">
+  <a class="sd-logo" href="https://www.selfdriven.health/" aria-label="selfdriven.health home"><span class="markdots" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>selfdriven<em>.health</em></span></a>
+  <div class="sd-tag">Feel · Grow · Move</div>
+  <nav class="sd-more" aria-label="More guides"><a href="https://www.selfdriven.health/restless-legs"><i style="background:var(--chill-bright)"></i>Restless legs</a><a href="https://www.selfdriven.health/neurological-overlap"><i style="background:var(--curious)"></i>Neurological overlap</a><a href="https://www.selfdriven.health/vagus-nerve"><i style="background:var(--chill-bright)"></i>Vagus nerve</a><a href="https://www.selfdriven.health/the-undertow"><i style="background:var(--caring)"></i>The undertow</a><a href="https://www.selfdriven.health/depression"><i style="background:var(--chill-bright)"></i>Depression</a><a href="https://www.selfdriven.health/fascia"><i style="background:var(--constructive)"></i>Fascia</a><a href="https://www.selfdriven.health/walking"><i style="background:var(--constructive)"></i>Walking</a><a href="https://www.selfdriven.health/anti-inflammatory"><i style="background:var(--constructive)"></i>Anti-inflammatory</a><a href="https://www.selfdriven.health/protocols"><i style="background:var(--curious)"></i>Protocols</a><a href="https://www.selfdriven.health/#guides"><i style="background:var(--caring)"></i>All guides</a></nav>
+  <div class="sd-divider"></div>
+  <div class="sd-init">Companion to <a href="https://selfdriven.you" target="_blank" rel="noopener">selfdriven.you</a></div>
+  <div class="sd-init">An initiative of the <a href="https://selfdriven.foundation" target="_blank" rel="noopener">selfdriven Foundation</a></div>
+  <p class="sd-note"><b>Plain language, evidence-checked, and not medical advice.</b> This guide can't diagnose a tick-borne illness or allergy. Talk to your GP, pharmacist or specialist about your own situation. In an emergency, call 000.</p>
+</footer>
+
+<script>
+/* bitten now: route picker */
+(function(){
+  var btns = document.querySelectorAll('.rt');
+  var panels = document.querySelectorAll('[data-panel]');
+  Array.prototype.forEach.call(btns, function(b){
+    b.addEventListener('click', function(){
+      var r = b.getAttribute('data-route');
+      Array.prototype.forEach.call(btns, function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      Array.prototype.forEach.call(panels, function(p){ p.hidden = p.getAttribute('data-panel') !== r; });
+    });
+  });
+})();
+
+/* overseas: region filter */
+(function(){
+  var btns = document.querySelectorAll('.rf');
+  var cards = document.querySelectorAll('#ogrid .ocard');
+  var out = document.getElementById('rcount');
+  Array.prototype.forEach.call(btns, function(b){
+    b.addEventListener('click', function(){
+      var r = b.getAttribute('data-r'), n = 0;
+      Array.prototype.forEach.call(btns, function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      Array.prototype.forEach.call(cards, function(c){
+        var show = r === 'all' || c.getAttribute('data-r').split(' ').indexOf(r) > -1;
+        c.hidden = !show; if (show) n++;
+      });
+      out.textContent = n + (n === 1 ? ' condition' : ' conditions');
+    });
+  });
+})();
+
+/* tick check */
+(function(){
+  var spots = Array.prototype.slice.call(document.querySelectorAll('#bSpots .q'));
+  var count = document.getElementById('bCount'), bar = document.getElementById('bBar'), done = document.getElementById('bDone');
+  function update(){
+    var n = spots.filter(function(s){ return s.getAttribute('aria-pressed') === 'true'; }).length;
+    count.textContent = n + ' of ' + spots.length;
+    bar.style.width = (n / spots.length * 100) + '%';
+    if (n === spots.length) done.innerHTML = '<b>All clear.</b> Found one? Go back to <a href="#now">Bitten now</a>.';
+    else if (n === 0) done.textContent = 'Start with the hair and ears.';
+    else done.textContent = (spots.length - n) + ' to go.';
+  }
+  spots.forEach(function(s){ s.addEventListener('click', function(){ s.setAttribute('aria-pressed', s.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); update(); }); });
+  document.getElementById('bReset').addEventListener('click', function(){ spots.forEach(function(s){ s.setAttribute('aria-pressed', 'false'); }); update(); });
+})();
+
+/* bite note */
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var date = $('nDate'), where = $('nWhere'), body = $('nBody'), tick = $('nTick'), how = $('nHow');
+  var feels = Array.prototype.slice.call(document.querySelectorAll('#nFeels .feel'));
+  var watch = $('nWatch'), out = $('nOut'), urgent = $('nUrgent');
+  var PLACE = {east:'East coast of Australia', aus:'Elsewhere in Australia', na:'North America', eu:'Europe', as:'Asia', af:'Africa or Middle East'};
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+  function iso(d){ return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+  function fmt(d){ try { return d.toLocaleDateString('en-AU', {weekday:'short', day:'numeric', month:'short', year:'numeric'}); } catch(e){ return iso(d); } }
+  function short(d){ try { return d.toLocaleDateString('en-AU', {day:'numeric', month:'short'}); } catch(e){ return iso(d); } }
+  function add(d, n){ var x = new Date(d.getTime()); x.setDate(x.getDate() + n); return x; }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  date.value = iso(new Date());
+  function build(){
+    var d = date.value ? new Date(date.value + 'T12:00:00') : new Date();
+    if (isNaN(d.getTime())) d = new Date();
+    var w = where.value, abroad = ['na','eu','as','af'].indexOf(w) > -1;
+    var picked = feels.filter(function(f){ return f.getAttribute('aria-pressed') === 'true'; });
+    urgent.hidden = !picked.some(function(f){ return f.getAttribute('data-urgent'); });
+    var rows = [
+      {c:'var(--caring)', d:'From ' + short(d), s:'first week', t:'<b>Weakness, an unsteady walk, a drooping face</b>, or a child who goes quiet or won’t eat. Call 000.', p:'First week: weakness, unsteady walk, drooping face, or a child who goes quiet or won’t eat. Call 000.'},
+      {c:'var(--chill-bright)', d:short(add(d, 3)) + ' – ' + short(add(d, 14)), s:'days 3 to 14', t:'<b>Fever, headache, rash, swollen glands or a dark scab</b> at the bite. Spotted fevers usually show up 7 to 14 days after.', p:'Days 3 to 14: fever, headache, rash, swollen glands or a dark scab at the bite (spotted fevers).'}
+    ];
+    if (abroad) rows.push({c:'var(--chill-bright)', d:short(add(d, 3)) + ' – ' + short(add(d, 30)), s:'days 3 to 30', t:'<b>An expanding red rash, fever or aches.</b> Lyme and other overseas tick infections can take up to a month. Mention where you were.', p:'Days 3 to 30: expanding red rash, fever or aches (Lyme and other overseas tick infections). Mention the travel.'});
+    rows.push({c:'var(--curious)', d:'Weeks to months', s:'any time', t:'<b>Hives, swelling or gut upset 3 to 6 hours after eating red meat.</b> Ask about mammalian meat allergy.', p:'Weeks to months: hives, swelling or gut upset 3 to 6 hours after eating red meat (mammalian meat allergy).'});
+    watch.innerHTML = rows.map(function(r){ return '<div class="wrow" style="--c:' + r.c + '"><div class="wd">' + esc(r.d) + '<small>' + r.s + '</small></div><p>' + r.t + '</p></div>'; }).join('');
+    var lines = [
+      'TICK BITE NOTE',
+      'Date of bite: ' + fmt(d),
+      'Where: ' + PLACE[w],
+      'On the body: ' + (body.value.trim() || 'not recorded'),
+      'Tick: ' + tick.value,
+      'Dealt with: ' + how.value,
+      'Since then: ' + (picked.length ? picked.map(function(f){ return f.getAttribute('data-s'); }).join(', ') : 'nothing noticed yet'),
+      'Watch until: ' + fmt(add(d, abroad ? 30 : 21)),
+      '',
+      'Watch for:'
+    ].concat(rows.map(function(r){ return '- ' + r.p; }));
+    if (how.value === 'Still attached') lines.push('', 'The tick is still attached. If it can’t be frozen, see a doctor. With a known tick allergy, get urgent help.');
+    lines.push('', 'From selfdriven.health/tick-borne-diseases. Not medical advice.');
+    out.value = lines.join('\n');
+  }
+  [date, where, body, tick, how].forEach(function(el){ el.addEventListener('input', build); el.addEventListener('change', build); });
+  feels.forEach(function(f){ f.addEventListener('click', function(){ f.setAttribute('aria-pressed', f.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); build(); }); });
+  build();
+  $('nCopy').addEventListener('click', function(){ copyText(out.value, $('nMsg'), out); });
+})();
+
+/* copy helper + questions */
+function copyText(text, msg, ta){
+  function ok(){ msg.textContent = 'Copied.'; setTimeout(function(){ msg.textContent = ''; }, 2400); }
+  function fallback(){ if (ta) { ta.hidden = false; ta.value = text; ta.focus(); ta.select(); try { if (document.execCommand('copy')) { ok(); return; } } catch(e){} } msg.textContent = 'Select the text and copy it.'; }
+  try { if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(ok, fallback); return; } } catch(e){}
+  fallback();
+}
+(function(){
+  var btn = document.getElementById('qCopy'); if (!btn) return;
+  btn.addEventListener('click', function(){
+    var items = document.querySelectorAll('#qlist li');
+    var text = 'Questions about a tick bite\n' + Array.prototype.map.call(items, function(li, i){
+      var div = li.querySelector('div'); var span = div.querySelector('span');
+      var q = div.childNodes[0].textContent.trim();
+      return (i + 1) + '. ' + q + (span ? ' (' + span.textContent.trim() + ')' : '');
+    }).join('\n');
+    copyText(text, document.getElementById('qmsg'), document.getElementById('qOut'));
+  });
+})();
+</script>
+<script>
+/* selfdriven.health chrome: cursor + logo dot wave */
+(function(){
+  var cur = document.getElementById('cur');
+  if (cur && window.matchMedia && window.matchMedia('(hover:hover) and (pointer:fine)').matches) {
+    var HOT = 'a,button,label,summary,select,input,textarea,[role="button"],[role="tab"]';
+    document.addEventListener('mousemove', function(e){ cur.classList.add('on'); cur.style.transform = 'translate(' + e.clientX + 'px,' + e.clientY + 'px)'; }, {passive:true});
+    document.addEventListener('mouseover', function(e){ var t = e.target; if (!t || !t.closest) return; cur.classList.toggle('big', !!t.closest(HOT)); });
+    document.documentElement.addEventListener('mouseleave', function(){ cur.classList.remove('on'); });
+  }
+  var dotsList = document.querySelectorAll('.sd-nav .markdots, .sd-foot .markdots');
+  Array.prototype.forEach.call(dotsList, function(dots){
+    function wave(){ dots.classList.remove('wave'); void dots.offsetWidth; dots.classList.add('wave'); }
+    if (dots.closest('.sd-nav')) { if (document.readyState === 'complete') wave(); else window.addEventListener('load', wave); }
+    (dots.parentNode || dots).addEventListener('mouseenter', wave);
+  });
+})();
+</script>
+</body>
+</html>
