@@ -11,7 +11,7 @@ permalink: /supplements
 <style>:root{color-scheme:dark}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%2309090f%27/%3E%3Ccircle cx=%2721%27 cy=%2721%27 r=%279%27 fill=%27%23f5c842%27/%3E%3Ccircle cx=%2743%27 cy=%2721%27 r=%279%27 fill=%27%23ff5f7e%27/%3E%3Ccircle cx=%2721%27 cy=%2743%27 r=%279%27 fill=%27%237b6cff%27/%3E%3Ccircle cx=%2743%27 cy=%2743%27 r=%279%27 fill=%27%2300e5a0%27/%3E%3C/svg%3E">
 <title>Supplement run sheet - selfdriven Health</title>
-<meta name="description" content="A daily run sheet for ten supplements from two popular stacks, the Huberman thread and the Human Optimization Protocol deck: timed to your day, checked against Australian limits, with the deck's claims graded by evidence and a test-first loop in Australian units.">
+<meta name="description" content="A daily run sheet for eleven supplements from two popular stacks, the Huberman thread and the Human Optimization Protocol deck: timed to your day, checked against Australian limits, with the deck's claims graded by evidence and a test-first loop in Australian units.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500;600&display=swap">
@@ -178,7 +178,6 @@ button{font:inherit;color:inherit}
 .caution{background:var(--warn-dim);border-radius:12px;padding:10px 12px;font-size:13.5px;line-height:1.55}
 .caution b{color:var(--warn);font-weight:700}
 .card.meta{background:var(--surface);border-style:dashed;align-self:start}
-@media (min-width:1040px){.card.meta{grid-column:span 2}}
 .meta-body{display:grid;gap:12px}
 .card.meta p{font-size:14px;color:var(--muted);line-height:1.65}
 .card.meta p strong{color:var(--text);font-weight:600}
@@ -226,6 +225,8 @@ button{font:inherit;color:inherit}
 .stk[aria-pressed="true"] .bx{background:var(--accent);border-color:var(--accent)}
 .stk[aria-pressed="true"] .bx svg{opacity:1}
 .sheet-empty{padding:22px 20px;font-size:14px;color:var(--muted)}
+.sheet-warn{margin:0 20px 14px;padding:10px 12px;border-radius:12px;background:var(--caring-dim);border:1px solid rgba(255,95,126,.22);font-size:13.5px;line-height:1.55}
+.sheet-warn b{color:var(--caring);font-weight:700}
 
 /* deck range on the vitamin D scale */
 .scale .range.deck{top:3px;bottom:3px;border-radius:0;border-color:var(--chill-bright);background:repeating-linear-gradient(45deg,var(--mid-dim) 0 5px,transparent 5px 10px)}
@@ -430,9 +431,9 @@ section[id]{scroll-margin-top:84px}
 <main class="wrap" id="top">
   <section class="hero">
     <div class="hero-copy">
-      <p class="eyebrow">Daily run sheet · 10 supplements · 2 sources</p>
-      <h1>Ten supplements, <em>four cues</em>, one day.</h1>
-      <p class="lead">Two stacks are doing the rounds. A thread lists five supplements Andrew Huberman says he would keep for life. A slide deck called the Human Optimization Protocol adds glycine, psyllium and a greens powder, and says to test your blood first. This sheet puts both on your clock with two additions of ours, checks every dose against Australian and published safety limits, and lets you switch off anything your results don't call for.</p>
+      <p class="eyebrow">Daily run sheet · 11 supplements · 2 sources</p>
+      <h1>Eleven supplements, <em>four cues</em>, one day.</h1>
+      <p class="lead">Two stacks are doing the rounds. A thread lists five supplements Andrew Huberman says he would keep for life. A slide deck called the Human Optimization Protocol adds glycine, psyllium and a greens powder, and says to test your blood first. This sheet puts both on your clock with three additions of ours, checks every dose against Australian and published safety limits, and lets you switch off anything your results don't call for.</p>
       <div class="units" aria-label="Units used">
         <span class="chip">1 µg vitamin D = 40 IU</span>
         <span class="chip">Vitamin D test: 1 ng/mL = 2.5 nmol/L</span>
@@ -482,6 +483,7 @@ section[id]{scroll-margin-top:84px}
       <h2 id="sheetH">Run sheet</h2>
       <p class="mono" id="sheetNote">Times follow your settings · tick each item when taken</p>
     </div>
+    <p class="sheet-warn" id="mgWarn" role="status" hidden></p>
     <div class="cols" aria-hidden="true"><span>Time</span><span>Cue</span><span>Item · your dose</span></div>
     <ol class="cues" id="cues"></ol>
   </section>
@@ -560,20 +562,20 @@ section[id]{scroll-margin-top:84px}
 
   <section aria-labelledby="fiveH">
     <div class="sec-head">
-      <p class="eyebrow">The ten</p>
+      <p class="eyebrow">The eleven</p>
       <h2 id="fiveH">What each source says, and what to check</h2>
-      <p>#1 to #5 follow the thread's order. Glycine, psyllium and the greens powder come from the deck. L-glutamine and CoQ10 are selfdriven.health additions. Edit "Your dose" and the run sheet updates.</p>
+      <p>#1 to #5 follow the thread's order. Glycine, psyllium and the greens powder come from the deck. Magnesium L-threonate, L-glutamine and CoQ10 are selfdriven.health additions. Edit "Your dose" and the run sheet updates.</p>
       <p class="src-legend"><span><i class="sdot th"></i>Thread says</span><span><i class="sdot dk"></i>Deck says</span><span><i class="sdot ad"></i>Added here</span></p>
     </div>
     <div class="cards">
       <article class="card" aria-labelledby="c-mg">
-        <div class="card-top"><span class="rank">#1 in the thread · in the deck</span><h3 id="c-mg">Magnesium</h3><p class="form">Glycinate (bisglycinate) or threonate</p></div>
+        <div class="card-top"><span class="rank">#1 in the thread · in the deck</span><h3 id="c-mg">Magnesium</h3><p class="form">Glycinate (bisglycinate)</p></div>
         <dl class="rows">
           <div><dt>Thread says</dt><dd class="thread">Glycinate, as part of his sleep routine. No dose given.</dd></div>
           <div><dt>Deck says</dt><dd class="thread deck">Glycinate, 200 to 400 mg at night, or in the morning before a high-stress day. Avoid citrate for sleep.</dd></div>
           <div><dt>Reference</dt><dd>Australian upper limit from supplements: <span class="num">350 mg/day</span> elemental, so the deck's top dose is over it. Magnesium from food doesn't count toward the limit. For sleep, three small trials in older adults with insomnia found people fell asleep about 17 minutes faster, on low-quality evidence.</dd></div>
           <div><dt><label for="dose-mg">Your dose</label></dt><dd><input class="dose-in" id="dose-mg" data-id="mg" type="text" autocomplete="off"></dd></div>
-          <div><dt>Take</dt><dd>30 to 60 minutes before lights out. If you add a morning dose on a hard day, keep the day's total at or under 350 mg.</dd></div>
+          <div><dt>Take</dt><dd>30 to 60 minutes before lights out. If you add a morning dose on a hard day, or also take threonate, keep the day's total at or under 350 mg.</dd></div>
           <div><dt>Label check</dt><dd>Labels often show the compound weight. <span class="num">1,000 mg</span> of magnesium glycinate is about <span class="num">140 mg</span> elemental. Look for "equiv. magnesium".</dd></div>
         </dl>
         <p class="caution"><b>Caution.</b> Loose stools mean the dose is too high. With kidney disease, ask your GP first. Keep it 2 hours apart from some antibiotics and osteoporosis tablets.</p>
@@ -712,6 +714,18 @@ section[id]{scroll-margin-top:84px}
         <p class="caution"><b>Caution.</b> On warfarin, it can weaken the effect, so don't start or stop it without your GP rechecking your INR. Tell your GP if you take blood pressure or diabetes medicine, or are having chemotherapy or radiation. Statins lower your body's CoQ10, but muscle aches on a statin need a GP check first.</p>
       </article>
 
+      <article class="card" aria-labelledby="c-mt">
+        <div class="card-top"><span class="rank ad">Added here · not in either list</span><h3 id="c-mt">Magnesium L-threonate</h3><p class="form">Magnesium bound to L-threonic acid</p></div>
+        <dl class="rows">
+          <div><dt>Sources say</dt><dd class="thread none">Not in the thread or the deck, which both pick glycinate. Huberman's own sleep toolkit lists 145 mg threonate or 200 mg bisglycinate, 30 to 60 minutes before sleep.</dd></div>
+          <div><dt>Reference</dt><dd>Its selling point is that it raises magnesium in the brain, shown mainly in rats. Human trials are few and small. In 80 adults aged 35 to 55 with poor sleep, <span class="num">1 g/day</span> (about 75 mg elemental) for 3 weeks improved sleep questionnaires and ring-tracked sleep scores; the ingredient's supplier funded it. In 100 Perth adults aged 18 to 45, <span class="num">2 g/day</span> (145 mg elemental) for 6 weeks gave a small edge on a cognition score, but ring-tracked sleep didn't differ from placebo. A 2016 trial in 44 adults aged 50 to 70 with cognitive impairment was funded by the developer's company. No trial compares it with glycinate.</dd></div>
+          <div><dt><label for="dose-mt">Your dose</label></dt><dd><input class="dose-in" id="dose-mt" data-id="mt" type="text" autocomplete="off"></dd></div>
+          <div><dt>Take</dt><dd>30 to 60 minutes before lights out, instead of glycinate or with a smaller glycinate dose. Both count toward the same <span class="num">350 mg/day</span> supplement limit, and the run sheet warns you if your two doses go over it. Off by default; switch it on under "On my sheet".</dd></div>
+          <div><dt>Label check</dt><dd>Threonate is only about 7 to 8% magnesium by weight. <span class="num">2 g</span> of the compound gives about <span class="num">145 mg</span> elemental, often spread over 3 capsules. Look for "equiv. magnesium".</dd></div>
+        </dl>
+        <p class="caution"><b>Caution.</b> It costs several times more per mg of magnesium than glycinate, for unproven extra benefit. An upset stomach or loose stools mean the dose is too high. With kidney disease, ask your GP first. Keep it 2 hours apart from some antibiotics and osteoporosis tablets.</p>
+      </article>
+
       <article class="card meta" aria-labelledby="c-src">
         <div class="card-top"><span class="rank">Source check</span><h3 id="c-src">Where these lists come from</h3></div>
         <div class="meta-body">
@@ -824,6 +838,10 @@ section[id]{scroll-margin-top:84px}
       <li>Johnson GH, Fritsche K. <a href="https://pubmed.ncbi.nlm.nih.gov/22889633/" target="_blank" rel="noopener">Effect of dietary linoleic acid on markers of inflammation in healthy persons: a systematic review of randomized controlled trials</a>. Journal of the Academy of Nutrition and Dietetics, 2012.</li>
       <li>Goldberg RJ, Katz J. <a href="https://pubmed.ncbi.nlm.nih.gov/17335973/" target="_blank" rel="noopener">A meta-analysis of the analgesic effects of omega-3 polyunsaturated fatty acid supplementation for inflammatory joint pain</a>. Pain, 2007.</li>
       <li>Ottestad I et al. <a href="https://pubmed.ncbi.nlm.nih.gov/22136711/" target="_blank" rel="noopener">Oxidised fish oil does not influence established markers of oxidative stress in healthy human subjects: a randomised controlled trial</a>. British Journal of Nutrition, 2012.</li>
+      <li>Huberman A. <a href="https://hubermanlab.com/toolkit-for-sleep" target="_blank" rel="noopener">Toolkit for Sleep</a>. Huberman Lab (145 mg magnesium threonate or 200 mg bisglycinate).</li>
+      <li>Hausenblas HA et al. <a href="https://pubmed.ncbi.nlm.nih.gov/39252819/" target="_blank" rel="noopener">Magnesium-L-threonate improves sleep quality and daytime functioning in adults with self-reported sleep problems: a randomized controlled trial</a>. Sleep Medicine: X, 2024.</li>
+      <li><a href="https://doi.org/10.3389/fnut.2025.1729164" target="_blank" rel="noopener">The effects of magnesium L-threonate on cognitive performance and sleep quality in adults: a randomised, double-blind, placebo-controlled trial</a>. Frontiers in Nutrition, 2026.</li>
+      <li>Liu G et al. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4927823/" target="_blank" rel="noopener">Efficacy and safety of MMFS-01, a synapse density enhancer, for treating cognitive impairment in older adults</a>. Journal of Alzheimer's Disease, 2016.</li>
       <li>Davis DR, Epp MD, Riordan HD. <a href="https://pubmed.ncbi.nlm.nih.gov/15637215/" target="_blank" rel="noopener">Changes in USDA food composition data for 43 garden crops, 1950 to 1999</a>. Journal of the American College of Nutrition, 2004.</li>
     </ol>
   </section>
@@ -846,8 +864,8 @@ section[id]{scroll-margin-top:84px}
   var KEY = 'sdh-runsheet-v1';
   var DEFAULTS = {
     settings: { wake:'06:30', focus:'09:00', dinner:'18:30', bed:'22:30', active:true },
-    doses: { mg:'200 mg elemental', o3:'1,000 mg EPA', d3:'2,000 IU (50 µg)', ag:'300 mg', cr:'5 g', glam:'5 g', gl:'5 g', cq:'100 mg', gy:'3 g', ps:'10 g (about 2 tbsp husk)', gr:'1 serve, per label' },
-    on: {},
+    doses: { mg:'200 mg elemental', o3:'1,000 mg EPA', d3:'2,000 IU (50 µg)', ag:'300 mg', cr:'5 g', glam:'5 g', gl:'5 g', cq:'100 mg', gy:'3 g', ps:'10 g (about 2 tbsp husk)', gr:'1 serve, per label', mt:'145 mg elemental (about 2 g threonate)' },
+    on: { mt:false },
     log: {}
   };
   /* what can be switched on or off; src: th = thread, dk = deck, ad = added here */
@@ -861,7 +879,8 @@ section[id]{scroll-margin-top:84px}
     { key:'ps', name:'Psyllium', src:['dk'] },
     { key:'gr', name:'Greens or multi', src:['dk'] },
     { key:'gl', name:'L-glutamine', src:['ad'] },
-    { key:'cq', name:'CoQ10', src:['ad'] }
+    { key:'cq', name:'CoQ10', src:['ad'] },
+    { key:'mt', name:'Mg threonate', src:['ad'] }
   ];
   var SRC_LABEL = { th:'the thread', dk:'the deck' };
   var SUPPS = [
@@ -874,6 +893,7 @@ section[id]{scroll-margin-top:84px}
     { id:'ag', key:'ag', name:'Alpha-GPC', cue:'focus', situational:true },
     { id:'ps', key:'ps', name:'Psyllium husk', cue:'dinner', note:'in a full glass of water, 2 hours apart from medicines' },
     { id:'mg', key:'mg', name:'Magnesium glycinate', cue:'bed' },
+    { id:'mt', key:'mt', name:'Magnesium L-threonate', cue:'bed', note:'counts toward the same 350 mg limit as glycinate' },
     { id:'gy', key:'gy', name:'Glycine', cue:'bed' },
     { id:'gl', key:'gl', name:'L-glutamine', cue:'bed' }
   ];
@@ -946,7 +966,19 @@ section[id]{scroll-margin-top:84px}
     }).join('');
   }
 
+  /* elemental magnesium from supplements, against the 350 mg/day Australian UL */
+  function mgOf(id){ var m = String(state.doses[id] || '').replace(/,/g, '').match(/([\d.]+)\s*mg/i); return m ? parseFloat(m[1]) : 0; }
+  function renderMgWarn(){
+    var el = document.getElementById('mgWarn');
+    var ids = ['mg', 'mt'].filter(keyOn), total = ids.reduce(function(a, id){ return a + mgOf(id); }, 0);
+    if (total > 350) {
+      el.innerHTML = '<b>Magnesium over the limit.</b> ' + (ids.length > 1 ? 'Glycinate and threonate together come to ' : 'Your dose comes to ') + Math.round(total) + ' mg elemental, above the Australian upper limit of 350 mg a day from supplements.';
+      el.hidden = false;
+    } else { el.hidden = true; }
+  }
+
   function renderSheet(){
+    renderMgWarn();
     var log = todayLog(false), now = nowMin(), rows = schedule();
     var onCount = STACK.filter(function(t){ return keyOn(t.key); }).length;
     document.getElementById('sheetNote').textContent = 'Times follow your settings · ' + onCount + ' of ' + STACK.length + ' on your sheet · tick each item when taken';
