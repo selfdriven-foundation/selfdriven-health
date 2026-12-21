@@ -11,7 +11,7 @@ permalink: /supplements
 <style>:root{color-scheme:dark}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%2309090f%27/%3E%3Ccircle cx=%2721%27 cy=%2721%27 r=%279%27 fill=%27%23f5c842%27/%3E%3Ccircle cx=%2743%27 cy=%2721%27 r=%279%27 fill=%27%23ff5f7e%27/%3E%3Ccircle cx=%2721%27 cy=%2743%27 r=%279%27 fill=%27%237b6cff%27/%3E%3Ccircle cx=%2743%27 cy=%2743%27 r=%279%27 fill=%27%2300e5a0%27/%3E%3C/svg%3E">
 <title>Supplement run sheet - selfdriven Health</title>
-<meta name="description" content="A daily run sheet for eleven supplements from two popular stacks, the Huberman thread and the Human Optimization Protocol deck: timed to your day, checked against Australian limits, with the deck's claims graded by evidence and a test-first loop in Australian units.">
+<meta name="description" content="A daily run sheet for eleven supplements from two popular stacks, the Huberman thread and the Human Optimization Protocol deck: timed to your day, checked against Australian limits, with the deck's claims graded by evidence and a test-first loop in Australian units, plus the job each one does in the body and mind.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500;600&display=swap">
@@ -412,6 +412,65 @@ section[id]{scroll-margin-top:84px}
 .fig{fill:#2b2a36}.fig-l{stroke:#2b2a36}
 .toast{font-family:var(--display);font-weight:700}
 .refs h2{font-family:var(--display)}
+
+/* body and mind roles */
+#roles .sec-head{max-width:68ch}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sys-chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}
+.sys-chip{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--border2);background:var(--paper);color:var(--soft);font-size:13.5px;font-weight:600;cursor:pointer;transition:border-color .2s,background .2s,color .2s}
+.sys-chip small{font-family:var(--mono);font-size:11px;color:var(--muted);font-weight:500}
+.sys-chip:hover{color:var(--text);border-color:rgba(255,255,255,.3)}
+.sys-chip[aria-pressed="true"]{background:var(--accent-dim);border-color:var(--accent-strong);color:var(--text)}
+.sys-chip[aria-pressed="true"] small{color:var(--accent)}
+.sys-count{font-family:var(--mono);font-size:12px;color:var(--muted);margin-left:4px}
+.roles-layout{display:grid;gap:16px;align-items:start}
+.rmap-card{background:var(--paper);border:1px solid var(--border);border-radius:var(--r);padding:18px 18px 14px;min-width:0}
+.rmap-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 14px;margin-bottom:10px}
+.rmap-head h3{font-size:19px;font-weight:800}
+.rmap-key{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--muted)}
+.rmap-key .srck{gap:5px}
+.rmap-key>span{display:inline-flex;align-items:center;gap:6px}
+.rmap-wrap{overflow-x:auto;margin-inline:-4px}
+.rmap{border-collapse:collapse;width:100%;min-width:340px;font-size:13px}
+.rmap th,.rmap td{padding:0;border-bottom:1px solid var(--border)}
+.rmap thead th{border-bottom:1px solid var(--border2);vertical-align:bottom}
+.rmap .corner{text-align:left;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:0 6px 8px 4px}
+.sys-h{border:0;background:none;cursor:pointer;width:100%;min-height:44px;padding:4px 2px 8px;font-size:11px;font-weight:600;line-height:1.2;color:var(--muted);display:flex;align-items:flex-end;justify-content:center;text-align:center;border-radius:8px 8px 0 0}
+.sys-h:hover{color:var(--text)}
+.rmap tbody th{text-align:left;font-weight:500}
+.rmap tbody th a{display:flex;align-items:center;gap:7px;min-height:38px;padding:4px 8px 4px 4px;color:var(--text);text-decoration:none;font-size:13px;line-height:1.25}
+.rmap tbody th a:hover{color:var(--accent)}
+.srcd{display:inline-flex;gap:3px;margin-left:auto;padding-left:6px}
+.rmap td{text-align:center;width:13%}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:middle}
+.dot.main{background:var(--accent);box-shadow:0 0 0 3px var(--accent-dim)}
+.dot.also{border:2px solid var(--accent);opacity:.75}
+.rmap.filtered td[data-sys],.rmap.filtered thead th[data-sys]{opacity:.28}
+.rmap.filtered td.on,.rmap.filtered thead th.on{opacity:1;background:var(--accent-dim)}
+.rmap.filtered thead th.on .sys-h{color:var(--accent)}
+.rmap tr.dim th a{color:var(--muted2)}
+.rmap tbody tr:last-child th,.rmap tbody tr:last-child td{border-bottom:0}
+.rmap-note{font-size:12.5px;color:var(--muted);margin-top:10px;line-height:1.5}
+.role-grid{display:grid;gap:14px;min-width:0}
+@media (min-width:700px){.role-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1040px){.role-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.sys-h .hs{display:none}
+@media (max-width:699px){.sys-h .hf{display:none}.sys-h .hs{display:inline}}
+@media (min-width:700px){.rmap-card{padding:22px 24px 16px}.rmap tbody th a{font-size:14px}.rmap .corner{width:24%}}
+.role{background:var(--paper);border:1px solid var(--border);border-radius:var(--r);padding:20px;display:grid;gap:12px;align-content:start;scroll-margin-top:90px;transition:border-color .3s,box-shadow .2s}
+.role:target,.role.flash{border-color:var(--accent-strong);box-shadow:0 0 0 3px var(--accent-dim)}
+.role-top{display:grid;gap:4px}
+.role h3{font-size:21px;font-weight:800;letter-spacing:-.02em}
+.stags{display:flex;flex-wrap:wrap;gap:6px}
+.stag{font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:999px;border:1px solid var(--border2);color:var(--muted)}
+.stag.main{color:var(--accent);border-color:var(--accent-strong);background:var(--accent-dim)}
+.role .rows{gap:12px}
+.role .rows .mind dt{color:var(--chill-bright)}
+.role .rows .mind.none dd{color:var(--muted)}
+.to-card{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;color:var(--accent);text-decoration:none;justify-self:start;min-height:32px}
+.to-card:hover{text-decoration:underline}
+.card h3[id]{scroll-margin-top:90px}
+@media (max-width:499px){.srcd,.rmap-key .srck{display:none}.rmap{min-width:0}.rmap tbody th a{font-size:12.5px;padding-right:4px}.sys-h{font-size:10.5px}.rmap-card{padding:16px 12px 12px}}
 </style>
 </head>
 <body>
@@ -557,6 +616,161 @@ section[id]{scroll-margin-top:84px}
           </tr>
         </tbody>
       </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="rolesH" id="roles">
+    <div class="sec-head">
+      <p class="eyebrow">Body and mind</p>
+      <h2 id="rolesH">The job each one already has inside you</h2>
+      <p>Every item on the sheet has a day job in your body, and most of them you already make or get from food. A job isn't a reason to take more: extra mostly helps when you're low, which is why the sheet starts with a test. Pick a system to see which items work there.</p>
+    </div>
+    <div class="sys-chips" role="group" aria-label="Filter by body system">
+      <button class="sys-chip" type="button" data-sys="all" aria-pressed="true">All systems</button>
+      <button class="sys-chip" type="button" data-sys="brain" aria-pressed="false">Brain and mood <small>10</small></button>
+      <button class="sys-chip" type="button" data-sys="sleep" aria-pressed="false">Sleep and calm <small>3</small></button>
+      <button class="sys-chip" type="button" data-sys="energy" aria-pressed="false">Energy and muscle <small>8</small></button>
+      <button class="sys-chip" type="button" data-sys="heart" aria-pressed="false">Heart and blood <small>4</small></button>
+      <button class="sys-chip" type="button" data-sys="gut" aria-pressed="false">Gut <small>2</small></button>
+      <button class="sys-chip" type="button" data-sys="bones" aria-pressed="false">Bones and immunity <small>6</small></button>
+      <span class="sys-count" id="sysCount" role="status">11 items</span>
+    </div>
+    <div class="roles-layout">
+      <div class="rmap-card">
+        <div class="rmap-head"><h3>Role map</h3><p class="rmap-key"><span><span class="dot main"></span>Main job</span><span><span class="dot also"></span>Also involved</span><span class="srck"><i class="sdot th"></i>Thread <i class="sdot dk"></i>Deck <i class="sdot ad"></i>Added here</span></p></div>
+    <div class="rmap-wrap">
+      <table class="rmap" id="rmap">
+        <caption class="sr">Where each supplement works. Filled dot: main job. Ring: also involved.</caption>
+        <thead><tr><th scope="col" class="corner">Supplement</th><th scope="col" data-sys="brain"><button type="button" class="sys-h" data-sys="brain" aria-label="Show brain and mood"><span class="hf">Brain and mood</span><span class="hs">Brain</span></button></th><th scope="col" data-sys="sleep"><button type="button" class="sys-h" data-sys="sleep" aria-label="Show sleep and calm"><span class="hf">Sleep and calm</span><span class="hs">Sleep</span></button></th><th scope="col" data-sys="energy"><button type="button" class="sys-h" data-sys="energy" aria-label="Show energy and muscle"><span class="hf">Energy and muscle</span><span class="hs">Energy</span></button></th><th scope="col" data-sys="heart"><button type="button" class="sys-h" data-sys="heart" aria-label="Show heart and blood"><span class="hf">Heart and blood</span><span class="hs">Heart</span></button></th><th scope="col" data-sys="gut"><button type="button" class="sys-h" data-sys="gut" aria-label="Show gut"><span class="hf">Gut</span><span class="hs">Gut</span></button></th><th scope="col" data-sys="bones"><button type="button" class="sys-h" data-sys="bones" aria-label="Show bones and immunity"><span class="hf">Bones and immunity</span><span class="hs">Bones</span></button></th></tr></thead>
+        <tbody>
+          <tr data-id="mg" data-sys="brain sleep energy heart bones"><th scope="row"><a href="#r-mg">Magnesium<span class="srcd"><i class="sdot th" title="Thread"></i><i class="sdot dk" title="Deck"></i></span></a></th><td data-sys="brain"><span class="dot main" role="img" aria-label="Brain and mood: main job"></span></td><td data-sys="sleep"><span class="dot also" role="img" aria-label="Sleep and calm: also involved"></span></td><td data-sys="energy"><span class="dot main" role="img" aria-label="Energy and muscle: main job"></span></td><td data-sys="heart"><span class="dot also" role="img" aria-label="Heart and blood: also involved"></span></td><td data-sys="gut"></td><td data-sys="bones"><span class="dot also" role="img" aria-label="Bones and immunity: also involved"></span></td></tr>
+          <tr data-id="o3" data-sys="brain heart bones"><th scope="row"><a href="#r-o3">Omega-3<span class="srcd"><i class="sdot th" title="Thread"></i><i class="sdot dk" title="Deck"></i></span></a></th><td data-sys="brain"><span class="dot main" role="img" aria-label="Brain and mood: main job"></span></td><td data-sys="sleep"></td><td data-sys="energy"></td><td data-sys="heart"><span class="dot main" role="img" aria-label="Heart and blood: main job"></span></td><td data-sys="gut"></td><td data-sys="bones"><span class="dot also" role="img" aria-label="Bones and immunity: also involved"></span></td></tr>
+          <tr data-id="d3" data-sys="bones energy brain"><th scope="row"><a href="#r-d3">Vitamin D3<span class="srcd"><i class="sdot th" title="Thread"></i><i class="sdot dk" title="Deck"></i></span></a></th><td data-sys="brain"><span class="dot also" role="img" aria-label="Brain and mood: also involved"></span></td><td data-sys="sleep"></td><td data-sys="energy"><span class="dot also" role="img" aria-label="Energy and muscle: also involved"></span></td><td data-sys="heart"></td><td data-sys="gut"></td><td data-sys="bones"><span class="dot main" role="img" aria-label="Bones and immunity: main job"></span></td></tr>
+          <tr data-id="ag" data-sys="brain energy"><th scope="row"><a href="#r-ag">Alpha-GPC<span class="srcd"><i class="sdot th" title="Thread"></i></span></a></th><td data-sys="brain"><span class="dot main" role="img" aria-label="Brain and mood: main job"></span></td><td data-sys="sleep"></td><td data-sys="energy"><span class="dot also" role="img" aria-label="Energy and muscle: also involved"></span></td><td data-sys="heart"></td><td data-sys="gut"></td><td data-sys="bones"></td></tr>
+          <tr data-id="cr" data-sys="energy brain"><th scope="row"><a href="#r-cr">Creatine<span class="srcd"><i class="sdot th" title="Thread"></i><i class="sdot dk" title="Deck"></i></span></a></th><td data-sys="brain"><span class="dot also" role="img" aria-label="Brain and mood: also involved"></span></td><td data-sys="sleep"></td><td data-sys="energy"><span class="dot main" role="img" aria-label="Energy and muscle: main job"></span></td><td data-sys="heart"></td><td data-sys="gut"></td><td data-sys="bones"></td></tr>
+          <tr data-id="gy" data-sys="sleep brain energy bones"><th scope="row"><a href="#r-gy">Glycine<span class="srcd"><i class="sdot dk" title="Deck"></i></span></a></th><td data-sys="brain"><span class="dot main" role="img" aria-label="Brain and mood: main job"></span></td><td data-sys="sleep"><span class="dot main" role="img" aria-label="Sleep and calm: main job"></span></td><td data-sys="energy"><span class="dot also" role="img" aria-label="Energy and muscle: also involved"></span></td><td data-sys="heart"></td><td data-sys="gut"></td><td data-sys="bones"><span class="dot also" role="img" aria-label="Bones and immunity: also involved"></span></td></tr>
+          <tr data-id="ps" data-sys="gut heart"><th scope="row"><a href="#r-ps">Psyllium husk<span class="srcd"><i class="sdot dk" title="Deck"></i></span></a></th><td data-sys="brain"></td><td data-sys="sleep"></td><td data-sys="energy"></td><td data-sys="heart"><span class="dot main" role="img" aria-label="Heart and blood: main job"></span></td><td data-sys="gut"><span class="dot main" role="img" aria-label="Gut: main job"></span></td><td data-sys="bones"></td></tr>
+          <tr data-id="gr" data-sys="brain energy bones"><th scope="row"><a href="#r-gr">Greens powder or multivitamin<span class="srcd"><i class="sdot dk" title="Deck"></i></span></a></th><td data-sys="brain"><span class="dot also" role="img" aria-label="Brain and mood: also involved"></span></td><td data-sys="sleep"></td><td data-sys="energy"><span class="dot also" role="img" aria-label="Energy and muscle: also involved"></span></td><td data-sys="heart"></td><td data-sys="gut"></td><td data-sys="bones"><span class="dot also" role="img" aria-label="Bones and immunity: also involved"></span></td></tr>
+          <tr data-id="gl" data-sys="gut bones energy brain"><th scope="row"><a href="#r-gl">L-glutamine<span class="srcd"><i class="sdot ad" title="Added here"></i></span></a></th><td data-sys="brain"><span class="dot also" role="img" aria-label="Brain and mood: also involved"></span></td><td data-sys="sleep"></td><td data-sys="energy"><span class="dot also" role="img" aria-label="Energy and muscle: also involved"></span></td><td data-sys="heart"></td><td data-sys="gut"><span class="dot main" role="img" aria-label="Gut: main job"></span></td><td data-sys="bones"><span class="dot main" role="img" aria-label="Bones and immunity: main job"></span></td></tr>
+          <tr data-id="cq" data-sys="energy heart brain"><th scope="row"><a href="#r-cq">CoQ10<span class="srcd"><i class="sdot ad" title="Added here"></i></span></a></th><td data-sys="brain"><span class="dot also" role="img" aria-label="Brain and mood: also involved"></span></td><td data-sys="sleep"></td><td data-sys="energy"><span class="dot main" role="img" aria-label="Energy and muscle: main job"></span></td><td data-sys="heart"><span class="dot main" role="img" aria-label="Heart and blood: main job"></span></td><td data-sys="gut"></td><td data-sys="bones"></td></tr>
+          <tr data-id="mt" data-sys="brain sleep"><th scope="row"><a href="#r-mt">Magnesium L-threonate<span class="srcd"><i class="sdot ad" title="Added here"></i></span></a></th><td data-sys="brain"><span class="dot main" role="img" aria-label="Brain and mood: main job"></span></td><td data-sys="sleep"><span class="dot also" role="img" aria-label="Sleep and calm: also involved"></span></td><td data-sys="energy"></td><td data-sys="heart"></td><td data-sys="gut"></td><td data-sys="bones"></td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p class="rmap-note">Where each one acts in a healthy body, not proof that taking more helps. Tap a name to read its role.</p>
+      </div>
+      <div class="role-grid" id="roleGrid">
+      <article class="role" id="r-mg" data-sys="brain sleep energy heart bones" aria-labelledby="rh-mg">
+        <div class="role-top"><span class="rank">Mineral</span><h3 id="rh-mg">Magnesium</h3></div>
+        <div class="stags"><span class="stag main">Brain and mood</span><span class="stag">Sleep and calm</span><span class="stag main">Energy and muscle</span><span class="stag">Heart and blood</span><span class="stag">Bones and immunity</span></div>
+        <dl class="rows">
+          <div><dt>In your body</dt><dd>Helps more than 300 enzymes work, including those that make energy, build DNA and protein, and control blood sugar and blood pressure. It moves calcium and potassium in and out of cells, which nerve signals, muscle contraction and a steady heartbeat depend on. About half of the body's 25 g sits in bone.</dd></div>
+          <div class="mind"><dt>In your mind</dt><dd>It sits in the NMDA receptor, the brain's main switch for the excitatory messenger glutamate, and keeps it closed until a strong signal arrives. Severe deficiency shows up as tingling, cramps and personality changes, and magnesium is rated probably effective for preventing migraine.</dd></div>
+          <div><dt>Where it comes from</dt><dd>Leafy greens, legumes, nuts, seeds and whole grains. The body can't make it.</dd></div>
+        </dl>
+        <a class="to-card" href="#c-mg">Dose, evidence and cautions <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+      </article>
+      <article class="role" id="r-o3" data-sys="brain heart bones" aria-labelledby="rh-o3">
+        <div class="role-top"><span class="rank">Fatty acids · EPA and DHA</span><h3 id="rh-o3">Omega-3</h3></div>
+        <div class="stags"><span class="stag main">Brain and mood</span><span class="stag main">Heart and blood</span><span class="stag">Bones and immunity</span></div>
+        <dl class="rows">
+          <div><dt>In your body</dt><dd>Built into the membranes of your cells, where they change how flexible and permeable those membranes are. They are also turned into signalling molecules that help bring inflammation to an end once it has done its job.</dd></div>
+          <div class="mind"><dt>In your mind</dt><dd>DHA is the main polyunsaturated fat in brain cells and in the retina, and the brain's grey matter is rich in these long-chain fats.</dd></div>
+          <div><dt>Where it comes from</dt><dd>Mostly seafood. The body makes only a little from the plant omega-3 ALA: in young men about 8% becomes EPA and up to 4% DHA. Young women convert more.</dd></div>
+        </dl>
+        <a class="to-card" href="#c-o3">Dose, evidence and cautions <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+      </article>
+      <article class="role" id="r-d3" data-sys="bones energy brain" aria-labelledby="rh-d3">
+        <div class="role-top"><span class="rank">Vitamin that works as a hormone</span><h3 id="rh-d3">Vitamin D3</h3></div>
+        <div class="stags"><span class="stag">Brain and mood</span><span class="stag">Energy and muscle</span><span class="stag main">Bones and immunity</span></div>
+        <dl class="rows">
+          <div><dt>In your body</dt><dd>Lets your gut absorb calcium, and is needed for bone growth and remodelling. It also helps regulate cell growth, nerve and muscle function, immunity and inflammation.</dd></div>
+          <div class="mind"><dt>In your mind</dt><dd>The brain has vitamin D receptors and the enzyme that makes the active form, most strongly in the hypothalamus and dopamine-making neurons. Even so, supplements didn't lift mood in a large trial (see the claim check).</dd></div>
+          <div><dt>Where it comes from</dt><dd>Mostly made in your skin when UVB sunlight hits it. The liver and then the kidneys convert it to the active hormone. Food supplies little.</dd></div>
+        </dl>
+        <a class="to-card" href="#c-d3">Dose, evidence and cautions <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+      </article>
+      <article class="role" id="r-ag" data-sys="brain energy" aria-labelledby="rh-ag">
+        <div class="role-top"><span class="rank">A form of choline</span><h3 id="rh-ag">Alpha-GPC</h3></div>
+        <div class="stags"><span class="stag main">Brain and mood</span><span class="stag">Energy and muscle</span></div>
+        <dl class="rows">
+          <div><dt>In your body</dt><dd>Breaks down to choline. Choline builds the main fats in cell membranes, supplies methyl groups for metabolism, and carries fat out of the liver. Too little causes fatty liver and muscle damage.</dd></div>
+          <div class="mind"><dt>In your mind</dt><dd>Choline is needed to make acetylcholine, a messenger for memory, mood and muscle control.</dd></div>
+          <div><dt>Where it comes from</dt><dd>Your liver makes some choline, but not enough. The rest comes from food, partly as glycerophosphocholine, the compound in alpha-GPC.</dd></div>
+        </dl>
+        <a class="to-card" href="#c-ag">Dose, evidence and cautions <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+      </article>
+      <article class="role" id="r-cr" data-sys="energy brain" aria-labelledby="rh-cr">
+        <div class="role-top"><span class="rank">Energy buffer</span><h3 id="rh-cr">Creatine</h3></div>
+        <div class="stags"><span class="stag">Brain and mood</span><span class="stag main">Energy and muscle</span></div>
+        <dl class="rows">
+          <div><dt>In your body</dt><dd>About 95% is stored in skeletal muscle as phosphocreatine, which rebuilds ATP, the cell's energy currency, within seconds during sprints and heavy lifts. Around 1 to 2% breaks down each day and leaves as creatinine.</dd></div>
+          <div class="mind"><dt>In your mind</dt><dd>The brain holds a small share and uses the same buffer. Supplements raise brain creatine by only 5 to 15%, because the brain takes it up slowly.</dd></div>
+          <div><dt>Where it comes from</dt><dd>Your liver and kidneys make about half of what you need. Red meat and seafood supply the rest.</dd></div>
+        </dl>
+        <a class="to-card" href="#c-cr">Dose, evidence and cautions <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+      </article>
+      <article class="role" id="r-gy" data-sys="sleep brain energy bones" aria-labelledby="rh-gy">
+        <div class="role-top"><span class="rank">Amino acid</span><h3 id="rh-gy">Glycine</h3></div>
+        <div class="stags"><span class="stag main">Brain and mood</span><span class="stag main">Sleep and calm</span><span class="stag">Energy and muscle</span><span class="stag">Bones and immunity</span></div>
+        <dl class="rows">
+          <div><dt>In your body</dt><dd>The simplest amino acid. Besides building proteins, it goes into glutathione (a key antioxidant), bile acids, creatine, haem and DNA building blocks.</dd></div>
+          <div class="mind"><dt>In your mind</dt><dd>The main calming (inhibitory) messenger in the brainstem and spinal cord. It also has to be bound before glutamate's NMDA receptor can switch on.</dd></div>
+          <div><dt>Where it comes from</dt><dd>Your body makes it, and protein foods add more.</dd></div>
+        </dl>
+        <a class="to-card" href="#c-gy">Dose, evidence and cautions <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+      </article>
+      <article class="role" id="r-ps" data-sys="gut heart" aria-labelledby="rh-ps">
+        <div class="role-top"><span class="rank">Soluble gel-forming fibre</span><h3 id="rh-ps">Psyllium husk</h3></div>
+        <div class="stags"><span class="stag main">Heart and blood</span><span class="stag main">Gut</span></div>
+        <dl class="rows">
+          <div><dt>In your body</dt><dd>Forms a thick gel in the small intestine that traps bile acids, so the liver pulls cholesterol from the blood to make more. The gel also slows sugar absorption. Because gut bacteria barely ferment it, it holds water in the bowel and evens out both hard and loose stools.</dd></div>
+          <div class="mind none"><dt>In your mind</dt><dd>No direct role in the brain.</dd></div>
+          <div><dt>Where it comes from</dt><dd>The seed husk of <i>Plantago ovata</i>. Your body doesn't make or need it; oats and barley carry a similar gel-forming fibre.</dd></div>
+        </dl>
+        <a class="to-card" href="#c-ps">Dose, evidence and cautions <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+      </article>
+      <article class="role" id="r-gr" data-sys="brain energy bones" aria-labelledby="rh-gr">
+        <div class="role-top"><span class="rank">Vitamin and mineral mix</span><h3 id="rh-gr">Greens powder or multivitamin</h3></div>
+        <div class="stags"><span class="stag">Brain and mood</span><span class="stag">Energy and muscle</span><span class="stag">Bones and immunity</span></div>
+        <dl class="rows">
+          <div><dt>In your body</dt><dd>Tops up the vitamins and minerals your diet runs short of. It helps most when food falls short. People who already eat well gain little, and can overshoot the upper limits for some nutrients.</dd></div>
+          <div class="mind"><dt>In your mind</dt><dd>Some of its nutrients serve the nervous system: B12 is needed to build and maintain the brain and nerves. In a pooled analysis of three trials in older adults, a daily multivitamin slowed cognitive ageing by about two years over 2 to 3 years.</dd></div>
+          <div><dt>Where it comes from</dt><dd>Vegetables, fruit and whole foods. A supplement is a backup.</dd></div>
+        </dl>
+        <a class="to-card" href="#c-gr">Dose, evidence and cautions <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+      </article>
+      <article class="role" id="r-gl" data-sys="gut bones energy brain" aria-labelledby="rh-gl">
+        <div class="role-top"><span class="rank">Amino acid</span><h3 id="rh-gl">L-glutamine</h3></div>
+        <div class="stags"><span class="stag">Brain and mood</span><span class="stag">Energy and muscle</span><span class="stag main">Gut</span><span class="stag main">Bones and immunity</span></div>
+        <dl class="rows">
+          <div><dt>In your body</dt><dd>The most abundant amino acid in the body, about 80% of it held in muscle. Cells lining the gut use it as fuel ahead of glucose, immune cells burn it fast, and it carries nitrogen between organs. During severe illness the body can run short.</dd></div>
+          <div class="mind"><dt>In your mind</dt><dd>Brain cells recycle it into glutamate and GABA, the main "go" and "stop" messengers. Changing blood glutamine has little effect on brain glutamate.</dd></div>
+          <div><dt>Where it comes from</dt><dd>Muscles make most of it, and protein foods add several grams a day.</dd></div>
+        </dl>
+        <a class="to-card" href="#c-gl">Dose, evidence and cautions <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+      </article>
+      <article class="role" id="r-cq" data-sys="energy heart brain" aria-labelledby="rh-cq">
+        <div class="role-top"><span class="rank">Vitamin-like compound</span><h3 id="rh-cq">CoQ10</h3></div>
+        <div class="stags"><span class="stag">Brain and mood</span><span class="stag main">Energy and muscle</span><span class="stag main">Heart and blood</span></div>
+        <dl class="rows">
+          <div><dt>In your body</dt><dd>A link in the chain inside mitochondria that turns food into ATP. It is also a fat-soluble antioxidant in cell membranes and helps recycle vitamin E.</dd></div>
+          <div class="mind"><dt>In your mind</dt><dd>Brain cells use the same energy chain. Even so, a large trial in Parkinson's disease was stopped early because CoQ10 wasn't working.</dd></div>
+          <div><dt>Where it comes from</dt><dd>Your body makes it, and diet supplies about a quarter of what's in your blood. Tissue levels fall slowly with age. Statins lower blood levels, mainly by lowering the fats that carry it.</dd></div>
+        </dl>
+        <a class="to-card" href="#c-cq">Dose, evidence and cautions <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+      </article>
+      <article class="role" id="r-mt" data-sys="brain sleep" aria-labelledby="rh-mt">
+        <div class="role-top"><span class="rank">Mineral, brain-targeted form</span><h3 id="rh-mt">Magnesium L-threonate</h3></div>
+        <div class="stags"><span class="stag main">Brain and mood</span><span class="stag">Sleep and calm</span></div>
+        <dl class="rows">
+          <div><dt>In your body</dt><dd>Delivers magnesium for the same jobs as glycinate, though only 7 to 8% of it by weight is magnesium.</dd></div>
+          <div class="mind"><dt>In your mind</dt><dd>In rats it raised magnesium in the fluid around the brain, added synapses in the hippocampus and improved learning and memory, where ordinary magnesium salts did little. Human evidence is thin; see its card.</dd></div>
+          <div><dt>Where it comes from</dt><dd>Lab-made: magnesium bound to threonate, a compound the body also forms when it breaks down vitamin C.</dd></div>
+        </dl>
+        <a class="to-card" href="#c-mt">Dose, evidence and cautions <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+      </article>
+      </div>
     </div>
   </section>
 
@@ -843,6 +1057,26 @@ section[id]{scroll-margin-top:84px}
       <li><a href="https://doi.org/10.3389/fnut.2025.1729164" target="_blank" rel="noopener">The effects of magnesium L-threonate on cognitive performance and sleep quality in adults: a randomised, double-blind, placebo-controlled trial</a>. Frontiers in Nutrition, 2026.</li>
       <li>Liu G et al. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4927823/" target="_blank" rel="noopener">Efficacy and safety of MMFS-01, a synapse density enhancer, for treating cognitive impairment in older adults</a>. Journal of Alzheimer's Disease, 2016.</li>
       <li>Davis DR, Epp MD, Riordan HD. <a href="https://pubmed.ncbi.nlm.nih.gov/15637215/" target="_blank" rel="noopener">Changes in USDA food composition data for 43 garden crops, 1950 to 1999</a>. Journal of the American College of Nutrition, 2004.</li>
+      <li>NIH Office of Dietary Supplements. <a href="https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/" target="_blank" rel="noopener">Magnesium: fact sheet for health professionals</a>.</li>
+      <li>Kirkland AE, Sarlo GL, Holton KF. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6024559/" target="_blank" rel="noopener">The role of magnesium in neurological disorders</a>. Nutrients, 2018.</li>
+      <li>Hansen KB et al. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6080888/" target="_blank" rel="noopener">Structure, function, and allosteric modulation of NMDA receptors</a>. Journal of General Physiology, 2018 (magnesium block; glutamate and glycine as co-agonists).</li>
+      <li>Linus Pauling Institute. <a href="https://lpi.oregonstate.edu/mic/other-nutrients/essential-fatty-acids" target="_blank" rel="noopener">Essential fatty acids</a>. Micronutrient Information Center.</li>
+      <li>NIH Office of Dietary Supplements. <a href="https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/" target="_blank" rel="noopener">Vitamin D: fact sheet for health professionals</a>.</li>
+      <li>Eyles DW et al. <a href="https://pubmed.ncbi.nlm.nih.gov/15589699/" target="_blank" rel="noopener">Distribution of the vitamin D receptor and 1α-hydroxylase in human brain</a>. Journal of Chemical Neuroanatomy, 2005.</li>
+      <li>NIH Office of Dietary Supplements. <a href="https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/" target="_blank" rel="noopener">Choline: fact sheet for health professionals</a>.</li>
+      <li>Kreider RB et al. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5469049/" target="_blank" rel="noopener">International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine</a>. JISSN, 2017.</li>
+      <li>Gundersen RY et al. <a href="https://pubmed.ncbi.nlm.nih.gov/16095452/" target="_blank" rel="noopener">Glycine: an important neurotransmitter and cytoprotective agent</a>. Acta Anaesthesiologica Scandinavica, 2005.</li>
+      <li>Petrat F et al. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3413844/" target="_blank" rel="noopener">Glycine, a simple physiological compound protecting by yet puzzling mechanism(s) against ischaemia–reperfusion injury: current knowledge</a>. British Journal of Pharmacology, 2012.</li>
+      <li>McRorie JW, McKeown NM. <a href="https://pubmed.ncbi.nlm.nih.gov/27863994/" target="_blank" rel="noopener">Understanding the physics of functional fibers in the gastrointestinal tract</a>. Journal of the Academy of Nutrition and Dietetics, 2017.</li>
+      <li>McRorie JW. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4415970/" target="_blank" rel="noopener">Evidence-based approach to fiber supplements and clinically meaningful health benefits, part 2</a>. Nutrition Today, 2015.</li>
+      <li>NIH Office of Dietary Supplements. <a href="https://ods.od.nih.gov/factsheets/MVMS-HealthProfessional/" target="_blank" rel="noopener">Multivitamin/mineral supplements: fact sheet for health professionals</a>.</li>
+      <li>NIH Office of Dietary Supplements. <a href="https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/" target="_blank" rel="noopener">Vitamin B12: fact sheet for health professionals</a>.</li>
+      <li>Vyas CM et al. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11103094/" target="_blank" rel="noopener">Effect of multivitamin-mineral supplementation versus placebo on cognitive function: COSMOS clinic subcohort and meta-analysis of 3 cognitive studies</a>. American Journal of Clinical Nutrition, 2024.</li>
+      <li>Cruzat V et al. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6266414/" target="_blank" rel="noopener">Glutamine: metabolism and immune function, supplementation and clinical translation</a>. Nutrients, 2018.</li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/40066661/" target="_blank" rel="noopener">The glutamate/GABA-glutamine cycle: insights, updates, and advances</a>. Journal of Neurochemistry, 2025.</li>
+      <li>Hertz L, Rothman DL. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5372010/" target="_blank" rel="noopener">Glutamine-glutamate cycle flux is similar in cultured astrocytes and brain</a>. Biology, 2017 (plasma glutamine has little influence on brain glutamate).</li>
+      <li>Linus Pauling Institute. <a href="https://lpi.oregonstate.edu/mic/dietary-factors/coenzyme-Q10" target="_blank" rel="noopener">Coenzyme Q10</a>. Micronutrient Information Center.</li>
+      <li>Slutsky I et al. <a href="https://pubmed.ncbi.nlm.nih.gov/20152124/" target="_blank" rel="noopener">Enhancement of learning and memory by elevating brain magnesium</a>. Neuron, 2010.</li>
     </ol>
   </section>
 </main>
@@ -1173,6 +1407,50 @@ section[id]{scroll-margin-top:84px}
     function wave(){ dots.classList.remove('wave'); void dots.offsetWidth; dots.classList.add('wave'); }
     if (dots.closest('.sd-nav')) { if (document.readyState === 'complete') wave(); else window.addEventListener('load', wave); }
     (dots.parentNode || dots).addEventListener('mouseenter', wave);
+  });
+})();
+</script>
+
+<script>
+/* body and mind: filter the role map and cards by system */
+(function(){
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.sys-chip'));
+  var heads = Array.prototype.slice.call(document.querySelectorAll('.sys-h'));
+  var table = document.getElementById('rmap');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#roleGrid .role'));
+  var rows = Array.prototype.slice.call(document.querySelectorAll('#rmap tbody tr'));
+  var count = document.getElementById('sysCount');
+  if (!table || !chips.length) return;
+  function has(el, s){ return (' ' + el.getAttribute('data-sys') + ' ').indexOf(' ' + s + ' ') > -1; }
+  function pick(s){
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-sys') === s ? 'true' : 'false'); });
+    var all = s === 'all', n = 0;
+    table.classList.toggle('filtered', !all);
+    Array.prototype.forEach.call(table.querySelectorAll('[data-sys]'), function(el){
+      if (el.tagName === 'TR') return;
+      el.classList.toggle('on', !all && el.getAttribute('data-sys') === s);
+    });
+    rows.forEach(function(r){ r.classList.toggle('dim', !all && !has(r, s)); });
+    cards.forEach(function(c){ var show = all || has(c, s); c.hidden = !show; if (show) n++; });
+    count.textContent = n + (n === 1 ? ' item' : ' items');
+  }
+  chips.forEach(function(c){ c.addEventListener('click', function(){ pick(c.getAttribute('data-sys')); }); });
+  heads.forEach(function(h){ h.addEventListener('click', function(){
+    var s = h.getAttribute('data-sys');
+    var cur = chips.filter(function(c){ return c.getAttribute('aria-pressed') === 'true'; })[0];
+    pick(cur && cur.getAttribute('data-sys') === s ? 'all' : s);
+  }); });
+  rows.forEach(function(r){
+    var a = r.querySelector('a');
+    a.addEventListener('click', function(e){
+      var card = document.getElementById('r-' + r.getAttribute('data-id'));
+      if (!card) return;
+      if (card.hidden) pick('all');
+      e.preventDefault();
+      card.scrollIntoView({behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'start'});
+      card.classList.add('flash');
+      setTimeout(function(){ card.classList.remove('flash'); }, 1600);
+    });
   });
 })();
 </script>
